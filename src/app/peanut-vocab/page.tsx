@@ -1,7 +1,6 @@
 import { ArrowLeft, BookOpenText } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ResumeLearning } from "./components/record-progress";
 import { VocabList } from "./components/vocab-list";
 import { contiguousGroups, uniqueGroupCount, vocabEntries } from "./vocabulary";
 
@@ -39,8 +38,6 @@ export default function PeanutVocabPage() {
 							共 {vocabEntries.length} 条词汇，归入 {uniqueGroupCount} 个主题
 						</p>
 					</div>
-
-					<ResumeLearning />
 				</div>
 			</header>
 

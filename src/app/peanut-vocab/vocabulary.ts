@@ -54,23 +54,3 @@ export const contiguousGroups = vocabEntries.reduce<VocabGroup[]>((groups, entry
 }, []);
 
 export const uniqueGroupCount = new Set(vocabEntries.map((entry) => entry.group)).size;
-
-const entryIndexById = new Map(vocabEntries.map((entry, index) => [entry.id, index]));
-
-export function getVocabEntry(id: number) {
-	const index = entryIndexById.get(id);
-	return index === undefined ? undefined : vocabEntries[index];
-}
-
-export function getAdjacentEntries(id: number) {
-	const index = entryIndexById.get(id);
-
-	if (index === undefined) {
-		return { previous: undefined, next: undefined };
-	}
-
-	return {
-		previous: vocabEntries[index - 1],
-		next: vocabEntries[index + 1],
-	};
-}

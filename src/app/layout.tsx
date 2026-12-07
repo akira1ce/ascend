@@ -2,7 +2,7 @@ import "lxgw-wenkai-webfont/lxgwwenkai-bold.css";
 import "lxgw-wenkai-webfont/lxgwwenkai-regular.css";
 import type { Metadata } from "next";
 import { Geist_Mono } from "next/font/google";
-import { ThemeProvider } from "@/components/providers/theme-provider";
+import { ThemeProvider } from "@/components/theme-provider";
 import { SiteHeader } from "@/components/site-header";
 import "./globals.css";
 
