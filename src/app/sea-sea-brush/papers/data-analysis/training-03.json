@@ -1,0 +1,1040 @@
+{
+	"id": "sea-sea-brush-training-03",
+	"title": "海海刷 · 套题训练 3",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [1],
+			"material": [
+				{
+					"type": "text",
+					"text": "2018 年 1～12 月，社会消费品零售总额 380987 亿元，比上年增长 9.0%（扣除价格因素实际增长 6.9%，以下除特殊说明外均为名义增长）。其中，限额以上单位消费品零售额 145311 亿元，增长 5.7%。\n\n2018 年 12 月份，社会消费品零售总额 35893 亿元，同比增长 8.2%，增速比 11 月份提高 0.1 个百分点。其中，限额以上单位消费品零售额 15084 亿元，增长 2.4%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-03/material-1.webp",
+					"width": 1407,
+					"height": 1522,
+					"alt": "第 1～5 题共用材料：2018 年社会消费品零售总额主要数据表及注释"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年 12 月，下列商品总额增长值最大的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "粮油、食品类"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "烟酒类"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "中西药品类"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "石油及制品类"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q01-solution.webp",
+								"width": 1533,
+								"height": 648,
+								"alt": "第 1 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年 1～12 月，实物商品网上零售额占社会消费品零售总额的比重比上一年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "增加 2.4 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "减少 2.4 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "增加 4.8 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "减少 4.8 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q02-solution.webp",
+								"width": 1494,
+								"height": 201,
+								"alt": "第 2 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [2, 3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "表中“？”处的数据为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "8.4"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "8.9"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "9.3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "10.9"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q03-solution.webp",
+								"width": 1494,
+								"height": 186,
+								"alt": "第 3 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q03-solution-2.webp",
+								"width": 638,
+								"height": 453,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年 1～12 月的社会消费品零售总额同比增速比 2018 年 1～11 月："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "低 0.1 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "高 0.1 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "低 0.2 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "高 0.2 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q04-solution.webp",
+								"width": 1496,
+								"height": 565,
+								"alt": "第 4 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [3, 4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年 1～12 月，下列说法错误的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "从销售方式看，实物商品网上零售额快速增长"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "从经营地看，城镇消费品零售额增长量高于乡村"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "从消费类型看，餐饮消费品零售额增长量高于商品零售"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "从限额以上单位商品零售种类看，日用品类商品零售额增长较快"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q05-solution.webp",
+								"width": 1494,
+								"height": 379,
+								"alt": "第 5 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q05-solution-2.webp",
+								"width": 742,
+								"height": 119,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [4],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-03/material-2.webp",
+					"width": 1121,
+					"height": 814,
+					"alt": "第 6～10 题共用材料：AK 制造公司 2018 年 4 月订单情况表和英镑汇率表"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "如果 Nipoocar 公司 4 月 1 日同意以英镑标注的铣床订单价格，在 9 月 1 日付款，那么 9 月 1 日付款与4 月 1 日付款费用上大约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "多付 4242455 日元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "多付 4546015 日元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "少付 4242455 日元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "少付 4546015 日元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】从四月到九月，一英镑少付 193.98-179.01≈15 日元，一个铣床 20245 英镑，总共 15 个铣床，所以少付 15×15×20245=225×20245≈4500000 日元，答案为 D 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "如 AK 制造公司钻床订单数环比增长率为 3%，若保持此环比增长率不变，AK 公司钻床订单达到 500 件的时间应在："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2018 年 7 月"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2018 年 9 月"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2018 年 11 月"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2019 年 1 月"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】钻床 4 月份总订单量=145+84+30+200=459，增长率为 3%，则增长量=459×3%≈14，且各个月份之间增长量差别不大，则五月=459+14=473，六月=473+14=487，七月=487+14=501，所以答案为 A 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年 9 月 1 日磨床的价格比订单价下降了 2/9，则下列说法正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "Reassair 公司使用欧元 12 月 31 日按订单价支付比 9 月 1 日按现价支付更经济"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "Reassair 公司使用欧元 9 月 1 日按现价支付比 12 月 31 日按订单价支付更经济"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "Reassair 公司使用日元 9 月 1 日按现价支付额比 12 月 31 日按订单价支付额高"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "Reassair 公司使用美元 12 月 31 日按订单价支付比 9 月 1 日按现价支付更经济"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q08-solution.webp",
+								"width": 1495,
+								"height": 307,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "Boeing 公司钻床订单价占该公司总订单价约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "8.1%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "9.4%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "14.1%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "18.3%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q09-solution.webp",
+								"width": 1346,
+								"height": 92,
+								"alt": "第 9 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [5, 6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "AK 制造公司铣床的利润为售价的 3.9%，磨床的利润为售价的 5.1%，则关于上述所有磨床和铣床订单按英镑计价的利润额阐述正确的有多少个：\n①磨床的利润额比铣床高了约 40%左右\n②铣床的利润额比磨床低了近 30%\n③铣床的利润额大约 8 万元\n④磨床的单位成本比铣床的低"
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q10-solution.webp",
+								"width": 1284,
+								"height": 373,
+								"alt": "第 10 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q10-solution-2.webp",
+								"width": 956,
+								"height": 55,
+								"alt": "第 10 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [6],
+			"material": [
+				{
+					"type": "text",
+					"text": "2020 年末，全国共有艺术表演团体 17581 个，比上年末减少 214 个；从业人员 43.69 万人，增加 2.44万人。其中各级文化和旅游部门所属艺术表演团体 2060 个，占 11.7%，从业人员 10.75 万人，占 24.6%。\n\n2020 年，全国艺术表演团体共演出 225.61 万场，比上年下降 24.0%；国内观众 8.93 亿人次，下降 27.4%；演出收入 86.63 亿元，下降 31.7%。\n\n2020 年，全国文化和旅游部门所属艺术表演团体共组织政府采购公益演出 13.38 万场，比上年下降14.9%；观众 0.86 亿人次，下降 27.9%。\n\n2020 年末，全国公共图书馆实际使用房屋建筑面积 1785.77 万平方米，比上年末增长 12.2%；全国图书总藏量 117929.99 万册，增长 6.1%；阅览室坐席数 126.47 万个，增长 6.2%；计算机 226234 台，增加 419台；其中供读者使用的电子阅览终端 143714 台，减少 2022 台。\n\n2020 年末，全国共有群众文化机构 43687 个，比上年末减少 386 个。其中乡镇综合文化站 32825 个，减少 705 个。年末全国群众文化机构从业人员 185076 人，比上年末减少 4992 人。其中具有高级职称的人员 7075 人，具有中级职称人员 17969 人。"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年末，平均每个各级文化和旅游部门所属艺术表演团体的从业人数约是全国所有艺术表演团体的多少倍："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0.5"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "0.8"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1.3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2.1"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q11-solution.webp",
+								"width": 1125,
+								"height": 166,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年，全国艺术表演团体平均每场演出创造收入比上年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "减少了不到 1000 元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "减少了 1000 元以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "增加了不到 1000 元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "增加了 1000 元以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q12-solution.webp",
+								"width": 1494,
+								"height": 214,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [6, 7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年，全国群众文化机构从业人员中，中高级职称从业人员占比约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "8%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "14%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "27%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "38%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q13-solution.webp",
+								"width": 1473,
+								"height": 153,
+								"alt": "第 13 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年，全国供读者使用的电子阅览终端数量同比增速约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "3.4%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2.7%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "-1.4%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "-2.8%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q14-solution.webp",
+								"width": 1494,
+								"height": 153,
+								"alt": "第 14 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下信息中，能够从上述材料中推出的有多少条：\n①2019 年末全国各级文化和旅游部门所属艺术表演团体数\n②2019 年全国平均每场政府采购公益演出的观众数量\n③2019 年全国艺术表演团体平均每场演出收入\n④2019 年末全国群众文化机构个数"
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q15-solution.webp",
+								"width": 794,
+								"height": 372,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [7, 8],
+			"material": [
+				{
+					"type": "text",
+					"text": "2016 年 S 市口岸通关情况为：4 月份口岸出入境车辆 131.2 万辆次，机场空港口岸出入境旅客 24 万人次；\n\n1～4 月，S 市口岸累计出入境车辆 495 万辆次，机场空港口岸出入境旅客累计 90.2 万人次。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-03/material-4.webp",
+					"width": 1422,
+					"height": 838,
+					"alt": "第 16～20 题共用材料：2015 年 5 月至 2016 年 4 月 S 市口岸出入境人数及同比发展速度图"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [8],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年 1 季度，平均每天约有多少车辆经 S 市口岸出入境："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1.0 万辆次"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1.5 万辆次"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "4.0 万辆次"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "5.5 万辆次"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q16-solution.webp",
+								"width": 1488,
+								"height": 139,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [8],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2014 年 9～12 月间，哪个月经 S 市口岸出入境人次数最高："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "9 月"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "10 月"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "11 月"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "12 月"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q17-solution.webp",
+								"width": 1494,
+								"height": 153,
+								"alt": "第 17 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [8, 9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2015 年下半年，有几个月经 S 市口岸出入境人次数同时低于上月和上年同期水平："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "0"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】低于上月水平，则柱状图数据应是下降的，低于上年同期水平，则同比发展速度<1，所以只有 11 月份满足条件，答案为 C 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年 1 季度，经 S 市口岸出入境总人次较上一季度约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "增长了 0.9%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "增长了 1.7%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "降低了 2.3%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "降低了 5.1%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q19-solution.webp",
+								"width": 1494,
+								"height": 136,
+								"alt": "第 19 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列关于 S 市的说法，能够从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2016 年 4 月机场空港口岸出入境旅客人次数约占当月全部经口岸出入境人次数的一成"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2015 年四季度经口岸出入境人次数低于上年同期水平"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2014 年 7 月经口岸出入境人次数低于上月水平"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "图中经口岸出入境人次数最多和最少的月份在同一个自然年"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-03/q20-solution.webp",
+								"width": 1485,
+								"height": 473,
+								"alt": "第 20 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}

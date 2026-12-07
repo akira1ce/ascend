@@ -1,0 +1,1069 @@
+{
+	"id": "sea-sea-brush-training-04",
+	"title": "海海刷 · 套题训练 4",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [10],
+			"material": [
+				{
+					"type": "text",
+					"text": "2024 年江苏省生猪出栏 2334.9 万头，比上年下降 3.1%，家禽出栏 8.5 亿只，增长 8.7%、猪牛羊禽肉产量 335.3 万吨，增长 1.7%，禽蛋产量 196.1 万吨，下降 16.7%，牛奶产量 70.5 万吨，下降 3.3%，水产品（不含远洋捕捞）产量 528.4 万吨，增长 1.4%，其中淡水产品 390.3 万吨，增长 0.9%，海水产品 138.1 万吨，增长 2.7%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-04/material-1.webp",
+					"width": 1381,
+					"height": 646,
+					"alt": "第 1～5 题共用材料：2024 年及 2025 年一季度江苏农林牧渔业总产值表"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [10, 11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2025 年一季度，江苏省种植业产值同比增量比上年同期少："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "16.3 亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "16.9 亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "18.2 亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "18.8 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q01-solution.webp",
+								"width": 1493,
+								"height": 119,
+								"alt": "第 1 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q01-solution-2.webp",
+								"width": 557,
+								"height": 694,
+								"alt": "第 1 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2024 年四季度，江苏省种植业，林业、渔业、牧业、农林牧渔专业及辅助活动部门总产量同比增速分别快于其 1～9 月产值同比增速的有："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0 个"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1 个"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2 个"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3 个"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】考察三排序问题，题干中没有给出第四季度数值，实际为第四季度＞全年＞前三季度，如下这三个符合，故选择答案 D。"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [11, 12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2024 年江苏省海水产品产值占水产品（不含远洋捕捞）产量的比重比上年高："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q03-option-a.webp",
+								"width": 373,
+								"height": 76,
+								"alt": "选项 A：(138.1×0.013)/(528.4×1.014) × 100 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q03-option-b.webp",
+								"width": 373,
+								"height": 75,
+								"alt": "选项 B：(138.1×0.014)/(528.4×1.027) × 100 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q03-option-c.webp",
+								"width": 373,
+								"height": 75,
+								"alt": "选项 C：(138.1×0.013)/(528.4×1.027) × 100 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q03-option-d.webp",
+								"width": 373,
+								"height": 74,
+								"alt": "选项 D：(138.1×0.027)/(528.4×1.014) × 100 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q03-solution.webp",
+								"width": 1510,
+								"height": 877,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2024 年下半年，江苏省林业总产值环比增长："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "32.6%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "52.8%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "132.6%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "152.8%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】本题考察环比增速问题。24 年下半年等于 24 年全年-24 年 1-6 月份数据：196-77-119，上半年为 77，增速为（119-77）/77=42/77=50%＋，故为 B 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [12, 13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据所给材料推出的有：\n①2024 年江苏省猪牛羊禽肉产量比上年增加 6 万多吨\n②2024 年三季度，江苏省渔业总产值占农林牧渔业总产值的比重超过 25%\n③2024 年二季度至 2025 年第一季度，江苏省牧业增加值平均增量超过 10 亿元"
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0 项"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1 项"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2 项"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3 项"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q05-solution.webp",
+								"width": 1386,
+								"height": 580,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [13, 14],
+			"material": [
+				{
+					"type": "text",
+					"text": "2023 年，中国云计算（服务模式分为 laas，paas，saas）市场规模 4562 亿，比上年增长 1306 亿，规模是 2019 年的 6.61 倍。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-04/material-2.webp",
+					"width": 1285,
+					"height": 834,
+					"alt": "第 6～10 题共用材料：2019 至 2023 年中国云计算 PaaS 和 SaaS 市场规模及增速"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-04/material-2-2.webp",
+					"width": 1209,
+					"height": 598,
+					"alt": "第 6～10 题共用材料：2023 年中国云计算 IaaS 市场主要厂商份额占比"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [14, 15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年中国 lass 市场规模较 2022 年增长了："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "36.8%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "37.4%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "38.5%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "39.3%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q06-solution.webp",
+								"width": 1496,
+								"height": 1081,
+								"alt": "第 6 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q06-solution-2.webp",
+								"width": 1482,
+								"height": 911,
+								"alt": "第 6 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年华为云 laas 中国市场份额为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "318.0 亿"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "256.6 亿"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "110.9 亿"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "56.2 亿"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】23 年总体 lass 数据上道题已经算过，为 3380 附近，华为云 laas 中国市场份额=总体 lass×占比=3380×9.4%=338-，只比 338 略小，故选择答案 A。"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [15, 16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年中国 saas 市场规模占中国云计算市场规模占比重较 2019 年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "上升约 23 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "上升约 40 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "下降约 16 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "下降约 33 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q08-solution.webp",
+								"width": 1495,
+								"height": 119,
+								"alt": "第 8 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q08-solution-2.webp",
+								"width": 1265,
+								"height": 359,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "设 2020～2023 年中国 laas，paas 和 saas 市场规模的年均增速分别为 VI，VP 和 VS，则三者排序正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "VI＞VP＞VS"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "VP＞VS＞VI"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "VP＞VI＞VS"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "VS＞VP＞VI"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】本题考察年均增速的排序，因为间隔一致，可以用 23 年末/19 年年末数据进行比较，paas=598/42，saas=581/195，上道题已经求出 19 年云计算总量为 690，所以 19 年 lass=690-195-42= 450，前面也已经求出 23 年 lass=3383,所以 VI=3383/450 约为 7，VP=598/42＞10，VS=581/195 约为 3，即VP＞VI＞VS，选择 C 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "不能从以上材料推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2023 年中国云计算市场规模增长速度"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2023 年中国云计算 laas 市场阿里云超出天翼云 140 多亿"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2019～2023 年中国 paas 市场规模年均增长量"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2019～2023 年中国云计算市场规模年均增速"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q10-solution.webp",
+								"width": 1495,
+								"height": 380,
+								"alt": "第 10 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [16, 17],
+			"material": [
+				{
+					"type": "text",
+					"text": "表 2021 年 4 月～2021 年 9 月软件业各类月末收入累计值（亿元）"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-04/material-3.webp",
+					"width": 1227,
+					"height": 364,
+					"alt": "第 11～15 题共用材料：2021 年 4 至 9 月软件业各类月末收入累计值表"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下图能正确反映 2021 年 5 月至 9 月软件产品收入（亿元）的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q11-option-a.webp",
+								"width": 440,
+								"height": 368,
+								"alt": "选项 A：5 月至 9 月柱形图，依次约 2300、2300、1950、2150、2350亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q11-option-b.webp",
+								"width": 439,
+								"height": 368,
+								"alt": "选项 B：5 月至 9 月柱形图，依次约 9000、11000、14000、16000、19000亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q11-option-c.webp",
+								"width": 439,
+								"height": 368,
+								"alt": "选项 C：5 月至 9 月柱形图，依次约 8000、10000、7000、8000、9000亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q11-option-d.webp",
+								"width": 439,
+								"height": 368,
+								"alt": "选项 D：5 月至 9 月柱形图，依次约 35000、45000、51000、61000、70000亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q11-solution.webp",
+								"width": 1492,
+								"height": 808,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 5 月至 8 月，信息技术服务收入最高的月份是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "5 月"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "6 月"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "7 月"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "8 月"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q12-solution.webp",
+								"width": 1311,
+								"height": 754,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年第三季度，信息技术服务收入约是嵌入式系统软件收入的："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "7.3 倍"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "7.5 倍"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "7.7 倍"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "7.9 倍"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-04/q13-solution.webp",
+								"width": 1483,
+								"height": 636,
+								"alt": "第 13 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [18, 19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 7 月至 9 月软件业务收入最高的月份，嵌入式系统软件收入环比增速约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "-1%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "-3%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】去掉两位分别计算 7-9 月软件业务收入，分别为 70+，80+，90+；所以最高为 9 月份。嵌入式系统软件收入 9 月为 708，8 月为 729，R=（708-729）/729，约为-3%，选择 B 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "能够从上述材料中得出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2021 年 9 月，四类业务中信息技术服务收入占比最高"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2021 年 8 月，软件业务收入是信息技术服务收入的 2 倍"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2021 年 6 月，四类收入总计超过 2 万亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2021 年上半年，四类业务收入超过 10 万亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】前 4 道答案分别为 ABAB，先看 D 和 C 项。D 项左边两个相加不到 6 万，右边两个相加不到 4万，合计不到 10 万，D 错误。C 选项软件业务收入 6 月数据约为 10300，软件产品为 2300，信息技术服务为 7000，嵌入式系统软件收入为 700+，合计大于 2 万亿。C 正确。"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [19, 20],
+			"material": [
+				{
+					"type": "text",
+					"text": "制造业采购经理人指数 PMI 由 5 个分类指数加权计算而成，5 个分类指数及其权数是依据其对经济的先行影响程度确定的。具体包括：新订单指数，权数为 30%；生产指数，权数为 25%；从业人员指数，权数为20%；供应商配送时间指数，权数为 15%；原材料库存指数，权数为 10%。其中，供应商配送时间指数为逆指数，在合成制造业 PMI 指数时进行反向运算，即 100%减供应商配送时间指数。\n\n2022 年 8 月份，制造业 PMI 指数为 49.4%，低于 PMI 指数临界点（50%），比上月上升 0.4 个百分点，制造业景气水平有所回升。下面给出 2021 年 8 月至 2022 年 8 月制造业 PMI 指数走势图及相关分类指数数据。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-04/material-4.webp",
+					"width": 1261,
+					"height": 516,
+					"alt": "第 16～20 题共用材料：2021 年 8 月至 2022 年 8 月制造业采购经理人指数走势图"
+				},
+				{
+					"type": "text",
+					"text": "表 制造业采购经理人指数各指标情况（经季节调整） 单位（%）"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-04/material-4-2.webp",
+					"width": 1269,
+					"height": 587,
+					"alt": "第 16～20 题共用材料：制造业采购经理人指数各指标情况（经季节调整，单位：%）"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年 1～8 月，PMI 指数和新订单指数均在临界点之上的月份有几个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】临界点在文字材料第二段，为 50%，故找 PMI 指数和新订单指数两个数据都大于 50%的，只有2 月、6 月符合，选择答案 B。"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年 8 月，哪个分类指数对 PMI 指数较上月上升的贡献最大："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "生产"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "新订单"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "从业人员"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "供应商配送时间"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】本题找谁的增量乘以权重更大即可。A 为 0×25%，B 为 0.7×30%，C 为 0.3×20%，D 项因题干中说供应商配送时间指数为逆指数，在合成制造业 PMI 指数时进行反向运算，即 100%减供应商配送时间指数。所以为 0.6×15%，B 最大所以选择B。"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年 1～8 月，供应商配送时间指数最小的那个月，与去年同期相比下降了 23.4%，则去年同期供应商配送时间指数大约是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "37%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "48.6%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "49.6%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "51%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】供应商配送时间指数最小的为 4 月，直除即可，372/766=383-11/766=50%-1%+=48%+，答案为B 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "如果某月 PMI 指数为 49%，而下个月新订单指数增加了 1 个百分点，供应商配送时间指数增加了 3 个百分点，其他分类指数不变，则下个月 PMI 指数："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "增加 0.15 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "增加 0.75 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "减少 0.15 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "减少 0.75 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】新订单指数增加了 1 个百分点，权重为 30%，则上升 0.3 个百分点，供应商配送时间指数进行反向运算，增加了 3 个百分点且权重占比 15%,则下降了 3%×15%=0.45%，故 PMI 指数整体下降 0.15个百分点，选择 C 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [21, 22],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "不能从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "构成 PMI 指数的 5 个分类指数低于临界点，则 PMI 指数低于临界点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2022 年 8 月原材料库存指数为 48.0%，比上个月上升 0.1 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2022 年 8 月从业人员指数为 48.9%，比上个月上升 0.3 个百分点，说明用工景气度略有回升"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2022 年 8 月供应商配送时间指数为 49.5%，比上个月下降 0.6 个百分点，说明供应商配送时间较上月略有缩短"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】本题实质上 D 也不对，因为配送时间指数下降，代表比上月配送时间增长了，所以 D 推不出。A 选项推不出，因为供应商配送时间为逆指数，以 2022 年 4 月数据为例子，构成的 5 个分类数据均小于 PMI指数 47.5，是因为供应商配送时间数值为 37.2，逆运算后为 62.8，会把整体数据拉上去，若供应商配送时间非常极端数据很小比如为 1，逆运算后加权数值很大，所以 A 选项推不出。"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}
