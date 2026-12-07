@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-import type { VocabGroup } from "../data";
+import type { VocabGroup } from "../vocabulary";
 
 export function VocabList({ groups }: { groups: VocabGroup[] }) {
 	return (

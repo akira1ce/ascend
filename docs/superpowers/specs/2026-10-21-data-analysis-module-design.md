@@ -24,11 +24,11 @@
 src/app/data-analysis/
 ├── layout.tsx          模块主题色 + KaTeX 样式
 ├── page.tsx            单页速查手册
-├── data.ts             类型、数据读取、按章节分组
+├── chapters.json       按章节组织的知识点
+├── types.ts            章节、知识点和公式的类型
 └── components/
     ├── chapter-rail.tsx     左侧章节目录（桌面）+ 横向 chip（移动）
     └── formula.tsx          服务端公式渲染
-public/resources/data-analysis.json
 ```
 
 新增依赖：`katex`（仅服务端 `renderToString`，不加载客户端脚本）。
@@ -40,6 +40,7 @@ type Chapter = {
   id: string;
   title: string;
   description: string;
+  points: KnowledgePoint[];
 };
 
 type Formula = {
@@ -50,7 +51,6 @@ type Formula = {
 
 type KnowledgePoint = {
   id: number;
-  chapterId: string;
   title: string;
   recognition: string[];
   formulas: Formula[];
@@ -61,16 +61,19 @@ type KnowledgePoint = {
 JSON 结构：
 
 ```json
-{
-  "chapters": [{ "id": "basics", "title": "基础概念", "description": "..." }],
-  "points": [{ "id": 1, "chapterId": "basics", "title": "同比与环比", "recognition": ["..."], "formulas": [], "tips": ["..."] }]
-}
+[
+  {
+    "id": "basics",
+    "title": "基础概念",
+    "description": "...",
+    "points": [{ "id": 1, "title": "同比与环比", "recognition": ["..."], "formulas": [], "tips": ["..."] }]
+  }
+]
 ```
 
 约定：
 
-- `id` 从 1 递增，决定页内顺序
-- `chapterId` 必须存在于 `chapters`
+- 章节及其 `points` 数组顺序决定页内顺序，知识点 `id` 从 1 递增
 - 公式使用 KaTeX 语法；纯文字结论可以留在 `tips`
 - 每个知识点 1–3 条识别标签、1–3 个公式、1–2 条速记
 

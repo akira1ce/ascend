@@ -1,9 +1,13 @@
 import { ArrowLeft, ArrowUp, Calculator } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import chapterData from "./chapters.json";
 import { ChapterChips, ChapterRail } from "./components/chapter-rail";
 import { KnowledgeCard } from "./components/knowledge-card";
-import { chapterGroups, stats } from "./data";
+import type { Chapter } from "./types";
+
+const chapters: Chapter[] = chapterData;
+const pointCount = chapters.reduce((total, chapter) => total + chapter.points.length, 0);
 
 export const metadata: Metadata = {
 	title: "资料分析 · ASCEND",
@@ -36,7 +40,7 @@ export default function DataAnalysisPage() {
 						</div>
 
 						<p className="text-muted-foreground font-mono text-sm leading-7 tabular-nums">
-							共 {stats.pointCount} 个知识点 · {stats.chapterCount} 个章节
+							共 {pointCount} 个知识点 · {chapters.length} 个章节
 						</p>
 					</div>
 				</div>
@@ -45,16 +49,16 @@ export default function DataAnalysisPage() {
 			<div className="mx-auto w-full max-w-6xl px-5 pb-24 sm:px-8 sm:pb-28">
 				<div className="lg:grid lg:grid-cols-[12rem_minmax(0,1fr)] lg:gap-10 xl:gap-14">
 					<aside className="hidden lg:block">
-						<ChapterRail chapters={chapterGroups} />
+						<ChapterRail chapters={chapters} />
 					</aside>
 
 					<div>
 						<div className="mb-8 lg:hidden">
 							<p className="text-muted-foreground mb-2 font-mono text-[0.625rem] tracking-widest">章节</p>
-							<ChapterChips chapters={chapterGroups} />
+							<ChapterChips chapters={chapters} />
 						</div>
 
-						{chapterGroups.map((chapter, index) => (
+						{chapters.map((chapter, index) => (
 							<section
 								key={chapter.id}
 								id={chapter.id}

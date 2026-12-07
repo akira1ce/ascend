@@ -1,4 +1,4 @@
-import type { KnowledgePoint } from "../data";
+import type { KnowledgePoint } from "../types";
 import { Formula } from "./formula";
 
 export function KnowledgeCard({ point }: { point: KnowledgePoint }) {

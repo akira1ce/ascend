@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { Definition } from "../components/definition";
 import { DetailNavigation } from "../components/detail-navigation";
 import { RecordProgress } from "../components/record-progress";
-import { getAdjacentEntries, getVocabEntry, vocabEntries } from "../data";
+import { getAdjacentEntries, getVocabEntry, vocabEntries } from "../vocabulary";
 
 type PageProps = {
 	params: Promise<{ id: string }>;

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
-import type { Chapter } from "../data";
+import type { Chapter } from "../types";
 
 export function ChapterRail({ chapters }: { chapters: Chapter[] }) {
 	const [activeId, setActiveId] = useState<string | undefined>(chapters[0]?.id);

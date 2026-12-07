@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ResumeLearning } from "./components/record-progress";
 import { VocabList } from "./components/vocab-list";
-import { contiguousGroups, uniqueGroupCount, vocabEntries } from "./data";
+import { contiguousGroups, uniqueGroupCount, vocabEntries } from "./vocabulary";
 
 export const metadata: Metadata = {
 	title: "花生 800 · ASCEND",
