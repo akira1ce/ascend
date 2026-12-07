@@ -10,9 +10,8 @@ export const subjects = [
 ];
 
 const papers = subjects.flatMap((subject) => subject.papers.map(({ paper }) => paper));
-const papersById = new Map(papers.map((paper) => [paper.id, paper]));
 
-if (papersById.size !== papers.length) throw new Error("海海刷：卷号重复");
+if (new Set(papers.map(({ id }) => id)).size !== papers.length) throw new Error("海海刷：卷号重复");
 
 const paths = subjects.flatMap((subject) => subject.papers.map(({ slug }) => `${subject.slug}/${slug}`));
 if (new Set(paths).size !== paths.length || new Set(subjects.map(({ slug }) => slug)).size !== subjects.length) {
@@ -40,10 +39,6 @@ for (const paper of papers) {
 		}
 		numbers.add(number);
 	}
-}
-
-export function getPaper(id: string) {
-	return papersById.get(id);
 }
 
 export function getPaperBySlug(subjectSlug: string, paperSlug: string) {

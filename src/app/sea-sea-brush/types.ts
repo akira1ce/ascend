@@ -1,7 +1,7 @@
 export const optionKeys = ["A", "B", "C", "D"] as const;
 
 export type OptionKey = (typeof optionKeys)[number];
-export type ContentBlock = { type: "text"; text: string } | { type: "image"; src: string; alt: string };
+export type ContentBlock = { type: "text"; text: string } | { type: "image"; src: string; alt: string; width: number; height: number };
 export type Answer = { correctOption: OptionKey; content: ContentBlock[] };
 
 export type Question = {

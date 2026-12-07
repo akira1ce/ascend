@@ -21,7 +21,7 @@ export default async function SeaSeaBrushPaperPage({ params }: PageProps<"/sea-s
 	const { subject, paper } = entry;
 
 	return (
-		<main className="mx-auto min-h-screen max-w-6xl px-5 pt-6 pb-20 sm:px-8 sm:pt-9">
+		<main className="mx-auto min-h-screen w-full max-w-6xl px-5 pt-6 pb-20 sm:px-8 sm:pt-9">
 			<nav aria-label="套卷路径" className="text-muted-foreground flex min-h-11 flex-wrap items-center gap-x-2 text-sm">
 				<Link href="/sea-sea-brush" className="hover:text-foreground inline-flex min-h-11 items-center gap-2">
 					<ArrowLeft className="size-4" aria-hidden="true" />
@@ -40,11 +40,7 @@ export default async function SeaSeaBrushPaperPage({ params }: PageProps<"/sea-s
 					{paper.questions.length} 题 · 单选{paper.referenceMinutes ? ` · 参考 ${paper.referenceMinutes} 分钟` : ""}
 				</p>
 			</header>
-			<PracticeSession
-				key={paper.id}
-				paperId={paper.id}
-				questions={paper.questions.map(({ number, material, prompt, options }) => ({ number, material, prompt, options }))}
-			/>
+			<PracticeSession key={paper.id} paperId={paper.id} questions={paper.questions} />
 		</main>
 	);
 }
