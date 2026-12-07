@@ -1,4 +1,6 @@
+import { Bookmark } from "lucide-react";
 import { Fragment } from "react";
+import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { type ContentBlock, type OptionKey, optionKeys, type Paper } from "../types";
 
@@ -43,24 +45,43 @@ function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom?: bool
 export function QuestionCard({
 	question,
 	choice,
+	marked,
 	submitted,
 	onSelect,
+	onToggleMark,
 }: {
 	question: Paper["questions"][number];
 	choice: OptionKey | undefined;
+	marked: boolean;
 	submitted: boolean;
 	onSelect: (option: OptionKey) => void;
+	onToggleMark: () => void;
 }) {
 	const id = `question-${question.number}`;
 	const answer = submitted ? question.answer : undefined;
 	return (
 		<section id={id} tabIndex={-1} aria-labelledby={`${id}-title`} className="border-border bg-card min-w-0 scroll-mt-24 rounded-lg border">
-			<h2
-				id={`${id}-title`}
-				className="border-border border-b px-4 py-3 font-mono text-sm font-semibold text-amber-800 tabular-nums sm:px-6 dark:text-amber-300"
-			>
-				第 {question.number} 题
-			</h2>
+			<header className="border-border/70 flex min-h-14 items-center justify-between gap-3 border-b px-4 py-1.5 sm:px-6">
+				<h2 id={`${id}-title`} className="bg-muted rounded-md px-2.5 py-1.5 text-sm font-medium">
+					第 <span className="font-mono font-semibold tabular-nums">{question.number}</span> 题
+				</h2>
+				{(!submitted || marked) && (
+					<Button
+						type="button"
+						variant="ghost"
+						disabled={submitted}
+						aria-pressed={marked}
+						aria-label={`第 ${question.number} 题，有疑问`}
+						onClick={onToggleMark}
+						className={cn(
+							"text-muted-foreground h-9 gap-1.5 px-2.5 text-xs disabled:opacity-100",
+							marked && "bg-amber-50 text-amber-800 hover:bg-amber-100 hover:text-amber-900 dark:bg-amber-950/50 dark:text-amber-300"
+						)}
+					>
+						<Bookmark aria-hidden="true" className={cn("size-3.5", marked && "fill-current")} />
+					</Button>
+				)}
+			</header>
 			<div className="space-y-6 px-4 py-5 sm:px-6 sm:py-7">
 				{question.material?.length ? (
 					<section aria-label="材料" className="bg-muted/45 space-y-3 rounded-md p-3 text-sm leading-7 sm:p-4 sm:text-base">

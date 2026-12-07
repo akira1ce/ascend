@@ -2,15 +2,19 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
-import { type Choices, isChoices, type OptionKey, type Paper } from "../types";
+import { type Choices, isChoices, type Paper } from "../types";
 import { QuestionCard } from "./question-card";
 import { QuestionNavigation } from "./question-navigation";
 
-function readChoices(raw: string | null, questions: { number: number }[]): Choices | undefined {
+type Draft = { choices: Choices; marked: number[] };
+
+function readDraft(raw: string | null, questions: Paper["questions"]): Draft | undefined {
 	if (!raw) return;
 	try {
 		const saved: unknown = JSON.parse(raw);
-		if (saved && typeof saved === "object" && "choices" in saved && isChoices(saved.choices, questions)) return saved.choices;
+		if (!saved || typeof saved !== "object" || !("choices" in saved) || !isChoices(saved.choices, questions)) return;
+		const marked = "marked" in saved && Array.isArray(saved.marked) ? saved.marked : [];
+		return { choices: saved.choices, marked: questions.filter(({ number }) => marked.includes(number)).map(({ number }) => number) };
 	} catch {
 		return;
 	}
@@ -18,7 +22,8 @@ function readChoices(raw: string | null, questions: { number: number }[]): Choic
 
 export function PracticeSession({ paperId, questions }: { paperId: string; questions: Paper["questions"] }) {
 	const storageKey = `ascend:practice:${paperId}`;
-	const [choices, setChoices] = useState<Choices>({});
+	const [draft, setDraft] = useState<Draft>({ choices: {}, marked: [] });
+	const { choices, marked } = draft;
 	const [submitted, setSubmitted] = useState(false);
 	const [storageFailed, setStorageFailed] = useState(false);
 	const resultHeading = useRef<HTMLHeadingElement>(null);
@@ -28,8 +33,8 @@ export function PracticeSession({ paperId, questions }: { paperId: string; quest
 
 	useEffect(() => {
 		try {
-			const saved = readChoices(localStorage.getItem(storageKey), questions);
-			if (saved) setChoices(saved);
+			const saved = readDraft(localStorage.getItem(storageKey), questions);
+			if (saved) setDraft(saved);
 		} catch {
 			setStorageFailed(true);
 		}
@@ -39,19 +44,27 @@ export function PracticeSession({ paperId, questions }: { paperId: string; quest
 		if (submitted) resultHeading.current?.focus();
 	}, [submitted]);
 
-	function saveChoices(update?: { number: number; option: OptionKey }) {
-		let next: Choices = update ? { ...choices, [update.number]: update.option } : {};
+	function saveDraft(update?: (draft: Draft) => Draft) {
+		let next = update ? update(draft) : { choices: {}, marked: [] };
 		try {
 			if (update && !storageFailed) {
-				const saved = readChoices(localStorage.getItem(storageKey), questions);
-				if (saved) next = { ...saved, [update.number]: update.option };
+				const saved = readDraft(localStorage.getItem(storageKey), questions);
+				if (saved) next = update(saved);
 			}
-			localStorage.setItem(storageKey, JSON.stringify({ choices: next }));
+			localStorage.setItem(storageKey, JSON.stringify(next));
 			setStorageFailed(false);
 		} catch {
 			setStorageFailed(true);
 		}
-		setChoices(next);
+		setDraft(next);
+	}
+
+	function toggleMark(number: number) {
+		const shouldMark = !marked.includes(number);
+		saveDraft((saved) => ({
+			...saved,
+			marked: shouldMark ? [...new Set([...saved.marked, number])] : saved.marked.filter((item) => item !== number),
+		}));
 	}
 
 	function submit() {
@@ -78,7 +91,7 @@ export function PracticeSession({ paperId, questions }: { paperId: string; quest
 					<Button
 						variant="outline"
 						onClick={() => {
-							saveChoices();
+							saveDraft();
 							setSubmitted(false);
 							document.getElementById(`question-${questions[0].number}`)?.focus();
 						}}
@@ -88,20 +101,29 @@ export function PracticeSession({ paperId, questions }: { paperId: string; quest
 				</section>
 			)}
 			<div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_15rem]">
-				<QuestionNavigation questions={questions} choices={choices} answered={answered} submitted={submitted} onSubmit={submit} />
+				<QuestionNavigation
+					questions={questions}
+					choices={choices}
+					marked={marked}
+					answered={answered}
+					submitted={submitted}
+					onSubmit={submit}
+				/>
 				<div className="min-w-0 space-y-6">
 					{questions.map((question) => (
 						<QuestionCard
 							key={question.number}
 							question={question}
 							choice={choices[question.number]}
+							marked={marked.includes(question.number)}
 							submitted={submitted}
-							onSelect={(option) => saveChoices({ number: question.number, option })}
+							onSelect={(option) => saveDraft((saved) => ({ ...saved, choices: { ...saved.choices, [question.number]: option } }))}
+							onToggleMark={() => toggleMark(question.number)}
 						/>
 					))}
 					<div className="flex items-center justify-between gap-3 lg:hidden">
 						<Button variant="outline" asChild>
-							<a href="#question-map">返回题号导航</a>
+							<a href="#question-map">返回答题卡</a>
 						</Button>
 						{!submitted && <Button onClick={submit}>交卷</Button>}
 					</div>

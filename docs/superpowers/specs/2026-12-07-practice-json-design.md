@@ -48,7 +48,7 @@
 - `material` 没有独立材料时可省略；`prompt` 和 A–D 四个选项各至少有一个内容块。选项按 A–D 展示，不依赖 JSON 对象键的顺序。
 - 内容块只有两种：`text` 块提供文字，`image` 块提供站内图片路径 `src`、原图像素尺寸 `width` 和 `height`、替代说明 `alt`。尺寸用来在图片懒加载时保留空间，避免跳题后位置变化。所有内容数组都可混排，也可全是图片。
 - `answer.correctOption` 是正确选项的键，即使选项或答案原文是图片也照此判分。`answer.content` 放答案原文或解析，没有则用空数组；作答页不展示 `answer`，交卷后再展示。
-- 本地草稿按 `ascend:practice:<卷 ID>` 保存 `choices`（题号到选项的映射）。旧草稿里的 `current` 不再使用，仍然读取旧 `choices`。交卷状态和得分不持久化。
+- 本地草稿按 `ascend:practice:<卷 ID>` 保存 `choices`（题号到选项的映射）和 `marked`（标为「有疑问」的题号数组）。旧草稿缺少 `marked` 时按空数组读取，仍恢复 `choices`。重做会清空答案和标记；交卷状态和得分不持久化。
 
 ## 入库校验
 
