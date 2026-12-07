@@ -4,7 +4,7 @@ import { Button } from "@animate-ui/react/primitives/buttons/button";
 import { useLocalStorageState } from "ahooks";
 import { useMemo } from "react";
 import { emptyAttempt } from "../constant";
-import type { AttemptItem, ContentBlock, PracticeAttempt, QuestionGroup } from "../types";
+import type { AttemptItem, ContentBlock, PaperAttempt, QuestionGroup } from "../types";
 import { deserializeAttempt } from "../util";
 import { AnswerSheet } from "./answer-sheet";
 import { Content, QuestionCard } from "./question-card";
@@ -13,7 +13,7 @@ export function PracticeSession({ paperId, groups }: { paperId: string; groups: 
 	const storageKey = `ascend:practice:${paperId}`;
 	const timerKey = `${storageKey}:timer`;
 
-	const [attempt, setAttempt] = useLocalStorageState<PracticeAttempt>(storageKey, {
+	const [attempt, setAttempt] = useLocalStorageState<PaperAttempt>(storageKey, {
 		defaultValue: emptyAttempt,
 		getInitialValueInEffect: true,
 		deserializer: (raw) => deserializeAttempt(raw, questions),

@@ -4,7 +4,7 @@ import { Bookmark, X } from "lucide-react";
 import { Fragment } from "react";
 import { cn } from "@/lib/utils";
 import { optionKeys } from "../constant";
-import type { AttemptItem, ContentBlock, PracticeAttempt, Question } from "../types";
+import type { AttemptItem, ContentBlock, PaperAttempt, Question } from "../types";
 
 export function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom?: boolean }) {
 	return blocks.map((block, index) => {
@@ -63,7 +63,7 @@ export function QuestionCard({
 }: {
 	question: Question;
 	material?: ContentBlock[];
-	attempt: PracticeAttempt;
+	attempt: PaperAttempt;
 	onChange: (number: number, patch: Partial<AttemptItem>) => void;
 }) {
 	const { items, submitted } = attempt;

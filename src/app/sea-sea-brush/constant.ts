@@ -1,8 +1,8 @@
-import type { PaperEntry, PracticeAttempt } from "./types";
+import type { PaperAttempt, PaperEntry } from "./types";
 
 export const optionKeys = ["A", "B", "C", "D"] as const;
 
-export const emptyAttempt: PracticeAttempt = { items: [], submitted: false };
+export const emptyAttempt: PaperAttempt = { items: [], submitted: false };
 
 export const subjects: { slug: string; title: string; papers: PaperEntry[] }[] = [
 	{

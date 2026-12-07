@@ -40,4 +40,4 @@ export type AttemptItem = {
 	isCorrect?: boolean;
 };
 
-export type PracticeAttempt = { items: AttemptItem[]; submitted: boolean };
+export type PaperAttempt = { items: AttemptItem[]; submitted: boolean };
