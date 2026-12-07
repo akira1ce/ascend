@@ -1,0 +1,1060 @@
+{
+	"id": "sea-sea-brush-training-06",
+	"title": "海海刷 · 套题训练 6",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [12],
+			"material": [
+				{
+					"type": "text",
+					"text": "2020 年，对全国 6 万家规模以上文化及相关产业企业调查结果显示，全年上述企业实现营业收入 98514 亿元，比上年增长 2.2%，其中，前三季度实现营业收入 66119 亿元，同比下降 0.6%。分领域看，文化核心领域营业收入 60295 亿元，比上年增长 3.8%，增速较前三季度提高 2.3 个百分点；文化相关领域 38220 亿元，下降 0.1%，降幅收窄 3.7 个百分点。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-06/material-1.webp",
+					"width": 1273,
+					"height": 1091,
+					"alt": "第 1～5 题共用材料：2020 年全国规模以上文化及相关产业企业营业收入情况及注释"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [12, 13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年第四季度，全国规模以上文化及相关产业企业营业收入比 2019 年第四季度增加约多少亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2500"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "3500"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "4500"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "5500"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q01-solution.webp",
+								"width": 1261,
+								"height": 136,
+								"alt": "第 1 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q01-solution-2.webp",
+								"width": 860,
+								"height": 55,
+								"alt": "第 1 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年，文化及相关产业营业收入同比上升的企业，营业收入占全国总营业收入的比重："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 60%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "在 60%～70%之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "在 70%～80%之间"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "超过 80%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q02-solution.webp",
+								"width": 1278,
+								"height": 213,
+								"alt": "第 2 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列选项最能反映 2020 年文化辅助生产和中介服务、文化装备生产、文化消费终端生产营业收入占文化相关领域行业营业收入比重关系的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q03-option-a.webp",
+								"width": 270,
+								"height": 279,
+								"alt": "选项 A 的饼状图：白色约一半，网格多于灰色"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q03-option-b.webp",
+								"width": 262,
+								"height": 257,
+								"alt": "选项 B 的饼状图：白色接近九成，灰色多于网格"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q03-option-c.webp",
+								"width": 271,
+								"height": 268,
+								"alt": "选项 C 的饼状图：白色、网格、灰色各约三分之一"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q03-option-d.webp",
+								"width": 270,
+								"height": 274,
+								"alt": "选项 D 的饼状图：白色占一半，网格与灰色各约四分之一"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q03-solution.webp",
+								"width": 1277,
+								"height": 199,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [13, 14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "全国东部、中部、西部和东北 4 个地区中，2020 年第四季度规模以上文化企业营业收入超过本地区当年季度营业收入平均值的地区有多少个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q04-solution.webp",
+								"width": 1278,
+								"height": 54,
+								"alt": "第 4 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q04-solution-2.webp",
+								"width": 1103,
+								"height": 415,
+								"alt": "第 4 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "关于全国规模以上文化及相关产业企业营业收入，能够从上述材料推出的是哪一项："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2020 年，内容创作生产行业收入占总收入的 25%以上"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2020 年第四季度，东部地区收入占全国总收入的 90%以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2020 年收入最低的两个行业，其平均收入低于 600 亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2020 年前三季度，收入同比增长的行业数量超过行业总数的一半"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q05-solution.webp",
+								"width": 1278,
+								"height": 537,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [14, 15],
+			"material": [
+				{
+					"type": "text",
+					"text": "2019 年 1～8 月，全国房地产开发投资 84589 亿元，同比增长 10.5%，增速比 1～7 月回落 0.1 个百分点。其中，住宅投资 65187 亿元，增长 14.9%，增速回落 0.2 个百分点。\n\n1～8 月，东部地区房地产开发投资 44857 亿元，同比增长 8.8%，增速比 1～7 月回落 0.4 个百分点；中部地区投资 17809 亿元，增长 9.8%，增速加快 0.3 个百分点；西部地区投资 18506 亿元，增长 16.0%，增速加快 0.9 个百分点；东北地区投资 3418 亿元，增长 9.7%，增速回落 1.3 个百分点。\n\n1～8 月，房地产开发企业土地购置面积 12236 万平方米，同比下降 25.6%，每平方米土地价格同比上涨 4.5%，土地成交额 6374 亿元。\n\n1～8 月，东部地区商品房销售面积 40303 万平方米，同比下降 3.6%，降幅比 1～7 月收窄 0.6 个百分点；销售额 50739 亿元，增长 5.5%，增速加快 0.3 个百分点。中部地区商品房销售面积 28791 万平方米，增长 0.5%，1～7 月为下降；销售额 20682 亿元，增长 7.4%，增速加快 0.7 个百分点。西部地区商品房销售面积 28284 万平方米，增长 3.8%，增速加快 1.0 个百分点；销售额 20363 亿元，增长 9.9%，增速加快 0.6 个百分点。东北地区商品房销售面积 4471 万平方米，下降 6.6%，降幅收窄 1.2 个百分点；销售额 3589 亿元，增长 2.3%，增速加快 1.8 个百分点。"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年 1～8 月，住宅投资占全国房地产开发投资比重约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "65%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "69%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "74%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "77%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q06-solution.webp",
+								"width": 1210,
+								"height": 341,
+								"alt": "第 6 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年 1～8 月，西部地区投资比去年同期增加约多少亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2812"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2643"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2552"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2313"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q07-solution.webp",
+								"width": 1063,
+								"height": 623,
+								"alt": "第 7 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [15, 16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年 1～8 月，房地产开发企业土地成交额与去年同期相比增长约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "-17%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "-22%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "-27%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1.2%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q08-solution.webp",
+								"width": 1278,
+								"height": 179,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年 1～8 月，下列地区中商品房价格同比增长最慢的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "东部地区"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "西部地区"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "中部地区"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "东北地区"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q09-solution.webp",
+								"width": 1277,
+								"height": 594,
+								"alt": "第 9 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列说法错误的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2019 年 1～8 月，全国各地区商品房单价均保持上涨"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2019 年 1～8 月，全国商品房销售额最多的是东部地区"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2018 年 1～8 月，西部地区商品房销售面积约 27248 万平方米"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2019 年 1～7 月，全国房地产开发投资东部地区增速高于东北地区"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q10-solution.webp",
+								"width": 1278,
+								"height": 501,
+								"alt": "第 10 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [17],
+			"material": [
+				{
+					"type": "text",
+					"text": "2022 年 1～10 月，我国软件业务收入 84214 亿元，同比增长 10.0%，增速较前三季度提高 0.2 个百分点。2022 年前三季度，我国软件业务收入 74763 亿元。2022 年 1～10 月，软件业利润总额 10047 亿元，同比增长 4.5%。软件业务出口 427 亿美元，同比增长 5.1%。\n\n分领域看，2022 年 1～10 月，软件产品收入 20737 亿元，同比增长 9.6%，增速较前三季度提高 0.2 个百分点。其中，工业软件产品收入 1861 亿元，同比增长 12.8%。1～10 月，信息技术服务收入 54583 亿元，同比增长 10.1%，增速与前三季度持平，在全行业收入中占比为 64.8%。其中，云计算、大数据服务共实现收入 8234 亿元，同比增长 7.7%；集成电路设计收入 2286 亿元，同比增长 13.0%；电子商务平台技术服务收入 8386 亿元，同比增长 16.5%。1～10 月，信息安全产品和服务收入 1549 亿元，同比增长 9.7%。1～10 月，嵌入式系统软件收入 7344 亿元，同比增长 9.6%。\n\n分地区看，1～10 月，东部地区完成软件业务收入 69464 亿元，同比增长 9.4%；中部地区完成软件业务收入 4045 亿元，同比增长 14.7%；西部地区完成软件业务收入 8831 亿元，同比增长 13.0%；东北地区完成软件业务收入 1874 亿元，同比增长 8.5%。"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年前三季度我国软件业务收入在以下哪个范围内："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "低于 65000 亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "65000 亿元～67000 亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "67000 亿元～69000 亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "高于 69000 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q11-solution.webp",
+								"width": 1280,
+								"height": 694,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [17, 18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年 1～10 月，云计算、大数据服务占信息技术服务收入的比重为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "14%～18%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "18%～22%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "22%～26%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "26%～30%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q12-solution.webp",
+								"width": 928,
+								"height": 75,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 1～10 月，嵌入式系统软件收入比信息安全产品和服务收入多："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "4600 亿元～5000 亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "5000 亿元～5400 亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "5400 亿元～5800 亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "5800 亿元～6200 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q13-solution.webp",
+								"width": 1279,
+								"height": 862,
+								"alt": "第 13 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下饼状图中，能准确反映 2022 年 1～10 月我国四个地区软件业务收入在全国总收入中占比情况的是哪一项："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q14-option-a.webp",
+								"width": 214,
+								"height": 214,
+								"alt": "选项 A 的饼状图：白色略多于一半，竖线次之，网格和黑色较小"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q14-option-b.webp",
+								"width": 210,
+								"height": 211,
+								"alt": "选项 B 的饼状图：白色约七成，网格次之，竖线和黑色较小"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q14-option-c.webp",
+								"width": 211,
+								"height": 214,
+								"alt": "选项 C 的饼状图：白色约四分之三，黑色大于网格和竖线"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q14-option-d.webp",
+								"width": 207,
+								"height": 208,
+								"alt": "选项 D 的饼状图：白色约六分之五，网格次之，竖线和黑色较小"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q14-solution.webp",
+								"width": 1110,
+								"height": 76,
+								"alt": "第 14 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [18, 19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下条件能够从上述材料中推出的是哪一项：\n①2022 年 1～10 月，软件业利润总额同比增量\n②2022 年 1～10 月，软件业务出口增速较前三季度的差值\n③2021 年 1～10 月，工业软件产品收入占软件业务收入的比重\n④2021 年 1～10 月，中部地区完成软件业务收入与东北地区的比值"
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "仅②③"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "仅②④"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "仅①③④"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "①②③④"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q15-solution.webp",
+								"width": 1278,
+								"height": 568,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [19],
+			"material": [
+				{
+					"type": "text",
+					"text": "2023 年，广西进出口总额 6936.49 亿元，比上年增长 7.3%。其中，出口总额 3639.49 亿元，增长 1.5%；进口总额 3297.00 亿元，增长 14.6%；进出口顺差 342.49 亿元。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-06/material-4.webp",
+					"width": 1269,
+					"height": 595,
+					"alt": "第 16～20 题共用材料：2022、2023 年广西对主要国家和地区进出口额表"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [19, 20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年，广西进出口顺差约为多少亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "788"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "746"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "723"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "709"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q16-solution.webp",
+								"width": 1181,
+								"height": 544,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年，广西对表中的国家和地区进出口总额同比增长超过 15%的有几个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q17-solution.webp",
+								"width": 1277,
+								"height": 1217,
+								"alt": "第 17 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年，下列哪个国家或地区自广西进口总额同比增长最快："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "东盟"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "欧盟"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "大洋洲"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "非洲"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：注意主客体颠倒，题干中“自广西进口总额”等价于“广西对其出口”，即应该计算广西出口额的增长率。东盟≈17%，欧盟、大洋洲下降，非洲≈35%，因此本题正确答案为 D。"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年，广西自东盟进口额占广西进口总额的比重同比："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "上升 3 个百分点以上"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "上升 6 个百分点以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "下降 3 个百分点以上"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "下降 6 个百分点以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q19-solution.webp",
+								"width": 1277,
+								"height": 248,
+								"alt": "第 19 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据以上材料，可以推出："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2023 年，广西月均进出口额不足 550 亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2023 年，广西对韩国出口额同比增速高于当年出口总额的增速"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2022 年，广西对大洋洲进口额占当年进口总额的 10%以上"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2022 年，广西对日本出口额约为自日本进口额的 1.3 倍"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-06/q20-solution.webp",
+								"width": 1278,
+								"height": 508,
+								"alt": "第 20 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}

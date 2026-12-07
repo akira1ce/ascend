@@ -1,0 +1,1056 @@
+{
+	"id": "sea-sea-brush-training-05",
+	"title": "海海刷 · 套题训练 5",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [1],
+			"material": [
+				{
+					"type": "text",
+					"text": "国家统计局公布的全国粮食生产数据显示，2018 年全国粮食播种面积 175555 万亩，比 2017 年下降 0.8%。全国粮食单位面积产量 375 公斤/亩，比 2017 年增长 0.2%。谷物单位面积产量 408 公斤/亩，比 2017 年增长 0.3%。粮食总产量 6579 亿公斤，比 2017 年下降 0.6%；其中谷物（包括稻谷，小麦，玉米、大麦、高粱、荞麦、燕麦等）总产量 6102 亿公斤，比 2017 年下降 0.8%。全年粮食产量虽有所下降，但减幅不大，仍处于高位水平，属于丰收年景。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-05/material-1.webp",
+					"width": 1249,
+					"height": 661,
+					"alt": "第 1～5 题共用材料：2014～2018 年粮食播种面积及产量图"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-05/material-1-2.webp",
+					"width": 907,
+					"height": 752,
+					"alt": "第 1～5 题共用材料：2018 年全国粮食种植及产量情况表"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2015～2017 年三年，全国粮食总产量平均增长率约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0.08%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1.06%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1.14%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3.4%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q01-solution.webp",
+								"width": 1279,
+								"height": 1098,
+								"alt": "第 1 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年全国谷物总产量占全国粮食总产量的比重，较上一年约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "增长 0.19%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "减少 0.19%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "增长 0.26%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "减少 0.26%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q02-solution.webp",
+								"width": 1277,
+								"height": 196,
+								"alt": "第 2 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [2, 3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年夏粮的播种面积和总产量分别占全国粮食播种面积和总产量的比重约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "25.1%和 22.8%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "25.1%和 21.1%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "21.1%和 19.6%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "22.8%和 21.1%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q03-solution-2.webp",
+								"width": 1279,
+								"height": 281,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "若 2018 年稻谷的总产量同比增长 0.5%，那么稻谷的总产量拉动谷物总产量增长了："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0.154%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "0.164%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "0.172%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "0.185%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q04-solution.webp",
+								"width": 1280,
+								"height": 327,
+								"alt": "第 4 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2014 年粮食播种面积同比增长了 1.3%，2018 年的粮食播种面积比 2013 年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "增加了约 1653 亩"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "增加了约 2260 万亩"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "下降了约 0.94%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "增长了约 1%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q05-solution.webp",
+								"width": 1279,
+								"height": 391,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [3, 4],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-05/material-2.webp",
+					"width": 1269,
+					"height": 406,
+					"alt": "第 6～10 题共用材料：2008～2022 年 R、S、T 三市技术市场成交额情况表（表头及 2008～2013 年）"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-05/material-2-2.webp",
+					"width": 1269,
+					"height": 464,
+					"alt": "第 6～10 题共用材料：三市技术市场成交额情况表（2014～2022 年续表）"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年，表中所列三市技术市场成交额之和比上年增长了："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 15%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "15%～20%之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "20%～25%之间"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "超过 25%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q06-solution.webp",
+								"width": 1214,
+								"height": 76,
+								"alt": "第 6 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [4, 5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018～2022 年，R 市技术市场成交额高于三市技术市场成交额总和的 2/3 的年份有多少个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q07-solution.webp",
+								"width": 1278,
+								"height": 499,
+								"alt": "第 7 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q07-solution-2.webp",
+								"width": 619,
+								"height": 306,
+								"alt": "第 7 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016～2020 年期间，R 市技术市场年平均成交额比 S 市约多多少万亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0.34 万亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "0.39 万亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "0.44 万亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "0.49 万亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q08-solution.webp",
+								"width": 1278,
+								"height": 477,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2009～2022 年，技术市场成交额同比增速最大的是哪一项："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "R 市，2012 年"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "S 市，2021 年"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "T 市，2011 年"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "T 市，2012 年"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：本题为增长率的比较问题。定位材料图表可知，只有 B 选项的同比增速大于 50%，其他选项均未到 50%，故而选择 B 选项。\n\nTip：注意找准数值"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [5, 6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下柱状图反映了哪一时间段内，哪一城市技术市场成交额同比增量的变化情况："
+						},
+						{
+							"type": "image",
+							"src": "/sea-sea-brush/data-analysis/training-05/q10-prompt.webp",
+							"width": 544,
+							"height": 323,
+							"alt": "第 1、2、3 年的技术市场成交额同比增量柱形图：三根柱依次变高，第 1 年至第 2 年的升幅更大"
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2013～2015 年，S 市"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2015～2017 年，T 市"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2017～2019 年，R 市"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2019～2021 年，T 市"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q10-solution.webp",
+								"width": 1277,
+								"height": 672,
+								"alt": "第 10 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [6],
+			"material": [
+				{
+					"type": "text",
+					"text": "2023 年国内出游 48.9 亿人次，比上年增长 93.3%。其中，城镇居民国内出游 37.6 亿人次，增长 94.9%；农村居民国内出游 11.3 亿人次，增长 88.5%。国内出游总花费 49133 亿元，增长 140.3%。其中，城镇居民出游花费 41780 亿元，增长 147.5%；农村居民出游花费 7353 亿元，增长 106.4%。\n\n2023 年入境游客 8203 万人次，总花费 530 亿美元。其中，外国人 1378 万人次；港澳台同胞 6825 万人次。国内居民出境 10096 万人次。其中，因私出境 9684 万人次；赴港澳台出境 7704 万人次。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-05/material-3.webp",
+					"width": 1243,
+					"height": 469,
+					"alt": "第 11～15 题共用材料：2019～2023 年国内出游人次及其增长速度图"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [6, 7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年国内出游平均每人次花费比上年增加多少元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "197 元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "237 元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "276 元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "308 元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q11-solution.webp",
+								"width": 1276,
+								"height": 252,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年国内居民因私赴港澳台出境人次至少有多少万人："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "6694 万"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "6893 万"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "7025 万"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "7292 万"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q12-solution.webp",
+								"width": 1277,
+								"height": 213,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年国内出游人次比 2020～2022 年的平均水平多多少："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "64.1%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "69.4%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "73.5%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "78.9%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q13-solution.webp",
+								"width": 1276,
+								"height": 184,
+								"alt": "第 13 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "按 2019 年的同比增速推算，未来国内出游人次首次达到或超过 2019 年水平的年份是哪一年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2024 年"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2025 年"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2026 年"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2027 年"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q14-solution.webp",
+								"width": 1277,
+								"height": 119,
+								"alt": "第 14 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [7, 8],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列判断错误的是哪一项："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2023 年入境游客的平均花费是 646 美元/人次"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2023 年港澳台同胞入境旅游人次是外国人的 4.95 倍"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2019～2023 年国内出游人次的年平均增长率是 8.1%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2023 年国内出游人次中城镇居民所占比重较上年有所上升"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q15-solution-2.webp",
+								"width": 1278,
+								"height": 756,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [8],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-05/material-4.webp",
+					"width": 1267,
+					"height": 941,
+					"alt": "第 16～20 题共用材料：2021 年全国及部分省级行政区中小学阶段生均一般公共预算教育经费及同比增速表"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [8, 9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年，全国普通小学生均一般公共预算教育经费比 2020 年增长了："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 220 元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "220～250 元之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "250～280 元之间"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "280 元以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q16-solution.webp",
+								"width": 893,
+								"height": 750,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "表中所列 7 个省级行政区中，2021 年 4 类学校生均一般公共预算教育经费均高于全国平均水平的省级行政区有多少个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q17-solution.webp",
+								"width": 1277,
+								"height": 907,
+								"alt": "第 17 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [10],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "将①重庆、②四川、③贵州和④云南按 2021 年普通高中和中等职业学校生均一般公共预算教育经费的比值从高到低排列，以下正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "①②③④"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "②①④③"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "④③②①"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "③④①②"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q18-solution.webp",
+								"width": 1276,
+								"height": 163,
+								"alt": "第 18 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [10],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "如 2021 年之后各年均保持 2021 年同比增量不变，则 2024 年重庆普通小学生均一般公共预算教育经费将："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "低于 1.5 万元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "在 1.5～1.55 万元之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "在 1.55～1.6 万元之间"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "超过 1.6 万元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q19-solution.webp",
+								"width": 1277,
+								"height": 944,
+								"alt": "第 19 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [10, 11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "关于 2021 年表中 7 个省级行政区中小学阶段生均一般公共预算教育经费状况，能够从上述材料中推出的是哪一项："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "北京普通小学生均经费同比增量高于天津"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "河北普通高中生均经费同比下降了 1000 元以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "普通初中生均经费同比增速快于普通小学的省级行政区正好有 3 个"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "普通小学生均经费最高和最低的省级行政区生均经费差值不到 3 万元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-05/q20-solution.webp",
+								"width": 1278,
+								"height": 704,
+								"alt": "第 20 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}
