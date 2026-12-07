@@ -1,7 +1,7 @@
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { subjects } from "./data";
+import { subjects } from "./util";
 
 export const metadata: Metadata = {
 	title: "海海刷 · ASCEND",
@@ -32,8 +32,8 @@ export default function SeaSeaBrushPage() {
 								<span className="text-muted-foreground font-mono text-sm tabular-nums">共 {subject.papers.length} 套</span>
 							</div>
 							<ul>
-								{subject.papers.map(({ slug, paper }) => (
-									<li key={paper.id} className="border-border border-b">
+								{subject.papers.map(({ id, slug, title, questionCount, referenceMinutes }) => (
+									<li key={id} className="border-border border-b">
 										<Link
 											href={`/sea-sea-brush/${subject.slug}/${slug}`}
 											className="group hover:bg-muted/50 focus-visible:ring-ring grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-4 px-2 py-5 outline-none focus-visible:ring-2 sm:gap-7 sm:px-4 sm:py-7"
@@ -45,9 +45,9 @@ export default function SeaSeaBrushPage() {
 												{slug}
 											</span>
 											<div>
-												<h3 className="text-lg font-semibold sm:text-xl">{paper.title}</h3>
+												<h3 className="text-lg font-semibold sm:text-xl">{title}</h3>
 												<p className="text-muted-foreground mt-1 text-sm">
-													{paper.questions.length} 题{paper.referenceMinutes ? ` · 参考 ${paper.referenceMinutes} 分钟` : ""}
+													{questionCount} 题{referenceMinutes ? ` · 参考 ${referenceMinutes} 分钟` : ""}
 												</p>
 											</div>
 											<ArrowRight

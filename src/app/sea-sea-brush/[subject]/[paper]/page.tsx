@@ -2,7 +2,7 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PracticeSession } from "../../components/practice-session";
-import { getPaperBySlug, subjects } from "../../data";
+import { getPaperEntry, loadPaper, subjects } from "../../util";
 
 export function generateStaticParams() {
 	return subjects.flatMap((subject) => subject.papers.map(({ slug }) => ({ subject: subject.slug, paper: slug })));
@@ -10,15 +10,16 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/sea-sea-brush/[subject]/[paper]">) {
 	const { subject, paper } = await params;
-	const entry = getPaperBySlug(subject, paper);
-	return entry ? { title: `${entry.paper.title} · ASCEND` } : {};
+	const match = getPaperEntry(subject, paper);
+	return match ? { title: `${match.entry.title} · ASCEND` } : {};
 }
 
 export default async function SeaSeaBrushPaperPage({ params }: PageProps<"/sea-sea-brush/[subject]/[paper]">) {
 	const { subject: subjectSlug, paper: paperSlug } = await params;
-	const entry = getPaperBySlug(subjectSlug, paperSlug);
-	if (!entry) notFound();
-	const { subject, paper } = entry;
+	const match = getPaperEntry(subjectSlug, paperSlug);
+	if (!match) notFound();
+	const { subject, entry } = match;
+	const paper = await loadPaper(entry);
 
 	return (
 		<main className="mx-auto min-h-screen w-full max-w-6xl px-5 pt-6 pb-20 sm:px-8 sm:pt-9">
