@@ -123,6 +123,22 @@ export const subjects: { slug: string; title: string; papers: PaperEntry[] }[] =
 				referenceMinutes: 30,
 				load: () => import("./papers/data-analysis/training-10.json"),
 			},
+			{
+				slug: "training-11",
+				id: "sea-sea-brush-training-11",
+				title: "海海刷 · 套题训练 11",
+				questionCount: 20,
+				referenceMinutes: 30,
+				load: () => import("./papers/data-analysis/training-11.json"),
+			},
+			{
+				slug: "training-12",
+				id: "sea-sea-brush-training-12",
+				title: "海海刷 · 套题训练 12",
+				questionCount: 20,
+				referenceMinutes: 30,
+				load: () => import("./papers/data-analysis/training-12.json"),
+			},
 		],
 	},
 ];

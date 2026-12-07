@@ -1,0 +1,1075 @@
+{
+	"id": "sea-sea-brush-training-12",
+	"title": "海海刷 · 套题训练 12",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [14],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-12/material-1.webp",
+					"width": 1240,
+					"height": 642,
+					"alt": "图 1：2015～2019 年我国电影票房及观影人次"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-12/material-1-2.webp",
+					"width": 1247,
+					"height": 612,
+					"alt": "图 2：2015～2019 年我国上映电影构成"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "若电影票房按“观影人次×平均票价”计算，则 2019 年电影平均票价比 2015 年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "高 2.2 元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "高 3.9 元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "低 2.2 元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "低 3.9 元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q01-solution.webp",
+								"width": 1479,
+								"height": 153,
+								"alt": "第 1 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016～2019 年，电影票房同比增幅最低的年份，当年观影人次的同比增幅为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0.6%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "6.9%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "8.9%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "18.1%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q02-solution.webp",
+								"width": 1473,
+								"height": 153,
+								"alt": "第 2 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016～2019 年，上映电影数同比增幅超过 10%的年份有几个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q03-solution.webp",
+								"width": 1477,
+								"height": 214,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016～2019 年，下列指标中，与下方折线图的变化趋势最相符的是："
+						},
+						{
+							"type": "image",
+							"src": "/sea-sea-brush/data-analysis/training-12/q04-prompt.webp",
+							"width": 453,
+							"height": 186,
+							"alt": "2016～2019 年折线图：先上升至峰值，再连续两年下降至最低点"
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "上映国产电影数"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "电影观影人次同比增量"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "电影平均票价"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "上映进口电影数同比增量"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【参考解析】A 选项：根据图表二观察可得，上映国产电影数 2017 年的 355 部＜2016 年的 381 部，是先下降，再上升，不符合折线图，排除；B 选项：电影观影人次同比增量分别为 11、25、9、1，符合折线图规律，当选。"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [15, 16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据上图，下列说法正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2015～2019 年，上映电影数与电影票房的变化趋势一致"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2016～2019 年，观影人次同比增长最快的一年，其电影票房及上映电影数均同比增长最快"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2015～2019 年，上映电影平均票房均超 1 亿元/部"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2015～2019 年，当年电影票房超过五年年均电影票房的年份有 3 个"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q05-solution.webp",
+								"width": 648,
+								"height": 54,
+								"alt": "第 5 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q05-solution-2.webp",
+								"width": 1478,
+								"height": 1022,
+								"alt": "第 5 题原卷解析（续）"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [16],
+			"material": [
+				{
+					"type": "text",
+					"text": "2021 年 1～8 月，我国进出口总值 24.78 万亿元人民币，同比增长 23.7%，比 2019 年同期增长 22.8%。其中，出口 13.56 万亿元，同比增长 23.2%，比 2019 年同期增长 23.8%；进口 11.22 万亿元，同比增长 24.4%，比 2019 年同期增长 21.8%。\n\n8 月份，我国进出口总值 3.43 万亿元，同比增长 18.9%，环比增长 5%，比 2019 年同期增长 26.1%。其中，出口 1.9 万亿元，同比增长 15.7%，环比增长 4.9%，比 2019 年同期增长 28.6%；进口 1.53 万亿元，同比增长 23.1%，环比增长 5.1%，比 2019 年同期增长 23.1%。\n\n2021 年 1～8 月，我国一般贸易进出口 15.36 万亿元，同比增长 26.9%，比去年同期提升 1.6 个百分点。其中，出口 8.3 万亿元，增长 26.3%；进口 7.06 万亿元，增长 27.7%。同期，加工贸易进出口 5.29 万亿元，增长 13%，下滑 2 个百分点。其中，出口 3.3 万亿元，增长 10.9%；进口 1.99 万亿元，增长 16.6%。此外，我国以保税物流方式进出口 3.07 万亿元，增长 28.4%。其中，出口 1.11 万亿元，增长 37.7%；进口 1.96 万亿元，增长 23.6%。\n\n2021 年 1～8 月，东盟为我第一大贸易伙伴，我国与东盟贸易总值 3.59 万亿元，增长 22.8%。其中，对东盟出口 1.98 万亿元，增长 21.3%；自东盟进口 1.61 万亿元，增长 24.8%。"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年 1～8 月，我国贸易顺差在以下哪个范围内："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 0.5 万亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "0.5～1.0 万亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1.0～1.5 万亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1.5 万亿元以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q06-solution.webp",
+								"width": 1479,
+								"height": 592,
+								"alt": "第 6 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年上半年，我国进出口总值约为多少万亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "18.1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "18.9"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "19.3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "20.4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q07-solution.webp",
+								"width": 1478,
+								"height": 563,
+								"alt": "第 7 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [17, 18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年 1～8 月，我国一般贸易出口额约是加工贸易的多少倍："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1.5"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1.9"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2.2"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2.5"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q08-solution.webp",
+								"width": 1396,
+								"height": 55,
+								"alt": "第 8 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q08-solution-2.webp",
+								"width": 907,
+								"height": 76,
+								"alt": "第 8 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 1～8 月，我国对东盟出口额占出口总额的比重比上年约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "增加了 2 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "减少了 2 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "增加了 0.2 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "减少了 0.2 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q09-solution.webp",
+								"width": 1462,
+								"height": 120,
+								"alt": "第 9 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [18, 19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "能够从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2021 年 8 月，我国贸易顺差比 7 月略有减小"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2020 年 1～8 月，我国进出口贸易总值同比有所下降"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2019 年 1～8 月，我国一般贸易进出口总值超过 13 万亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2021 年 1～8 月，我国以保税物流方式进出口总值同比增量是加工贸易同比增量的 2 倍以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q10-solution.webp",
+								"width": 1479,
+								"height": 1122,
+								"alt": "第 10 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q10-solution-2.webp",
+								"width": 1475,
+								"height": 120,
+								"alt": "第 10 题原卷解析（续）"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [19],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-12/material-3.webp",
+					"width": 1345,
+					"height": 400,
+					"alt": "表 1：2016 年广东各区域主要经济总量指标"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-12/material-3-2.webp",
+					"width": 1345,
+					"height": 247,
+					"alt": "表 2：2012～2018 年广东珠三角与粤东西北地区生产总值（含注释）"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年，广东省生产总值同比增长："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "6.2%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "6.8%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "7.2%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "7.7%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q11-solution.webp",
+								"width": 1471,
+								"height": 169,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年，珠三角地区下列经济指标占全省总额的比重，与珠三角地区生产总值占全省生产总值的比重最接近的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "固定资产投资"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "房地产开发投资"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "社会消费品零售总额"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "进出口总额"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q12-solution.webp",
+								"width": 1473,
+								"height": 175,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [19, 20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2013～2018 年，粤东西北地区生产总值同比增速最快的年份是哪年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2013"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2014"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2017"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2018"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q13-solution.webp",
+								"width": 1478,
+								"height": 153,
+								"alt": "第 13 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年，广东各区域按社会消费品零售总额与地区生产总值的比值由大到小排列，依次为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "珠三角＞粤北山区＞东翼＞西翼"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "珠三角＞粤北山区＞西翼＞东翼"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "东翼＞西翼＞珠三角＞粤北山区"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "东翼＞西翼＞粤北山区＞珠三角"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q14-solution.webp",
+								"width": 1479,
+								"height": 153,
+								"alt": "第 14 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据上表，下列说法正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2016 年，珠三角地方一般公共预算收入比粤东西北地区多 7.0 倍"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2012～2018 年，珠三角与粤东西北地区生产总值的差距逐年缩小"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "按 2018 年珠三角地区生产总值的同比增速，预计 2020 年珠三角地区生产总值将突破 9 万亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2016 年，广东省固定资产投资 30008.86 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q15-solution.webp",
+								"width": 1480,
+								"height": 704,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [21],
+			"material": [
+				{
+					"type": "text",
+					"text": "2023 年，全国软件和信息技术服务业规模以上企业超 3.8 万家，累计完成软件业务收入 123258 亿元，同比增长 13.4%，较上年同期增长 2.2 个百分点。\n\n四个领域分别由软件产品、信息技术服务、信息安全产品和服务、嵌入式系统软件组成。软件产品实现收入 29030 亿元，同比增长 11.1%，较上年同期增长 1.2 个百分点。其中，工业软件产品实现收入 2824 亿元，同比增长 12.3%。\n\n信息技术服务收入 81226 亿元，同比增长 14.7%，其中云服务、大数据服务共实现收入 12470 亿元，同比增长 15.4%；集成电路设计收入 3069 亿元，同比增长 6.4%；电子商务平台技术服务收入 11789 亿元，同比增长 9.6%。\n\n信息安全产品实现收入 2232 亿元，同比增长 12.4%，较上年同期增长 2.0 个百分点。\n\n嵌入式系统软件产品实现收入 10770 亿元，同比增长 10.6%，较上年同期下降 0.7 个百分点。"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年，全国软件和信息技术服务业规模以上企业的软件业务收入约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 9 万亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "9 万亿～10 万亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "10 万亿～11 万亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "11 万亿元以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q16-solution.webp",
+								"width": 1478,
+								"height": 637,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年工业软件产品实现收入占软件产品收入的比重比上一年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "上升不到 0.12 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "上升 0.12 个百分点以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "下降不到 0.12 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "下降 0.12 个百分点以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q17-solution.webp",
+								"width": 1454,
+								"height": 136,
+								"alt": "第 17 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [22],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下饼图中能准确反映 2023 年软件业务四个领域收入占比情况的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q18-option-a.webp",
+								"width": 299,
+								"height": 300,
+								"alt": "选项 A：饼图，白、浅灰、深灰、黑色扇区依次约占 72%、12%、13%、3%"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q18-option-b.webp",
+								"width": 298,
+								"height": 299,
+								"alt": "选项 B：饼图，白、浅灰、深灰、黑色扇区依次约占 63%、8%、24%、5%"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q18-option-c.webp",
+								"width": 299,
+								"height": 300,
+								"alt": "选项 C：饼图，白、浅灰、深灰、黑色扇区依次约占 65%、8%、24%、3%"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q18-option-d.webp",
+								"width": 303,
+								"height": 304,
+								"alt": "选项 D：饼图，白、浅灰、深灰、黑色扇区依次约占 54%、8%、28%、9%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q18-solution.webp",
+								"width": 1478,
+								"height": 537,
+								"alt": "第 18 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [22],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年，云服务、大数据服务共实现收入是集成电路设计收入的："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 3 倍"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "3～3.5 倍"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3.5～4 倍"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4 倍以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q19-solution.webp",
+								"width": 835,
+								"height": 76,
+								"alt": "第 19 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [22, 23, 24],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下信息，可以推出的是：\n①2022 年，信息技术服务收入同比增长 11.2%以上\n②2023 年，电子商务平台技术服务收入同比增长 1200 亿元以上\n③2023 年，嵌入式系统软件产品实现收入同比增量大于 2022 年水平"
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0 项"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1 项"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2 项"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3 项"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q20-solution.webp",
+								"width": 1479,
+								"height": 1883,
+								"alt": "第 20 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-12/q20-solution-2.webp",
+								"width": 495,
+								"height": 119,
+								"alt": "第 20 题原卷解析（续）"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}

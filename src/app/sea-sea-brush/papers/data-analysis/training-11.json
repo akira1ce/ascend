@@ -1,0 +1,1064 @@
+{
+	"id": "sea-sea-brush-training-11",
+	"title": "海海刷 · 套题训练 11",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [1],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-11/material-1.webp",
+					"width": 1288,
+					"height": 680,
+					"alt": "图 1：2013～2018 年我国原油生产情况"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-11/material-1-2.webp",
+					"width": 1285,
+					"height": 681,
+					"alt": "图 2：2013～2018 年我国原油加工情况"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [1, 2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "与 2013 年相比，2018 年我国原油产量增幅较原油加工量增幅小多少个百分点："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "16.6"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "36.2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "39.4"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "41.5"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q01-solution.webp",
+								"width": 1473,
+								"height": 400,
+								"alt": "第 1 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2014～2018 年，原油产量和原油加工量的同比增速均高于上年的年份有多少个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q02-solution.webp",
+								"width": 1409,
+								"height": 1240,
+								"alt": "第 2 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2013～2018 年，我国原油年均产量约为多少万吨："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "19825"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "19981"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "20163"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "20274"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q03-solution.webp",
+								"width": 1478,
+								"height": 531,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [3, 4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2015～2018 年，我国原油加工量年均增长约百分之多少："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "3.0%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "4.1%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "5.0%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "6.2%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q04-solution.webp",
+								"width": 1479,
+								"height": 939,
+								"alt": "第 4 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q04-solution-2.webp",
+								"width": 1479,
+								"height": 512,
+								"alt": "第 4 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据上图，下列说法正确的是哪一项："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2015～2018 年，我国原油产量同比降幅逐年收窄"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2013～2018 年，我国原油产量与原油加工量相差最少的年份是 2013 年"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2013～2018 年，我国原油产量与原油加工量呈负相关"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2018 年，我国原油产量为原油加工量的 35%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q05-solution.webp",
+								"width": 1478,
+								"height": 603,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [5],
+			"material": [
+				{
+					"type": "text",
+					"text": "2023 年前三季度。S 省 1627 家规模以上文化及相关产业企业（以下简称“文化企业”）实现营业收入 862.76 亿元，比上年同期增长 7.0%，低于全国总体水平 0.7 个百分点，增速较第一季度和上半年分别回落 3.8 和 1.9 个百分点。\n\n分产业类型看，文化服务业企业共 1076 家，实现营业收入 409.84 亿元，比上年同期增长 6.7%。文化批发和零售业企业共 321 家，实现营业收入 190.49 亿元，比上年同期增长 27.6%，文化制造业企业共 230 家，实现营业收入 262.42 亿元，比上年同期下降 3.9%。\n\n分领域看，文化核心领域实现营业收入 533.10 亿元。比上年同期增长 13.0%，增速高于上年同期 4.3 个百分点；文化相关领域实现营业收入 329.66 亿元，比上年同期下降 1.6%。\n\n在文化核心领域中，文化传播渠道，创意设计服务，新闻信息服务，文化娱乐休闲服务，内容创作生产和文化投资运营 6 个行业营业收入分别为 172.24 亿元、132.86 亿元、104.88 亿元、32.66 亿元、81.03 亿元和 9.43 亿元，分别比上年同期增长 28.2%、8.3%、3.0%、12.6%、9.3%和-2.1%。在文化相关领域中，文化装备生产，文化消费终端生产，文化辅助生产和中介服务 3 个行业营业收入分别为 99.45 亿元、92.78 亿元和 137.43 亿元，分别比上年同期增长 19.6%、0.1%和-13.6%。"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年前三季度，S 省平均每家文化企业实现营业收入在以下哪个范围内："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 0.5 亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "0.5 亿元～1 亿元之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1 亿元～1.5 亿元之间"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "超过 1.5 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q06-solution.webp",
+								"width": 1476,
+								"height": 148,
+								"alt": "第 6 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [5, 6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年前三季度，S 省文化相关领域实现营业收入比文化核心领域："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "低不到 50%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "低 50%以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "高不到 50%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "高 50%以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q07-solution.webp",
+								"width": 1480,
+								"height": 249,
+								"alt": "第 7 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q07-solution-2.webp",
+								"width": 1046,
+								"height": 446,
+								"alt": "第 7 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "将 S 省①创意设计服务、②文化装备生产、③文化消费终端生产和④文化辅助生产和中介服务，按 2022 年前三季度营业收入从高到低排列，以下正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "①②④③"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "①④②③"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "④①②③"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "④①③②"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q08-solution.webp",
+								"width": 1478,
+								"height": 439,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [6, 7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下饼图中，最能准确反映 2023 年前三季度 S 省文化企业营业收入中三个产业类型占比情况的是哪一项："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q09-option-a.webp",
+								"width": 305,
+								"height": 304,
+								"alt": "选项 A：饼图，白、灰、黑色扇区依次约占 53%、34%、13%"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q09-option-b.webp",
+								"width": 302,
+								"height": 302,
+								"alt": "选项 B：饼图，白、灰、黑色扇区依次约占 64%、23%、13%"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q09-option-c.webp",
+								"width": 299,
+								"height": 300,
+								"alt": "选项 C：饼图，白、灰、黑色扇区依次约占 47%、22%、31%"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q09-option-d.webp",
+								"width": 303,
+								"height": 304,
+								"alt": "选项 D：饼图，白、灰、黑色扇区依次约占 30%、23%、48%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q09-solution.webp",
+								"width": 1479,
+								"height": 558,
+								"alt": "第 9 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下信息中，能够从上述材料中推出的有多少项：\n①2021 年前三季度 S 省文化核心领域实现营业收入\n②2023 年上半年 S 省文化企业实现营业收入同比增速\n③2023 年前三季度全国文化企业实现营业收入同比增速"
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q10-solution.webp",
+								"width": 1480,
+								"height": 639,
+								"alt": "第 10 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [8],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-11/material-3.webp",
+					"width": 1274,
+					"height": 681,
+					"alt": "2022 年 1～10 月 H 国发电量及水力发电量占发电量比重"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [8],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年 3 月，H 国发电量比同年 1～2 月月均发电量："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "低不到 200 亿千瓦时"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "低 200 亿千瓦时以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "高不到 200 亿千瓦时"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "高 200 亿千瓦时以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q11-solution.webp",
+								"width": 1477,
+								"height": 168,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [8],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下月份中，除水力发电量以外的 H 国其他类型总发电量最高的月份是哪个月："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "6 月"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "7 月"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "8 月"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "9 月"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q12-solution.webp",
+								"width": 1479,
+								"height": 249,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [8, 9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年 4～10 月，H 国发电量环比增速大于 10%的月份有多少个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q13-solution.webp",
+								"width": 1470,
+								"height": 380,
+								"alt": "第 13 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年第二季度各月，H 国水力发电量："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "持续上升"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "持续下降"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "先升后降"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "先降后升"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q14-solution.webp",
+								"width": 1478,
+								"height": 898,
+								"alt": "第 14 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [9, 10],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年，H 国累计水力发电量第一次超过 5000 亿千瓦时是在哪个月："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "5 月"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "6 月"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "7 月"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "8 月"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q15-solution-2.webp",
+								"width": 1478,
+								"height": 496,
+								"alt": "第 15 题原卷解析（续）"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [10],
+			"material": [
+				{
+					"type": "text",
+					"text": "2021 年 1～5 月，我国企业承接服务外包合同额 6491 亿元人民币（币种下同），执行额 4069 亿元，分别同比增长 39.0%和 30.8%，比 2019 年同期分别增长 34.7%和 42.9%。其中，承接离岸服务外包合同额 3648 亿元，执行额 2376 亿元，分别同比增长 25.9%和 24.4%。\n\n从结构看，1～5 月，我国企业承接离岸信息技术外包（ITO）、业务流程外包（BPO）和知识流程外包 （KPO）执行额分别为 1104 亿元、428 亿元和 844 亿元，分别同比增长 31.0%、17.0%和 20.3%。\n\n从地域看，1～5 月，全国 31 个服务外包示范城市总计承接离岸服务外包合同额 3046 亿元，执行额 2042 亿元，分别同比增长 23.0%和 23.0%，占全国总额的 83.5%和 85.9%，长三角地区承接离岸服务外包合同额 1656 亿元，执行额 1214 亿元，分别同比增长 13.5%和 20.9%。\n\n从市场看，1～5 月，我国承接美国、中国香港、欧盟离岸外包执行额分别为 523 亿元、467 亿元和 300 亿元，合计占我国离岸服务外包执行额的 54.3%，分别同比增长 24.6%、31.9%和 14.3%，我国承接“一带一路”国家离岸外包合同额 714 亿元，执行额 424 亿元，分别同比增长 61.0%和 24.6%。\n\n从就业看，截至 5 月，我国服务外包累计吸纳从业人员达 1326 万人。2021 年 1～5 月，服务外包新增从业人员 35.3 万人。"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [10, 11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 1～5 月，我国承接非“一带一路”国家离岸外包合同额同比增速约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "19.6%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "24.6%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "43.5%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "61.0%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q16-solution.webp",
+								"width": 1475,
+								"height": 861,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [11, 12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 1～5 月，下列项目对我国承接离岸服务外包执行额增长的贡献率最大的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "我国承接美国离岸外包"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "长三角地区承接的离岸服务外包"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "我国企业承接离岸信息技术外包（ITO）"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "31 个服务外包示范城市承接离岸服务外包"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q17-solution.webp",
+								"width": 1478,
+								"height": 574,
+								"alt": "第 17 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q17-solution-2.webp",
+								"width": 1290,
+								"height": 184,
+								"alt": "第 17 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年 1～5 月，我国企业承接服务外包合同额与执行额之差："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不超过 1500 亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "在 1500～1800 亿元之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "在 1800～2100 亿元之间"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "超过 2100 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q18-solution.webp",
+								"width": 1474,
+								"height": 656,
+								"alt": "第 18 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [12, 13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 1～5 月，我国承接下列国家或地区离岸外包执行额同比增量从高到低排序正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "美国、中国香港、欧盟"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "美国、中国香港、“一带一路”国家"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "中国香港、美国、“一带一路”国家"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "美国、欧盟，“一带一路”国家"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q19-solution.webp",
+								"width": 1480,
+								"height": 509,
+								"alt": "第 19 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q19-solution-2.webp",
+								"width": 1479,
+								"height": 249,
+								"alt": "第 19 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "能够从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2021 年 1～5 月，我国企业承接服务外包合同额同比增速比上年提高了 4.3 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2021 年 1～5 月，我国服务外包业从业人员人均承接服务外包合同额约为 4.9 万元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2021 年 1～5 月，我国服务外包累计吸纳从业人员中只有 2.6%的人是非新增从业人员"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2021 年 1～5 月，31 个服务外包示范城市总计承接离岸服务外包合同额、执行额占全国总额的比重均不高于上年同期水平"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-11/q20-solution.webp",
+								"width": 1479,
+								"height": 1053,
+								"alt": "第 20 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}
