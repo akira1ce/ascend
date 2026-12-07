@@ -1,7 +1,7 @@
 "use client";
 
+import { Button } from "@animate-ui/react/primitives/buttons/button";
 import { useEffect, useRef, useState } from "react";
-import { Button } from "@/components/ui/button";
 import { type Choices, isChoices, type Paper } from "../types";
 import { QuestionCard } from "./question-card";
 import { QuestionNavigation } from "./question-navigation";
@@ -89,8 +89,8 @@ export function PracticeSession({ paperId, questions }: { paperId: string; quest
 						</p>
 					</div>
 					<Button
-						variant="outline"
-						className="rounded-none border-dashed shadow-none"
+						type="button"
+						className="bg-background hover:bg-accent hover:text-accent-foreground focus-visible:ring-ring/50 dark:border-input dark:bg-input/30 dark:hover:bg-input/50 inline-flex h-9 shrink-0 items-center border border-dashed px-4 text-sm font-medium whitespace-nowrap transition-colors outline-none focus-visible:ring-[3px]"
 						onClick={() => {
 							saveDraft();
 							setSubmitted(false);
@@ -123,11 +123,18 @@ export function PracticeSession({ paperId, questions }: { paperId: string; quest
 						/>
 					))}
 					<div className="flex items-center justify-between gap-3 lg:hidden">
-						<Button variant="outline" asChild className="rounded-none border-dashed shadow-none">
+						<Button
+							asChild
+							className="bg-background hover:bg-accent hover:text-accent-foreground focus-visible:ring-ring/50 dark:border-input dark:bg-input/30 dark:hover:bg-input/50 inline-flex h-9 shrink-0 items-center border border-dashed px-4 text-sm font-medium whitespace-nowrap transition-colors outline-none focus-visible:ring-[3px]"
+						>
 							<a href="#question-map">返回答题卡</a>
 						</Button>
 						{!submitted && (
-							<Button onClick={submit} className="rounded-none">
+							<Button
+								type="button"
+								onClick={submit}
+								className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 h-9 shrink-0 px-4 text-sm font-medium transition-colors outline-none focus-visible:ring-[3px]"
+							>
 								交卷
 							</Button>
 						)}

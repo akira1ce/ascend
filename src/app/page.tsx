@@ -1,9 +1,9 @@
 "use client";
 
+import { Button } from "@animate-ui/react/primitives/buttons/button";
 import { ArrowDown, ArrowRight, BookOpen, Calculator, ClipboardList } from "lucide-react";
 import { motion, MotionConfig } from "motion/react";
 import Link from "next/link";
-import { Button } from "@/components/ui/button";
 
 const easeOut = [0.16, 1, 0.3, 1] as const;
 
@@ -121,7 +121,10 @@ export default function Home() {
 					</div>
 
 					<motion.div variants={revealItem} className="absolute bottom-5">
-						<Button asChild variant="ghost" size="icon" className="active:scale-[0.98]">
+						<Button
+							asChild
+							className="hover:bg-accent focus-visible:ring-ring/50 dark:hover:bg-accent/50 inline-grid size-9 place-items-center rounded-md transition-colors outline-none focus-visible:ring-[3px]"
+						>
 							<a href="#tools" aria-label="查看全部内容" title="查看全部内容">
 								<ArrowDown className="size-4" aria-hidden="true" />
 							</a>

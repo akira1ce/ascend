@@ -1,5 +1,5 @@
+import { Button } from "@animate-ui/react/primitives/buttons/button";
 import { Bookmark, Check, X } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import type { Choices, Paper } from "../types";
 
@@ -69,7 +69,11 @@ export function QuestionNavigation({
 				})}
 			</div>
 			{!submitted && (
-				<Button onClick={onSubmit} className="mt-4 w-full rounded-none">
+				<Button
+					type="button"
+					onClick={onSubmit}
+					className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 mt-4 h-9 w-full px-4 text-sm font-medium transition-colors outline-none focus-visible:ring-[3px]"
+				>
 					交卷
 				</Button>
 			)}

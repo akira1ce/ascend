@@ -1,6 +1,6 @@
+import { Button } from "@animate-ui/react/primitives/buttons/button";
 import { Bookmark } from "lucide-react";
 import { Fragment } from "react";
-import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { type ContentBlock, type OptionKey, optionKeys, type Paper } from "../types";
 
@@ -73,13 +73,12 @@ export function QuestionCard({
 				{(!submitted || marked) && (
 					<Button
 						type="button"
-						variant="ghost"
 						disabled={submitted}
 						aria-pressed={marked}
 						aria-label={`第 ${question.number} 题，有疑问`}
 						onClick={onToggleMark}
 						className={cn(
-							"text-muted-foreground h-9 gap-1.5 rounded-none px-2.5 text-xs disabled:opacity-100",
+							"text-muted-foreground hover:bg-accent focus-visible:ring-ring/50 dark:hover:bg-accent/50 inline-grid h-9 shrink-0 place-items-center px-2.5 transition-colors outline-none focus-visible:ring-[3px] disabled:pointer-events-none",
 							marked && "bg-amber-50 text-amber-800 hover:bg-amber-100 hover:text-amber-900 dark:bg-amber-950/50 dark:text-amber-300"
 						)}
 					>
