@@ -1,7 +1,7 @@
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { subjects } from "./util";
+import { subjects } from "./constant";
 
 export const metadata: Metadata = {
 	title: "海海刷 · ASCEND",

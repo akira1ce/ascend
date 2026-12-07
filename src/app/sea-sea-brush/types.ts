@@ -1,4 +1,4 @@
-export const optionKeys = ["A", "B", "C", "D"] as const;
+import type { optionKeys } from "./constant";
 
 export type OptionKey = (typeof optionKeys)[number];
 export type ContentBlock = { type: "text"; text: string } | { type: "image"; src: string; alt: string; width: number; height: number };
@@ -25,17 +25,19 @@ export type Paper = {
 	groups: QuestionGroup[];
 };
 
+export type PaperEntry = Pick<Paper, "id" | "title" | "referenceMinutes"> & {
+	slug: string;
+	questionCount: number;
+	load: () => Promise<{ default: unknown }>;
+};
+
 export type Choices = Partial<Record<number, OptionKey>>;
 
-export function isOptionKey(value: unknown): value is OptionKey {
-	return optionKeys.some((option) => option === value);
-}
+export type AttemptItem = {
+	number: number;
+	marked: boolean;
+	choice?: OptionKey;
+	isCorrect?: boolean;
+};
 
-export function isChoices(value: unknown, questions: { number: number }[]): value is Choices {
-	return (
-		typeof value === "object" &&
-		value !== null &&
-		[Object.prototype, null].includes(Object.getPrototypeOf(value)) &&
-		Object.entries(value).every(([key, option]) => isOptionKey(option) && questions.some((question) => String(question.number) === key))
-	);
-}
+export type PracticeAttempt = { items: AttemptItem[]; submitted: boolean };

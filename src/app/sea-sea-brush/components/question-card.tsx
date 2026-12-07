@@ -3,7 +3,8 @@ import { Button } from "@animate-ui/react/primitives/buttons/button";
 import { Bookmark, X } from "lucide-react";
 import { Fragment } from "react";
 import { cn } from "@/lib/utils";
-import { type ContentBlock, type OptionKey, optionKeys, type Question } from "../types";
+import { optionKeys } from "../constant";
+import type { AttemptItem, ContentBlock, PracticeAttempt, Question } from "../types";
 
 export function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom?: boolean }) {
 	return blocks.map((block, index) => {
@@ -57,20 +58,18 @@ export function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom
 export function QuestionCard({
 	question,
 	material,
-	choice,
-	marked,
-	submitted,
-	onSelect,
-	onToggleMark,
+	attempt,
+	onChange,
 }: {
 	question: Question;
 	material?: ContentBlock[];
-	choice: OptionKey | undefined;
-	marked: boolean;
-	submitted: boolean;
-	onSelect: (option: OptionKey) => void;
-	onToggleMark: () => void;
+	attempt: PracticeAttempt;
+	onChange: (number: number, patch: Partial<AttemptItem>) => void;
 }) {
+	const { items, submitted } = attempt;
+	const response = items.find((item) => item.number === question.number);
+	const choice = response?.choice;
+	const marked = response?.marked ?? false;
 	const id = `question-${question.number}`;
 	const answer = submitted ? question.answer : undefined;
 	return (
@@ -90,7 +89,7 @@ export function QuestionCard({
 						disabled={submitted}
 						aria-pressed={marked}
 						aria-label={`第 ${question.number} 题，有疑问`}
-						onClick={onToggleMark}
+						onClick={() => onChange(question.number, { marked: !marked })}
 						className={cn(
 							"text-muted-foreground hover:bg-accent focus-visible:ring-ring/50 dark:hover:bg-accent/50 inline-grid h-9 shrink-0 place-items-center px-2.5 transition-colors outline-none focus-visible:ring-[3px] disabled:pointer-events-none",
 							marked && "bg-amber-50 text-amber-800 hover:bg-amber-100 hover:text-amber-900 dark:bg-amber-950/50 dark:text-amber-300"
@@ -119,14 +118,14 @@ export function QuestionCard({
 								!submitted && "hover:bg-muted/55 cursor-pointer",
 								choice === option && !answer && "border-amber-600 bg-amber-50 dark:bg-amber-950/35",
 								answer?.correctOption === option && "border-emerald-700/65 bg-emerald-50 dark:bg-emerald-950/35",
-								answer && choice === option && choice !== answer.correctOption && "border-red-700/65 bg-red-50 dark:bg-red-950/35"
+								answer && choice === option && answer.correctOption !== option && "border-red-700/65 bg-red-50 dark:bg-red-950/35"
 							)}
 						>
 							<input
 								type="radio"
 								name={id}
 								checked={choice === option}
-								onChange={() => onSelect(option)}
+								onChange={() => onChange(question.number, { choice: option })}
 								className="mt-1 size-4 shrink-0 accent-amber-700"
 							/>
 							<span className="font-mono font-semibold">{option}</span>
