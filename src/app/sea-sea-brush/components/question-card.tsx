@@ -23,14 +23,14 @@ export function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom
 				height={block.height}
 				loading="lazy"
 				decoding="async"
-				className="border-border h-auto max-w-full border border-dashed bg-white"
+				className="h-auto max-w-full bg-white has-[+img]:mbe-0"
 			/>
 		);
 		return zoom ? (
 			<DialogPrimitive.Root key={index}>
 				<DialogPrimitive.Trigger
 					aria-label={`放大图片：${block.alt}`}
-					className="focus-visible:ring-ring block w-fit max-w-full cursor-zoom-in focus-visible:ring-2"
+					className="focus-visible:ring-ring block w-fit max-w-full cursor-zoom-in focus-visible:ring-2 has-[+button]:mbe-0"
 				>
 					{image}
 				</DialogPrimitive.Trigger>
