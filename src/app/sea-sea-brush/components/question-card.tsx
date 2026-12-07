@@ -2,9 +2,9 @@ import { Button } from "@animate-ui/react/primitives/buttons/button";
 import { Bookmark } from "lucide-react";
 import { Fragment } from "react";
 import { cn } from "@/lib/utils";
-import { type ContentBlock, type OptionKey, optionKeys, type Paper } from "../types";
+import { type ContentBlock, type OptionKey, optionKeys, type Question } from "../types";
 
-function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom?: boolean }) {
+export function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom?: boolean }) {
 	return blocks.map((block, index) => {
 		if (block.type === "text") {
 			return (
@@ -44,13 +44,15 @@ function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom?: bool
 
 export function QuestionCard({
 	question,
+	material,
 	choice,
 	marked,
 	submitted,
 	onSelect,
 	onToggleMark,
 }: {
-	question: Paper["questions"][number];
+	question: Question;
+	material?: ContentBlock[];
 	choice: OptionKey | undefined;
 	marked: boolean;
 	submitted: boolean;
@@ -87,9 +89,9 @@ export function QuestionCard({
 				)}
 			</header>
 			<div className="space-y-6 px-4 py-5 sm:px-6 sm:py-7">
-				{question.material?.length ? (
+				{material?.length ? (
 					<section aria-label="材料" className="bg-muted/45 space-y-3 p-3 text-sm leading-7 sm:p-4 sm:text-base">
-						<Content blocks={question.material} zoom />
+						<Content blocks={material} zoom />
 					</section>
 				) : null}
 				<div className="space-y-3 text-base leading-7 font-semibold sm:text-lg">

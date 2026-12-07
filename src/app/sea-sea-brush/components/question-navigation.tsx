@@ -1,7 +1,7 @@
 import { Button } from "@animate-ui/react/primitives/buttons/button";
 import { Bookmark, Check, X } from "lucide-react";
 import { cn } from "@/lib/utils";
-import type { Choices, Paper } from "../types";
+import type { Choices, Question } from "../types";
 
 export function QuestionNavigation({
 	questions,
@@ -11,7 +11,7 @@ export function QuestionNavigation({
 	submitted,
 	onSubmit,
 }: {
-	questions: Paper["questions"];
+	questions: Question[];
 	choices: Choices;
 	marked: number[];
 	answered: number;

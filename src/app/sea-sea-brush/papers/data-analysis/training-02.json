@@ -1,0 +1,1062 @@
+{
+	"id": "sea-sea-brush-training-02",
+	"title": "海海刷 · 套题训练 2",
+	"groups": [
+		{
+			"sourcePages": [14, 15],
+			"material": [
+				{
+					"type": "text",
+					"text": "2023 年前三季度，规模以上文化企业（简称文化企业）实现营业收入 91619 亿元，同比增长 7.7%。其中，文化新业态特征较为明显的 16 个行业小类实现营业收入 36870 亿元，同比增长 15.2%。\n\n分产业类型看，文化制造业实现营业收入 29007 亿元，同比下降 1.0%；文化批发和零售业 15024 亿元，同比增长 5.3%；文化服务业 47588 亿元，同比增长 14.6%。\n\n分领域看，文化核心领域实现营业收入 59507 亿元，同比增长 12.4%；文化相关领域 32112 亿元，同比下降 0.1%。\n\n分行业类别看，新闻信息服务实现营业收入 12203 亿元，同比增长 14.9%；内容创作生产 19857 亿元，同比增长 10.3%；创意设计服务 14973 亿元，同比增长 9.6%；文化传播渠道 10712 亿元，同比增长 12.4%；文化投资运营 473 亿元，同比增长 27.7%；文化娱乐休闲服务 1289 亿元，同比增长 67.2%；文化辅助生产和中介服务 10894 亿元，同比下降 1.5%；文化装备生产 4443 亿元，同比下降 4.3%；文化消费终端生产 16775亿元，同比增长 2.1%。\n\n分区域看，东部地区实现营业收入 71959 亿元，同比增长 8.1%；中部地区 10600 亿元，同比增长 1.9%；西部地区 8196 亿元，同比增长 12.2%；东北地区 864 亿元，同比增长 7.0%。前三季度，文化企业实现利润总额 7508 亿元，同比增长 31.4%。前三季度末，文化企业资产总计 192849 亿元，同比增长 6.7%。"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年前三季度，文化服务业实现营业收入约是文化批发和零售业营业收入的："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 2.5 倍"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2.5～3 倍"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3～3.5 倍"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3.5 倍以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q01-solution.webp",
+								"width": 1149,
+								"height": 320,
+								"alt": "第 1 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年前三季度，营业收入超过 1.2 万亿元的行业，按同比增速由大到小排序正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "内容创作生产、文化消费终端生产、创意设计服务、新闻信息服务"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "创意设计服务、文化消费终端生产、文化传播渠道、内容创作生产"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "新闻信息服务、内容创作生产、创意设计服务、文化消费终端生产"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "创意设计服务、新闻信息服务、文化消费终端生产、内容创作生产"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】简单查找即可，C 选项依次为 14.9、10.3、9.6、2.1，当选。"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [15, 16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年前三季度，实现营业收入最高的文化行业，其 2022 年前三季度的营业收入大约是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 1.4 万亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1.4～1.8 万亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1.8～2.2 万亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "超过 2.2 万亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q03-solution.webp",
+								"width": 1476,
+								"height": 120,
+								"alt": "第 3 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q03-solution-2.webp",
+								"width": 1015,
+								"height": 327,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年前三季度，文化企业利润总额与营业收入的比值约比上一年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "降低了 1.8 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "降低了 1.5 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "提高了 1.8 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "提高了 1.5 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q04-solution.webp",
+								"width": 1474,
+								"height": 1025,
+								"alt": "第 4 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [16, 17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列说法错误的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2022 年前三季度，文化新业态特征较为明显的 16 个行业小类的营业收入占文化企业营业收入比重超过 40%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2023 年前三季度，文化核心领域实现营业收入同比增量超过文化企业实现营业收入同比增量"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2022 年前三季度，中部地区文化企业实现营业收入比西部地区多 3000 亿元以上"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2023 年前三季度，每百元资产实现营业收入比上一年高"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q05-solution.webp",
+								"width": 1480,
+								"height": 742,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [17, 18],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-02/material-2.webp",
+					"width": 1478,
+					"height": 1019,
+					"alt": "第 6～10 题共用材料：农民工月均收入及同比增速"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-02/material-2-2.webp",
+					"width": 1478,
+					"height": 250,
+					"alt": "第 6～10 题共用材料：农民工月均收入及同比增速"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年，农民工月均收入比 2014 年增加多少元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "203"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "217"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "409"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "587"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q06-solution.webp",
+								"width": 1479,
+								"height": 170,
+								"alt": "第 6 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年，农民工月均收入增额最大的行业是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "制造业"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "交通运输、仓储和邮政业"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "建筑业"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "居民服务、修理和其他服务业"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】增量大小比较，B 大 R 大则 X 更大，一大一小看倍数（增速），先根据 B、R 大小排除 C、D，制造业与交通运输、仓储和邮政业增速 R 比值为 1.4＋，交通运输、仓储和邮政业与制造业 B 比值为 1.2 －，制造业更大，当选 A 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [18, 19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2015 年，在哪个地区务工的农民工月均收入最低："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "东部地区"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "中部地区"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "西部地区"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "东北地区"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q08-solution.webp",
+								"width": 1462,
+								"height": 485,
+								"alt": "第 8 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q08-solution-2.webp",
+								"width": 864,
+								"height": 365,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据上述材料，下列说法不正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2016 年，农民工月均收入增幅比上年小"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2016 年，本地务工农民工月均收入增速比外出务工农民工快"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2016 年，居民服务、修理和其他服务业的收入增额与上年持平"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2016 年，中部地区务工的农民工月均收入增速比其他三个地区快"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】题干要选择不正确，可以观察到 C 选项易判断，可优先看 C 选项，两年增速持平，但基期变化了，增额不能持平，错误，当选。"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "与上年相比，2016 年农民工中外出务工农民工的占比变化是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "变大"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "变小"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "不变"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "无法推出"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q10-solution.webp",
+								"width": 1137,
+								"height": 682,
+								"alt": "第 10 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [19, 20],
+			"material": [
+				{
+					"type": "text",
+					"text": "2023 年一季度我国一般公共预算财政收入累计同比增长 0.5%。1～4 月累计，全国一般公共预算收入83171 亿元，同比增长 11.9%。其中，中央一般公共预算收入 37561 亿元，同比增长 8.6%；地方一般公共预算本级收入 45610 亿元，同比增长 14.8%。全国税收收入 70379 亿元，同比增长 12.9%；非税收入 12792亿元，同比增长 6.8%。1～4 月地方财政收入累计完成预算目标的 38.9%。\n\n2023 年一季度全国政府性基金预算收入 10825 亿元，同比下降 21.8%。1～4 月累计，全国政府性基金预算收入 14601 亿元，同比下降 16.9%。分中央和地方看，中央政府性基金预算收入 1194 亿元，同比增长7.5%；地方政府性基金预算本级收入 13407 亿元，同比下降 18.5%。\n\n2023 年一季度，全国一般公共预算支出 67915 亿元。1～4 月累计，全国一般公共预算支出 86418 亿元。其中，中央一般公共预算本级支出 10196 亿元，同比增长 5.8%；地方一般公共预算支出 76222 亿元，同比增长 6.9%。\n\n2023 年一季度，全国政府性基金预算支出 21066 亿元，同比下降 15%。1～4 月累计，全国政府性基金预算支出 27928 亿元，同比下降 11.3%。分中央和地方看，中央政府性基金预算本级支出 329 亿元，同比下降 65.6%；地方政府性基金预算支出 27599 亿元，同比下降 9.6%，其中，国有土地使用权出让收入相关支出 16106 亿元，同比下降 17.1%。\n\n2023 年一季度一般公共预算财政收支逆差 5574 亿元，全国政府性基金预算收支逆差 10241 亿元，两者合计逆差比去年同期扩大 3320.0 亿元。"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年 4 月我国一般公共预算财政收入为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "12295 亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "20830 亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "62031 亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "62341 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】4 月=1～4 月－1 季度=1～4 月－1 季度（支出-逆差）=83171-(67915-5574),尾数法 B 选项当选。"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下指标按 2023 年 1～4 月累计量的同比增量从高到低排序正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "地方一般公共预算本级收入、非税收入、中央一般公共预算收入"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "全国税收收入、中央一般公共预算收入、地方一般公共预算本级收入"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "地方一般公共预算本级收入、全国税收收入、中央一般公共预算收入"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "全国税收收入、地方一般公共预算本级收入、中央一般公共预算收入"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】增量大小排序，首先观察可得地方＞中央，排除 B，对比全国和地方，全国 B 大概是地方 B的 1.5 倍，地方 R 只比全国大一点，所以全国更大，D 选项当选。"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年 1～4 月累计非税收入占全国一般公共预算收入的比重："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "下降了不到 5%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "下降了 5%以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "上升了不到 5%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "上升了 5%以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q13-solution.webp",
+								"width": 1478,
+								"height": 339,
+								"alt": "第 13 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年 1～4 月累计，全国一般公共预算支出同比增速在："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "6%以下"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "6%～6.5%之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "6.5%～7%之间"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "7%以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q14-solution.webp",
+								"width": 1478,
+								"height": 430,
+								"alt": "第 14 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [21, 22],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "能够从上述材料推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2023 年 4 月全国政府性基金预算收入同比下降"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2022 年地方财政收入预算目标约为 117249 亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2023 年 1～4 月累计，中央政府性基金预算收入占全国政府性基金预算收入的比重同比上升"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2022 年一季度一般公共预算财政收支逆差与全国政府性基金预算收支逆差合计为 19135 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q15-solution.webp",
+								"width": 1478,
+								"height": 249,
+								"alt": "第 15 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q15-solution-2.webp",
+								"width": 1043,
+								"height": 55,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [22],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-02/material-4.webp",
+					"width": 1269,
+					"height": 1369,
+					"alt": "第 16～20 题共用材料：J 省深圳证券交易所债券成交额及证券累计成交额图表"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [22, 23],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年 11 月 J 省深圳证券交易所债券当期成交额同比增量为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 2 百亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2～2.5 百亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2.5～3 百亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "超过 3 百亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q16-solution.webp",
+								"width": 807,
+								"height": 53,
+								"alt": "第 16 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q16-solution-2.webp",
+								"width": 597,
+								"height": 339,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [23],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年上半年 J 省深圳证券交易所债券平均成交额为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 15 百亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "15～16 百亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "16～17 百亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "超过 17 百亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q17-solution.webp",
+								"width": 998,
+								"height": 302,
+								"alt": "第 17 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [23, 24],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年 1～11 月 J 省深圳证券交易所债券当期成交额占证券当期成交金额的比重超过 1/3 的月份有："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "3 个"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "4 个"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "5 个"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "6 个"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q18-solution.webp",
+								"width": 1042,
+								"height": 639,
+								"alt": "第 18 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q18-solution-2.webp",
+								"width": 826,
+								"height": 492,
+								"alt": "第 18 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [24],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年 6 月 J 省深圳证券交易所证券当期成交金额占上半年的比重为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 15%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "15%～20%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "20%～25%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "超过 25%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q19-solution.webp",
+								"width": 902,
+								"height": 416,
+								"alt": "第 19 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [24, 25],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下面能够反映 2023 年 J 省深圳证券交易所第三季度各月证券当期成交金额环比增速的折线图是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q20-option-a.webp",
+								"width": 239,
+								"height": 146,
+								"alt": "选项 A：先下降，后持平的折线图"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q20-option-b.webp",
+								"width": 198,
+								"height": 185,
+								"alt": "选项 B：先下降，后回升的折线图"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q20-option-c.webp",
+								"width": 229,
+								"height": 178,
+								"alt": "选项 C：先上升，后下降的折线图"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q20-option-d.webp",
+								"width": 197,
+								"height": 206,
+								"alt": "选项 D：先持平，后下降的折线图"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q20-solution.webp",
+								"width": 1322,
+								"height": 55,
+								"alt": "第 20 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-02/q20-solution-2.webp",
+								"width": 539,
+								"height": 219,
+								"alt": "第 20 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}

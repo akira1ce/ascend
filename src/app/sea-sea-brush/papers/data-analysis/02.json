@@ -2,9 +2,8 @@
 	"id": "sea-sea-brush-02",
 	"title": "海海刷 · 资料考点刷题 2",
 	"referenceMinutes": 50,
-	"questions": [
+	"groups": [
 		{
-			"number": 1,
 			"sourcePages": [1],
 			"material": [
 				{
@@ -12,53 +11,58 @@
 					"text": "2018 年全球茶叶产量 585.6 万吨，同比增长约 3%，中国茶叶产量 261.6 万吨，同比增长 0.7 万吨。2018 年，中国茶叶国内销售量为 191 万吨，同比增长 5.1%，国内销售总额为 2661 亿元，出口量为 36.5万吨，同比增长 2.8%，出口总额为 17.89 亿美元（合人民币 120 亿元）。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "设中国茶叶国内销售量和出口量与当年中国茶叶产量的比值分别为 x 和 y，则 2018 年的 x 和 y值与 2017 年分别相比："
+					"number": 1,
+					"sourcePages": [1],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "设中国茶叶国内销售量和出口量与当年中国茶叶产量的比值分别为 x 和 y，则 2018 年的 x 和 y值与 2017 年分别相比："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "两者均下降"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "两者均上升"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "只有 x 值上升"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "只有 y 值上升"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q01-solution.webp",
+								"width": 1479,
+								"height": 403,
+								"alt": "第 1 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "两者均下降"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "两者均上升"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "只有 x 值上升"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "只有 y 值上升"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "B",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q01-solution.webp",
-						"width": 1479,
-						"height": 403,
-						"alt": "第 1 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 2,
 			"sourcePages": [1],
 			"material": [
 				{
@@ -66,53 +70,58 @@
 					"text": "2017 年上半年，Y 市文化创意产业实现增加值 1734.7 亿元，同比增长 13.0%，占地区生产总值的14.0%；规模以上文创产业法人单位实现收入 6902.7 亿元，同比增长 8.6%，比上年 4 季度和今年 1 季度分别提高 1.3 个和 0.2 个百分点；实现利润总额 349.8 亿元，同比增长 30.6%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2017 年上半年 Y 市文化创意产业按照收入计算的利润率："
+					"number": 2,
+					"sourcePages": [1],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年上半年 Y 市文化创意产业按照收入计算的利润率："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "高于上年同期水平"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "低于上年同期水平"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "与上年同期水平持平"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "无法判断"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q02-solution.webp",
+								"width": 1403,
+								"height": 172,
+								"alt": "第 2 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "高于上年同期水平"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "低于上年同期水平"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "与上年同期水平持平"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "无法判断"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "A",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q02-solution.webp",
-						"width": 1403,
-						"height": 172,
-						"alt": "第 2 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 3,
 			"sourcePages": [2],
 			"material": [
 				{
@@ -123,53 +132,58 @@
 					"alt": "第 3 题材料：表 2018 年全国星级饭店经营状况"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2018 年，①全国星级客房出租率和②平均每名从业人员服务客房数两个指标的同比变化趋势为："
+					"number": 3,
+					"sourcePages": [2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年，①全国星级客房出租率和②平均每名从业人员服务客房数两个指标的同比变化趋势为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "①同比上升，②同比下降"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "①同比下降，②同比上升"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "①和②同比均上升"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "①和②同比均下降"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q03-solution.webp",
+								"width": 1478,
+								"height": 402,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "①同比上升，②同比下降"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "①同比下降，②同比上升"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "①和②同比均上升"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "①和②同比均下降"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "C",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q03-solution.webp",
-						"width": 1478,
-						"height": 402,
-						"alt": "第 3 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 4,
 			"sourcePages": [2, 3],
 			"material": [
 				{
@@ -177,53 +191,58 @@
 					"text": "2018 年 1～10 月份商品房销售面积 133117 万平方米，同比增长 2.2%，增速比 1～9 月份回落 0.7个百分点。商品房销售额 115913 亿元，增长 12.5%，增速回落 0.8 个百分点。\n\n1～10 月份，东部地区商品房销售面积 53545 万平方米，同比下降 4.7%，降幅比 1～9 月份扩大 0.4个百分点；销售额 61680 亿元，增长 5.4%，增速回落 0.6 个百分点。中部地区商品房销售面积 37733 万平方米，增长 8.7%，增速回落 1.5 个百分点；销售额 25380 亿元，增长 21.1%，增速回落 1.6 个百分点。西部地区商品房销售面积 35430 万平方米，增长 21.1%，增速回落 0.3 个百分点；销售额 24165 亿元，增长26%，增速回落 0.6 个百分点。东北地区商品房销售面积 6409 万平方米，下降 4.7%，降幅扩大 1.2 个百分点；销售额 4688 亿元，增长 7.2%，增速回落 2.5 个百分点。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "在东部、中部、西部、东北四个地区中，商品房销售单价同比变化趋势与全国相同的有几项："
+					"number": 4,
+					"sourcePages": [2, 3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "在东部、中部、西部、东北四个地区中，商品房销售单价同比变化趋势与全国相同的有几项："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q04-solution.webp",
+								"width": 1478,
+								"height": 521,
+								"alt": "第 4 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "1"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "2"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "3"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "4"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "D",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q04-solution.webp",
-						"width": 1478,
-						"height": 521,
-						"alt": "第 4 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 5,
 			"sourcePages": [3],
 			"material": [
 				{
@@ -234,53 +253,58 @@
 					"alt": "第 5 题材料：表 2019 年度废电器处理企业实际拆解处理废电器情况"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2019 年，五大类废电子电器产品实际拆解量同比增长超过 3.9%的有几项："
+					"number": 5,
+					"sourcePages": [3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年，五大类废电子电器产品实际拆解量同比增长超过 3.9%的有几项："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "5"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q05-solution.webp",
+								"width": 1478,
+								"height": 248,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "2"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "3"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "4"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "5"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "B",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q05-solution.webp",
-						"width": 1478,
-						"height": 248,
-						"alt": "第 5 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 6,
 			"sourcePages": [4],
 			"material": [
 				{
@@ -288,50 +312,55 @@
 					"text": "2022 年，风电、光伏年发电量首次突破 1 万亿千瓦时，达到 1.19 万亿千瓦时，较 2021 年增加 2073亿千瓦时，同比增长 21%，占全社会用电量的 13.8%，同比提高 2 个百分点，接近全国城乡居民用电量。2022 年，可再生能源发电量达到 2.72 万亿千瓦时，占全社会用电量的比重为 31.6%，较 2021 年提高 1.7个百分点，可再生能源在保障能源供应方面发挥的作用越来越明显。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "关于 2022 年①风电、光伏年发电量同比增速、②可再生能源发电量同比增速与全社会用电量同比增速的大小关系，以下正确的是："
+					"number": 6,
+					"sourcePages": [4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "关于 2022 年①风电、光伏年发电量同比增速、②可再生能源发电量同比增速与全社会用电量同比增速的大小关系，以下正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "①高于全社会用电量；②低于全社会用电量"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "①低于全社会用电量；②高于全社会用电量"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "均高于全社会用电量"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "均低于全社会用电量"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【核心知识点】比重趋势逆运用\n\n【解题思路】2022 年风电、光伏年发电量、可再生能源发电量占全社会用电量比重均上升，比重上升，分子涨得快，R1＞R2，即 2022 年①风电、光伏年发电量同比增速、②可再生能源发电量同比增速 R1 均高于全社会用电量同比增速 R2，选 C。"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "①高于全社会用电量；②低于全社会用电量"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "①低于全社会用电量；②高于全社会用电量"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "均高于全社会用电量"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "均低于全社会用电量"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "C",
-				"content": [
-					{
-						"type": "text",
-						"text": "【核心知识点】比重趋势逆运用\n\n【解题思路】2022 年风电、光伏年发电量、可再生能源发电量占全社会用电量比重均上升，比重上升，分子涨得快，R1＞R2，即 2022 年①风电、光伏年发电量同比增速、②可再生能源发电量同比增速 R1 均高于全社会用电量同比增速 R2，选 C。"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 7,
 			"sourcePages": [4, 5],
 			"material": [
 				{
@@ -339,53 +368,58 @@
 					"text": "2024 年邮政行业业务收入（不包括邮政储蓄银行直接营业收入）完成 1.7 万亿元，同比增长 10.7%。其中：快递业务收入完成 1.4 万亿元，同比增长 13.8%（按可比口径计算，下同）。快递业务收入占行业总收入的比重为 82.9％，比上年提高了 2.3 个百分点。\n\n2024 年邮政行业寄递业务量完成 1936.8 亿件，同比增长 19.2%。其中，快递业务量完成 1750.8 亿件，同比增长 21.5%。\n\n按区域划分，东、中、西部地区快递业务收入比重分别为 74.8%、14.9%和 10.3%，快递业务量比重分别为 72.4%、18.7%和 8.9%。东部地区完成快递业务收入 10502.9 亿元，同比增长 12.2%；完成快递业务量1267.1 亿件，同比增长 18.1%。中部地区完成快递业务收入 2092.8 亿元，同比增长 18.2%；完成快递业务量 328.0 亿件，同比增长 30.0%。西部地区完成快递业务收入 1437.9 亿元，同比增长 19.5%；完成快递业务量 155.8 亿件，同比增长 34.4%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2023 年，东、中、西部地区快递业务收入比重分别为："
+					"number": 7,
+					"sourcePages": [4, 5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年，东、中、西部地区快递业务收入比重分别为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "75.9%，14.3%，9.8%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "74.8%，14.9%，10.3%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "73.7%，15.5%，10.8%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "无法判断"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q07-solution-2.webp",
+								"width": 1481,
+								"height": 533,
+								"alt": "第 7 题原卷解析（2/2）"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "75.9%，14.3%，9.8%"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "74.8%，14.9%，10.3%"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "73.7%，15.5%，10.8%"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "无法判断"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "A",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q07-solution-2.webp",
-						"width": 1481,
-						"height": 533,
-						"alt": "第 7 题原卷解析（2/2）"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 8,
 			"sourcePages": [5],
 			"material": [
 				{
@@ -393,53 +427,58 @@
 					"text": "2018 年前三季度，S 省社会物流总额 35357.26 亿元，同比增长 6.4%，增速比上半年放缓 0.7 个百分点。其中，工业品物流总额 16636.15 亿元，同比增长 0.2%，增速比上半年放缓 2.1 个百分点；外部流入（含进口）货物物流总额 17357.31 亿元，同比增长 12.1%，增速比上半年加快 0.8 个百分点；农产品物流总额 875.06 亿元，同比增长 11.6%，增速比上半年加快 0.5 个百分点；单位与居民物品物流总额 457.86亿元，同比增长 40.7%，增速比上半年放缓 3 个百分点；再生资源物流总额 30.88 亿元，同比下降 7.0%，降幅比上半年扩大 4.3 个百分点。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "在工业品物流、外部流入（含进口）货物物流、农产品物流、单位与居民物品物流和再生资源物流中，2018 年上半年物流总额占社会物流总额的比重高于上年同期水平的有几项："
+					"number": 8,
+					"sourcePages": [5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "在工业品物流、外部流入（含进口）货物物流、农产品物流、单位与居民物品物流和再生资源物流中，2018 年上半年物流总额占社会物流总额的比重高于上年同期水平的有几项："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q08-solution.webp",
+								"width": 1478,
+								"height": 313,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "4"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "3"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "2"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "1"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "B",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q08-solution.webp",
-						"width": 1478,
-						"height": 313,
-						"alt": "第 8 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 9,
 			"sourcePages": [5, 6],
 			"material": [
 				{
@@ -447,53 +486,58 @@
 					"text": "2024 年 G 省地区生产总值 32612.7 亿元，比上年增长 5.1%。其中，第一产业增加值 2565.7 亿元，比上年增长 4.2%；第二产业增加值 11503.3 亿元，增长 5.3%；第三产业增加值 18543.7 亿元，增长 5.0%。2024 年三大产业增加值占 GDP 比重分别约为 7.86%、35.27%和 56.87%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2023 年，G 省三大产业增加值占 GDP 比重约为："
+					"number": 9,
+					"sourcePages": [5, 6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年，G 省三大产业增加值占 GDP 比重约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "7.93%、35.20%、56.92%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "7.91%、36.17%、55.92%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "7.79%、35.89%、56.32%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "无法判断"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q09-solution.webp",
+								"width": 1479,
+								"height": 380,
+								"alt": "第 9 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "7.93%、35.20%、56.92%"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "7.91%、36.17%、55.92%"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "7.79%、35.89%、56.32%"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "无法判断"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "A",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q09-solution.webp",
-						"width": 1479,
-						"height": 380,
-						"alt": "第 9 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 10,
 			"sourcePages": [6],
 			"material": [
 				{
@@ -501,53 +545,58 @@
 					"text": "2016 年，某省完成邮政通信业务总量 6886.15 亿元，同比增长 56.6%，增幅比上年提高 27.4 个百分点。其中，完成邮政业务总量 1879.99 亿元，增长 53.0%，增幅提高 11.0 个百分点；完成通信业务总量 5006.16 亿元，增长 58.0%，增幅提高 33.2 个百分点。\n\n2016 年，该省完成快递业务量 76.72 亿件，同比增长 53.0%，占全国快递业务量的比重达到 24.5%，比排名第二的 Z 省多 16.80 亿件。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2016 年该省完成的通信业务总量占邮政通信业务总量的比重相比 2014 年大约："
+					"number": 10,
+					"sourcePages": [6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年该省完成的通信业务总量占邮政通信业务总量的比重相比 2014 年大约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "提高了 0.6 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "降低了 0.6 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "提高了 1.9 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "降低了 1.9 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q10-solution.webp",
+								"width": 1479,
+								"height": 432,
+								"alt": "第 10 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "提高了 0.6 个百分点"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "降低了 0.6 个百分点"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "提高了 1.9 个百分点"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "降低了 1.9 个百分点"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "D",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q10-solution.webp",
-						"width": 1479,
-						"height": 432,
-						"alt": "第 10 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 11,
 			"sourcePages": [7],
 			"material": [
 				{
@@ -558,53 +607,58 @@
 					"alt": "第 11 题材料：表 2016 年广东民营经济各产业增加值"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2016 年广东民营经济中第三产业所占的比重相比 2015 年大约："
+					"number": 11,
+					"sourcePages": [7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年广东民营经济中第三产业所占的比重相比 2015 年大约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "提高了 0.1 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "降低了 0.1 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "提高了 0.2 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "降低了 0.2 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q11-solution.webp",
+								"width": 1478,
+								"height": 207,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "提高了 0.1 个百分点"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "降低了 0.1 个百分点"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "提高了 0.2 个百分点"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "降低了 0.2 个百分点"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "B",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q11-solution.webp",
-						"width": 1478,
-						"height": 207,
-						"alt": "第 11 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 12,
 			"sourcePages": [7],
 			"material": [
 				{
@@ -612,53 +666,58 @@
 					"text": "2016 年，J 省规模以上工业取水量为 86.4 亿立方米，比上年增长 4.4%。其中，直接采自江、河、淡水湖、水库等的地表淡水 68.1 亿立方米，比上年增长 3.8%，所占比重比上年下降 0.4 个百分点；自来水取水量 15.9 亿立方米，同比增长 6.0%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "J 省 2016 年规模以上工业自来水取水量占总取水量的比重比上年："
+					"number": 12,
+					"sourcePages": [7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "J 省 2016 年规模以上工业自来水取水量占总取水量的比重比上年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "提高 0.3 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "下降 0.3 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "提高 4 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "下降 4 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q12-solution.webp",
+								"width": 1455,
+								"height": 185,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "提高 0.3 个百分点"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "下降 0.3 个百分点"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "提高 4 个百分点"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "下降 4 个百分点"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "A",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q12-solution.webp",
-						"width": 1455,
-						"height": 185,
-						"alt": "第 12 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 13,
 			"sourcePages": [8],
 			"material": [
 				{
@@ -666,53 +725,58 @@
 					"text": "2023 年，全国软件和信息技术服务业规模以上企业超 3.8 万家，累计完成软件业务收入 123258亿元，同比增长 13.4%，较上年同期增长 2.2 个百分点。\n\n四个领域分别由软件产品、信息技术服务、信息安全产品和服务、嵌入式系统软件组成。软件产品实现收入 29030 亿元，同比增长 11.1%，较上年同期增长 1.2 个百分点。其中，工业软件产品实现收入 2824亿元，同比增长 12.3%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2023 年软件产品实现收入占软件业务收入的比重比 2021 年："
+					"number": 13,
+					"sourcePages": [8],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年软件产品实现收入占软件业务收入的比重比 2021 年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "上升不到 0.1 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "上升 0.1 个百分点以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "下降不到 0.1 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "下降 0.1 个百分点以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q13-solution.webp",
+								"width": 1478,
+								"height": 407,
+								"alt": "第 13 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "上升不到 0.1 个百分点"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "上升 0.1 个百分点以上"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "下降不到 0.1 个百分点"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "下降 0.1 个百分点以上"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "D",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q13-solution.webp",
-						"width": 1478,
-						"height": 407,
-						"alt": "第 13 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 14,
 			"sourcePages": [8, 9],
 			"material": [
 				{
@@ -720,60 +784,65 @@
 					"text": "2023 年三季度，支付系统共处理支付业务 3358.88 亿笔，金额 3151.37 万亿元，同比分别增长12.59%和 6.97%。\n\n三季度，人民银行清算总中心系统共处理支付业务 54.79 亿笔，金额 2379.52 万亿元，同比分别增长0.92%和 9.53%，其中，大额实时支付系统处理业务 9518.17 万笔，同比下降 10.39%，金额 2254.07 万亿元，同比增长 9.72%；小额批量支付系统处理业务 11.51 亿笔，金额 46.69 万亿元，同比分别增长 5.73%和 10.03%；网上支付跨行清算系统处理业务 42.31 亿笔，同比下降 0.03%，金额 74.66 万亿元，同比增长5.38%；境内外币支付系统处理业务 134.46 万笔，同比增长 2.83%，金额 5707.35 亿美元，同比下降 14.63%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2023 年三季度，人民银行清算总中心系统处理支付业务中，大额实时支付系统处理业务笔数的占比同比："
-				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "下降了 1 个百分点以上"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "下降了不到 1 个百分点"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "上升了 1 个百分点以上"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "上升了不到 1 个百分点"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "B",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q14-solution.webp",
-						"width": 324,
-						"height": 53,
-						"alt": "第 14 题原卷解析（1/2）"
+					"number": 14,
+					"sourcePages": [8, 9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年三季度，人民银行清算总中心系统处理支付业务中，大额实时支付系统处理业务笔数的占比同比："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "下降了 1 个百分点以上"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "下降了不到 1 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "上升了 1 个百分点以上"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "上升了不到 1 个百分点"
+							}
+						]
 					},
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q14-solution-2.webp",
-						"width": 1478,
-						"height": 238,
-						"alt": "第 14 题原卷解析（2/2）"
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q14-solution.webp",
+								"width": 324,
+								"height": 53,
+								"alt": "第 14 题原卷解析（1/2）"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q14-solution-2.webp",
+								"width": 1478,
+								"height": 238,
+								"alt": "第 14 题原卷解析（2/2）"
+							}
+						]
 					}
-				]
-			}
+				}
+			]
 		},
 		{
-			"number": 15,
 			"sourcePages": [9],
 			"material": [
 				{
@@ -781,53 +850,58 @@
 					"text": "2017 年 1～2 月累计，全国一般公共预算收入 31454 亿元，比去年同期增加 4069 亿元；1～2 月累计，全国一般公共预算支出 24860 亿元，比去年同期增加 3689 亿元。\n\n在支出中，中央一般公共预算本级支出 3403 亿元，同比增长 8.1%；地方一般公共预算支出 21457 亿元，同比增长 19.1%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "与上年同期相比，2017 年 1～2 月累计，中央一般公共预算本级支出占全国一般公共预算支出的比重约："
+					"number": 15,
+					"sourcePages": [9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "与上年同期相比，2017 年 1～2 月累计，中央一般公共预算本级支出占全国一般公共预算支出的比重约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "提高 12 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "降低 12 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "降低 1.2 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "提高 1.2 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q15-solution.webp",
+								"width": 1479,
+								"height": 207,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "提高 12 个百分点"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "降低 12 个百分点"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "降低 1.2 个百分点"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "提高 1.2 个百分点"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "C",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q15-solution.webp",
-						"width": 1479,
-						"height": 207,
-						"alt": "第 15 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 16,
 			"sourcePages": [10],
 			"material": [
 				{
@@ -838,53 +912,58 @@
 					"alt": "第 16 题材料：表 社会消费品零售总额中限上企业（2024 年 5 月）"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2024 年 5 月，汽车类商品零售额在商品零售额中的占比较 4 月："
+					"number": 16,
+					"sourcePages": [10],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2024 年 5 月，汽车类商品零售额在商品零售额中的占比较 4 月："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "上升了 4 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "上升了 2 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "下降了 4 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "下降了 2 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q16-solution.webp",
+								"width": 1474,
+								"height": 277,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "上升了 4 个百分点"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "上升了 2 个百分点"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "下降了 4 个百分点"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "下降了 2 个百分点"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "C",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q16-solution.webp",
-						"width": 1474,
-						"height": 277,
-						"alt": "第 16 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 17,
 			"sourcePages": [11],
 			"material": [
 				{
@@ -895,53 +974,58 @@
 					"alt": "第 17 题材料：表 2024 年全国规模以上文化及相关产业企业相关指标情况"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2024 年，文化相关领域占全国规模以上文化及相关产业企业总营业收入比重较上年约："
+					"number": 17,
+					"sourcePages": [11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2024 年，文化相关领域占全国规模以上文化及相关产业企业总营业收入比重较上年约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "上升了 0.2 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "下降了 0.2 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "上升了 0.5 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "下降了 0.5 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q17-solution.webp",
+								"width": 1473,
+								"height": 185,
+								"alt": "第 17 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "上升了 0.2 个百分点"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "下降了 0.2 个百分点"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "上升了 0.5 个百分点"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "下降了 0.5 个百分点"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "B",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q17-solution.webp",
-						"width": 1473,
-						"height": 185,
-						"alt": "第 17 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 18,
 			"sourcePages": [11],
 			"material": [
 				{
@@ -949,53 +1033,58 @@
 					"text": "2017 年上半年，Y 市文化创意产业实现增加值 1734.7 亿元，同比增长 13.0%，占地区生产总值的14.0%；规模以上文创产业法人单位实现收入 6902.7 亿元，同比增长 8.6%，比上年 4 季度和今年 1 季度分别提高 1.3 个和 0.2 个百分点；实现利润总额 349.8 亿元，同比增长 30.6%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2017 年上半年，Y 市地区生产总值同比增长 6.8%。该市文化创意产业增加值占地区生产总值比重比上年提高了约多少个百分点："
+					"number": 18,
+					"sourcePages": [11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年上半年，Y 市地区生产总值同比增长 6.8%。该市文化创意产业增加值占地区生产总值比重比上年提高了约多少个百分点："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0.2"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "0.8"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2.5"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "6.2"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q18-solution.webp",
+								"width": 1478,
+								"height": 204,
+								"alt": "第 18 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "0.2"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "0.8"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "2.5"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "6.2"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "C",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q18-solution.webp",
-						"width": 1478,
-						"height": 204,
-						"alt": "第 18 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 19,
 			"sourcePages": [12],
 			"material": [
 				{
@@ -1006,53 +1095,58 @@
 					"alt": "第 19 题材料：表 2014 年全省各种运输方式完成运输量"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2014 年铁路旅客平均每人次周转距离比 2013 年多约多少公里："
+					"number": 19,
+					"sourcePages": [12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2014 年铁路旅客平均每人次周转距离比 2013 年多约多少公里："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "15"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "25"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "34"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "44"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q19-solution.webp",
+								"width": 1479,
+								"height": 314,
+								"alt": "第 19 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "15"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "25"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "34"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "44"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "B",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q19-solution.webp",
-						"width": 1479,
-						"height": 314,
-						"alt": "第 19 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 20,
 			"sourcePages": [12, 13],
 			"material": [
 				{
@@ -1060,60 +1154,65 @@
 					"text": "2010 年高等学校投入 R&D 课题的人员为 28.9 万人，R&D 课题经费为 467.0 亿元，分别比 2009 年增长 5.2%和 28.5%。从学科分布来看，自然科学项目经费 78.0 亿元；农业科学项目 36.7 亿元；医药科学项目 49.9 亿元；工程科学与技术项目 273.6 亿元；人文与社会科学项目 28.6 亿元。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "R&D 课题人员 2010 年人均经费比 2009 年人均经费增加多少万元："
-				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "3.2"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "2.9"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "2.6"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "2.3"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "B",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q20-solution.webp",
-						"width": 1479,
-						"height": 285,
-						"alt": "第 20 题原卷解析（1/2）"
+					"number": 20,
+					"sourcePages": [12, 13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "R&D 课题人员 2010 年人均经费比 2009 年人均经费增加多少万元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "3.2"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2.9"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2.6"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2.3"
+							}
+						]
 					},
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q20-solution-2.webp",
-						"width": 293,
-						"height": 53,
-						"alt": "第 20 题原卷解析（2/2）"
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q20-solution.webp",
+								"width": 1479,
+								"height": 285,
+								"alt": "第 20 题原卷解析（1/2）"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q20-solution-2.webp",
+								"width": 293,
+								"height": 53,
+								"alt": "第 20 题原卷解析（2/2）"
+							}
+						]
 					}
-				]
-			}
+				}
+			]
 		},
 		{
-			"number": 21,
 			"sourcePages": [13],
 			"material": [
 				{
@@ -1121,53 +1220,58 @@
 					"text": "2019 年全国房地产开发投资 132194 亿元，比上年增长 9.9%，增速比上年加快 0.4 个百分点。其中，住宅投资 97071 亿元，增长 13.9%，增速比上年加快 0.5 个百分点。2019 年，全国商品房销售面积 171558万平方米，比上年下降 0.1%。其中，住宅销售面积增长 1.5%，办公楼销售面积下降 14.7%，商业营业用房销售面积下降 15%。商品房销售额 159725 亿元，增长 6.5%，增速比上年回落 5.7 个百分点。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "与 2018 年相比，2019 年全国商品房销售均价约："
+					"number": 21,
+					"sourcePages": [13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "与 2018 年相比，2019 年全国商品房销售均价约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "增长 580 元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "增长 710 元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "下降 580 元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "下降 710 元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q21-solution.webp",
+								"width": 1478,
+								"height": 401,
+								"alt": "第 21 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "增长 580 元"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "增长 710 元"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "下降 580 元"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "下降 710 元"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "B",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q21-solution.webp",
-						"width": 1478,
-						"height": 401,
-						"alt": "第 21 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 22,
 			"sourcePages": [13, 14],
 			"material": [
 				{
@@ -1175,53 +1279,58 @@
 					"text": "2023 年三季度，支付系统共处理支付业务 3358.88 亿笔，金额 3151.37 万亿元，同比分别增长12.59%和 6.97%。\n\n三季度，人民银行清算总中心系统共处理支付业务 54.79 亿笔，金额 2379.52 万亿元，同比分别增长0.92%和 9.53%，其中，大额实时支付系统处理业务 9518.17 万笔，同比下降 10.39%，金额 2254.07 万亿元，同比增长 9.72%；小额批量支付系统处理业务 11.51 亿笔，金额 46.69 万亿元，同比分别增长 5.73%和 10.03%；网上支付跨行清算系统处理业务 42.31 亿笔，同比下降 0.03%，金额 74.66 万亿元，同比增长5.38%；境内外币支付系统处理业务 134.46 万笔，同比增长 2.83%，金额 5707.35 亿美元，同比下降 14.63%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2023 年三季度，人民银行清算总中心系统中网上支付跨行清算系统平均每笔支付业务金额比上年同期："
+					"number": 22,
+					"sourcePages": [13, 14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年三季度，人民银行清算总中心系统中网上支付跨行清算系统平均每笔支付业务金额比上年同期："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "下降了不到 1000 元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "下降了 1000 元以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "上升了不到 1000 元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "上升了 1000 元以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q22-solution.webp",
+								"width": 1479,
+								"height": 354,
+								"alt": "第 22 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "下降了不到 1000 元"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "下降了 1000 元以上"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "上升了不到 1000 元"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "上升了 1000 元以上"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "C",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q22-solution.webp",
-						"width": 1479,
-						"height": 354,
-						"alt": "第 22 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 23,
 			"sourcePages": [14],
 			"material": [
 				{
@@ -1229,53 +1338,58 @@
 					"text": "我国北方某地区 2017 年农业发展统计数据：\n\n全年全区粮食种植面积 3433 万亩，比上年下降 5%。其中，小麦种植面积 1792 万亩，下降 7.3%；玉米种植面积 1369 万亩，下降 0.6%。棉花种植面积 3326 万亩，增长 2.9%。油料种植面积 361 万亩，增长0.1%。甜菜种植面积 95 万亩，下降 5%。\n\n全年粮食产量 1448 万吨，比上年减产 4.3%。夏粮产量 652 万吨，减产 10.4%，其中，小麦产量 650万吨，减产 10.1%。秋粮产量 796 万吨，增产 1.4%，其中，玉米产量 692 万吨，增产 4.2%。全年棉花产量457 万吨，增产 8.7%。油料产量 71 万吨，减产 0.3%。甜菜产量 475 万吨，减产 5.0%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2017 年棉花每亩产量相比于上年："
+					"number": 23,
+					"sourcePages": [14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年棉花每亩产量相比于上年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "下降了 10 千克以上"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "上升了 10 千克以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "下降了不到 10 千克"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "上升了不到 10 千克"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q23-solution.webp",
+								"width": 1474,
+								"height": 354,
+								"alt": "第 23 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "下降了 10 千克以上"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "上升了 10 千克以上"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "下降了不到 10 千克"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "上升了不到 10 千克"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "D",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q23-solution.webp",
-						"width": 1474,
-						"height": 354,
-						"alt": "第 23 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 24,
 			"sourcePages": [15],
 			"material": [
 				{
@@ -1286,53 +1400,58 @@
 					"alt": "第 24 题材料：表 2018 年第一季度我国水产品一般贸易主要出口品种"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2018 年第一季度，下列产品平均单价同比下降最多的是："
+					"number": 24,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年第一季度，下列产品平均单价同比下降最多的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "鲭鱼"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "罗非鱼"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "大黄鱼"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "淡水小龙虾"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q24-solution.webp",
+								"width": 1478,
+								"height": 378,
+								"alt": "第 24 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "鲭鱼"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "罗非鱼"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "大黄鱼"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "淡水小龙虾"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "C",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q24-solution.webp",
-						"width": 1478,
-						"height": 378,
-						"alt": "第 24 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 25,
 			"sourcePages": [15, 16],
 			"material": [
 				{
@@ -1340,60 +1459,65 @@
 					"text": "2023 年国内出游 48.9 亿人次，比上年增长 93.3%。其中，城镇居民国内出游 37.6 亿人次，增长94.9%；农村居民国内出游 11.3 亿人次，增长 88.5%。国内出游总花费 49133 亿元，增长 140.3%。其中，城镇居民出游花费 41780 亿元，增长 147.5%；农村居民出游花费 7353 亿元，增长 106.4%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2023 年国内出游平均每人次花费比上年增加："
-				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "197 元"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "237 元"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "276 元"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "308 元"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "A",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q25-solution.webp",
-						"width": 324,
-						"height": 53,
-						"alt": "第 25 题原卷解析（1/2）"
+					"number": 25,
+					"sourcePages": [15, 16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年国内出游平均每人次花费比上年增加："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "197 元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "237 元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "276 元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "308 元"
+							}
+						]
 					},
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q25-solution-2.webp",
-						"width": 1478,
-						"height": 217,
-						"alt": "第 25 题原卷解析（2/2）"
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q25-solution.webp",
+								"width": 324,
+								"height": 53,
+								"alt": "第 25 题原卷解析（1/2）"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q25-solution-2.webp",
+								"width": 1478,
+								"height": 217,
+								"alt": "第 25 题原卷解析（2/2）"
+							}
+						]
 					}
-				]
-			}
+				}
+			]
 		},
 		{
-			"number": 26,
 			"sourcePages": [16],
 			"material": [
 				{
@@ -1401,53 +1525,58 @@
 					"text": "2017 年，A 省完成客运总量 148339 万人次，同比增长 5.4%，增幅比前三季度提高 0.2 个百分点，比上年提高 0.5 个百分点；完成旅客周转总量 4143.84 亿人公里，增长 7.7%，增幅比前三季度提高 0.7 个百分点，比上年提高 1.8 个百分点。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2017 年，A 省平均每人次客运旅客运输距离（旅客周转量÷客运总量）同比："
+					"number": 26,
+					"sourcePages": [16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年，A 省平均每人次客运旅客运输距离（旅客周转量÷客运总量）同比："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "下降了不到 10 公里"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "上升了不到 10 公里"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "下降了 10 公里以上"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "上升了 10 公里以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q26-solution.webp",
+								"width": 1477,
+								"height": 208,
+								"alt": "第 26 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "下降了不到 10 公里"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "上升了不到 10 公里"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "下降了 10 公里以上"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "上升了 10 公里以上"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "B",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q26-solution.webp",
-						"width": 1477,
-						"height": 208,
-						"alt": "第 26 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 27,
 			"sourcePages": [16],
 			"material": [
 				{
@@ -1455,53 +1584,58 @@
 					"text": "根据下列统计材料回答问题\n\n2014 年某区限额以上第三产业单位共 674 家，实际收入 1059.1 亿元，同比增长 4.5%；实现利润总额13.5 亿元，同比增长 11.9%；从业人员达到 58631 人，同比下降 4.3%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2014 年该区限额以上第三产业单位平均每名从业人员创造的利润比上年约："
+					"number": 27,
+					"sourcePages": [16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2014 年该区限额以上第三产业单位平均每名从业人员创造的利润比上年约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "下降了 7%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "下降了 17%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "上升了 7%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "上升了 17%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q27-solution.webp",
+								"width": 1478,
+								"height": 287,
+								"alt": "第 27 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "下降了 7%"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "下降了 17%"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "上升了 7%"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "上升了 17%"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "D",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q27-solution.webp",
-						"width": 1478,
-						"height": 287,
-						"alt": "第 27 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 28,
 			"sourcePages": [17],
 			"material": [
 				{
@@ -1509,53 +1643,58 @@
 					"text": "根据下列统计材料回答问题\n\n2016 年全国餐饮收入 35799 亿元，同比增长 10.8%，餐饮收入占社会消费品零售总额的比重为 10.8%。2016 年全社会餐饮业经营单位为 365.5 万个，同比下降 8.2%；从业人数为 1846.0 万人，同比增长 5.7%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2016 年全社会餐饮业平均每个经营单位的从业人数比上年约："
+					"number": 28,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年全社会餐饮业平均每个经营单位的从业人数比上年约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "减少了 2%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "减少了 15%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "增加了 2%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "增加了 15%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q28-solution.webp",
+								"width": 1473,
+								"height": 287,
+								"alt": "第 28 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "减少了 2%"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "减少了 15%"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "增加了 2%"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "增加了 15%"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "D",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q28-solution.webp",
-						"width": 1473,
-						"height": 287,
-						"alt": "第 28 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 29,
 			"sourcePages": [17],
 			"material": [
 				{
@@ -1563,53 +1702,58 @@
 					"text": "2016 年全国粮食情况如下：\n\n全国粮食总产量 61623.9 万吨（12324.8 亿斤），比 2015 年减少 520.1 万吨（104.0 亿斤），减少 0.8%。其中谷物产量 56516.5 万吨（11303.3 亿斤），比 2015 年减少 711.5 万吨（142.3 亿斤），减少 1.2%。\n\n全国粮食播种面积 113028.2 千公顷（169542.3 万亩），比 2015 年减少 314.7 千公顷（472.1 万亩），减少 0.3%。其中谷物播种面积 94370.8 千公顷（141556.2 万亩），比 2015 年减少 1265.1 千公顷（1897.7万亩），减少 1.3%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2016 年我国粮食单位面积产量约同比："
+					"number": 29,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年我国粮食单位面积产量约同比："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "增长 0.56%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "增长 1.12%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "减少 0.56%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "减少 1.12%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q29-solution.webp",
+								"width": 1478,
+								"height": 287,
+								"alt": "第 29 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "增长 0.56%"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "增长 1.12%"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "减少 0.56%"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "减少 1.12%"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "C",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q29-solution.webp",
-						"width": 1478,
-						"height": 287,
-						"alt": "第 29 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 30,
 			"sourcePages": [18],
 			"material": [
 				{
@@ -1617,53 +1761,58 @@
 					"text": "据统计数据显示，2018 年上半年，全国快递服务企业业务量累计完成 220.8 亿件，同比增长 27.5%；业务收入累计完成 2745 亿元，同比增长 25.8%。其中，同城业务量累计完成 50.9 亿件，同比增长 26.2%；异地业务量累计完成 164.7 亿件，同比增长 27.5%；国际/港澳台业务量累计完成 5.2 亿件，同比增长 43.1%。国际/港澳台快递业务量占全部快递业务量的 2.4%，业务收入占全部快递收入的 10.5%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "与上年同期相比，2018 年上半年全国快递企业每件业务获得的收入约："
+					"number": 30,
+					"sourcePages": [18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "与上年同期相比，2018 年上半年全国快递企业每件业务获得的收入约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "上升了 1.5%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "下降了 1.5%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "上升了 1.3%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "下降了 1.3%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q30-solution.webp",
+								"width": 1478,
+								"height": 287,
+								"alt": "第 30 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "上升了 1.5%"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "下降了 1.5%"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "上升了 1.3%"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "下降了 1.3%"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "D",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q30-solution.webp",
-						"width": 1478,
-						"height": 287,
-						"alt": "第 30 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 31,
 			"sourcePages": [18],
 			"material": [
 				{
@@ -1671,53 +1820,58 @@
 					"text": "2017 年，全省农业产业化龙头经营组织固定资产净值达到 1502.0 亿元，比上年增长 13.8%；共实现销售收入 4299.4 亿元，增长 7.0%；共实现利润 489.0 亿元，比上年增长 5.0%；上交税金 98.1 亿元，增长 8.5%；从业人员 53.5 万人，增长 0.3%；带动农户 1821.9 万户，增长 10.1%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2017 年，B 省农业产业化龙头经营组织平均每名从业人员创造的利润约比上年同期增长了："
+					"number": 31,
+					"sourcePages": [18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年，B 省农业产业化龙头经营组织平均每名从业人员创造的利润约比上年同期增长了："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "4.7%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "9.2%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "13.5%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "15.1%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q31-solution.webp",
+								"width": 1473,
+								"height": 286,
+								"alt": "第 31 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "4.7%"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "9.2%"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "13.5%"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "15.1%"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "A",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q31-solution.webp",
-						"width": 1473,
-						"height": 286,
-						"alt": "第 31 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 32,
 			"sourcePages": [18, 19],
 			"material": [
 				{
@@ -1725,53 +1879,58 @@
 					"text": "2013 年，全省能源消费总量比上年增加 390.75 万吨标煤，同比增长 5.70%，比上年低 2.17 个百分点。\n\n2013 年，全省万元生产总值能耗 1.281 吨标煤/万元，较上年下降 4.56%。规模以上工业万元增加值能耗 2.40 吨标煤/万元，较上年下降 7.25%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2013 年该省生产总值约比去年增加了："
+					"number": 32,
+					"sourcePages": [18, 19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2013 年该省生产总值约比去年增加了："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "5%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "8%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "11%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "15%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q32-solution.webp",
+								"width": 1482,
+								"height": 287,
+								"alt": "第 32 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "5%"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "8%"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "11%"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "15%"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "C",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q32-solution.webp",
-						"width": 1482,
-						"height": 287,
-						"alt": "第 32 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 33,
 			"sourcePages": [19],
 			"material": [
 				{
@@ -1779,53 +1938,58 @@
 					"text": "截至 2022 年底，全国共有 278 家银行机构和 29 家理财公司有存续的理财产品，共存续产品 3.47万只，同比下降 4.41%；存续规模 27.65 万亿元，同比下降 4.66%。分机构类型来看，理财公司存续产品13947 只，存续规模 22.24 万亿元，同比增长 29.36%。银行机构中，城商行存续产品 9064 只，存续规模2.45 万亿元，同比下降 32.34%；农村金融机构存续产品 7808 只，存续规模 1.09 万亿元，同比下降 2.63%；股份制银行存续产品 1208 只，存续规模 0.88 万亿元，同比下降 82.99%；大型银行存续产品 668 只，存续规模 0.92 万亿元，同比下降 49.26%；其他机构存续产品 1980 只，存续规模 0.07 万亿元，同比下降 13.42%"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "以存续规模计算市场份额，2022 年理财公司存续理财产品的市场份额是 2021 年理财公司的多少倍："
+					"number": 33,
+					"sourcePages": [19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以存续规模计算市场份额，2022 年理财公司存续理财产品的市场份额是 2021 年理财公司的多少倍："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0.45"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "0.78"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1.36"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1.56"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q33-solution.webp",
+								"width": 1476,
+								"height": 287,
+								"alt": "第 33 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "0.45"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "0.78"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "1.36"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "1.56"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "C",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q33-solution.webp",
-						"width": 1476,
-						"height": 287,
-						"alt": "第 33 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 34,
 			"sourcePages": [20],
 			"material": [
 				{
@@ -1833,53 +1997,58 @@
 					"text": "2023 年三季度，支付系统共处理支付业务 3358.88 亿笔，金额 3151.37 万亿元，同比分别增长12.59%和 6.97%。\n\n三季度，人民银行清算总中心系统共处理支付业务 54.79 亿笔，金额 2379.52 万亿元，同比分别增长0.92%和 9.53%，其中，大额实时支付系统处理业务 9518.17 万笔，同比下降 10.39%，金额 2254.07 万亿元，同比增长 9.72%；小额批量支付系统处理业务 11.51 亿笔，金额 46.69 万亿元，同比分别增长 5.73%和 10.03%；网上支付跨行清算系统处理业务 42.31 亿笔，同比下降 0.03%，金额 74.66 万亿元，同比增长5.38%；境内外币支付系统处理业务 134.46 万笔，同比增长 2.83%，金额 5707.35 亿美元，同比下降 14.63%。"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "将人民银行清算总中心系统中①大额实时支付系统、②小额批量支付系统、③网上支付跨行清算系统和④境内外币支付系统按 2023 年三季度平均每笔业务金额同比增速从低到高排列，以下正确的是："
+					"number": 34,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "将人民银行清算总中心系统中①大额实时支付系统、②小额批量支付系统、③网上支付跨行清算系统和④境内外币支付系统按 2023 年三季度平均每笔业务金额同比增速从低到高排列，以下正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "①②③④"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "①③②④"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "④③②①"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "④②③①"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q34-solution.webp",
+								"width": 1480,
+								"height": 514,
+								"alt": "第 34 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "①②③④"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "①③②④"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "④③②①"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "④②③①"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "D",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q34-solution.webp",
-						"width": 1480,
-						"height": 514,
-						"alt": "第 34 题原卷解析"
-					}
-				]
-			}
+			]
 		},
 		{
-			"number": 35,
 			"sourcePages": [21],
 			"material": [
 				{
@@ -1890,50 +2059,56 @@
 					"alt": "第 35 题材料：图 2014～2018 年全国海洋生产总值情况"
 				}
 			],
-			"prompt": [
+			"questions": [
 				{
-					"type": "text",
-					"text": "2018 年，我国国内生产总值同比增长："
+					"number": 35,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年，我国国内生产总值同比增长："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "7.8%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "8.7%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "9.9%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "10.4%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/02/q35-solution.webp",
+								"width": 1478,
+								"height": 287,
+								"alt": "第 35 题原卷解析"
+							}
+						]
+					}
 				}
-			],
-			"options": {
-				"A": [
-					{
-						"type": "text",
-						"text": "7.8%"
-					}
-				],
-				"B": [
-					{
-						"type": "text",
-						"text": "8.7%"
-					}
-				],
-				"C": [
-					{
-						"type": "text",
-						"text": "9.9%"
-					}
-				],
-				"D": [
-					{
-						"type": "text",
-						"text": "10.4%"
-					}
-				]
-			},
-			"answer": {
-				"correctOption": "C",
-				"content": [
-					{
-						"type": "image",
-						"src": "/sea-sea-brush/data-analysis/02/q35-solution.webp",
-						"width": 1478,
-						"height": 287,
-						"alt": "第 35 题原卷解析"
-					}
-				]
-			}
+			]
 		}
 	]
 }

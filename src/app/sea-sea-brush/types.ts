@@ -7,16 +7,22 @@ export type Answer = { correctOption: OptionKey; content: ContentBlock[] };
 export type Question = {
 	number: number;
 	sourcePages: number[];
-	material?: ContentBlock[];
 	prompt: ContentBlock[];
 	options: Record<OptionKey, ContentBlock[]>;
+	answer: Answer;
+};
+
+export type QuestionGroup = {
+	material?: ContentBlock[];
+	sourcePages?: number[];
+	questions: Question[];
 };
 
 export type Paper = {
 	id: string;
 	title: string;
 	referenceMinutes?: number;
-	questions: (Question & { answer: Answer })[];
+	groups: QuestionGroup[];
 };
 
 export type Choices = Partial<Record<number, OptionKey>>;

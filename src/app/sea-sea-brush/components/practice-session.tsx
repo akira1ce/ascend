@@ -1,14 +1,14 @@
 "use client";
 
 import { Button } from "@animate-ui/react/primitives/buttons/button";
-import { useEffect, useRef, useState } from "react";
-import { type Choices, isChoices, type Paper } from "../types";
-import { QuestionCard } from "./question-card";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { type Choices, isChoices, type Question, type QuestionGroup } from "../types";
+import { Content, QuestionCard } from "./question-card";
 import { QuestionNavigation } from "./question-navigation";
 
 type Draft = { choices: Choices; marked: number[] };
 
-function readDraft(raw: string | null, questions: Paper["questions"]): Draft | undefined {
+function readDraft(raw: string | null, questions: Question[]): Draft | undefined {
 	if (!raw) return;
 	try {
 		const saved: unknown = JSON.parse(raw);
@@ -20,7 +20,8 @@ function readDraft(raw: string | null, questions: Paper["questions"]): Draft | u
 	}
 }
 
-export function PracticeSession({ paperId, questions }: { paperId: string; questions: Paper["questions"] }) {
+export function PracticeSession({ paperId, groups }: { paperId: string; groups: QuestionGroup[] }) {
+	const questions = useMemo(() => groups.flatMap((group) => group.questions), [groups]);
 	const storageKey = `ascend:practice:${paperId}`;
 	const [draft, setDraft] = useState<Draft>({ choices: {}, marked: [] });
 	const { choices, marked } = draft;
@@ -111,16 +112,32 @@ export function PracticeSession({ paperId, questions }: { paperId: string; quest
 					onSubmit={submit}
 				/>
 				<div className="min-w-0 space-y-6">
-					{questions.map((question) => (
-						<QuestionCard
-							key={question.number}
-							question={question}
-							choice={choices[question.number]}
-							marked={marked.includes(question.number)}
-							submitted={submitted}
-							onSelect={(option) => saveDraft((saved) => ({ ...saved, choices: { ...saved.choices, [question.number]: option } }))}
-							onToggleMark={() => toggleMark(question.number)}
-						/>
+					{groups.map(({ material, questions: groupQuestions }) => (
+						<div key={groupQuestions[0].number} className="space-y-6">
+							{material?.length && groupQuestions.length > 1 ? (
+								<section
+									aria-labelledby={`material-${groupQuestions[0].number}`}
+									className="border-border bg-card space-y-3 border border-dashed p-4 text-sm leading-7 sm:p-6 sm:text-base"
+								>
+									<h2 id={`material-${groupQuestions[0].number}`} className="font-semibold">
+										第 {groupQuestions[0].number}–{groupQuestions.at(-1)?.number} 题共用材料
+									</h2>
+									<Content blocks={material} zoom />
+								</section>
+							) : null}
+							{groupQuestions.map((question) => (
+								<QuestionCard
+									key={question.number}
+									question={question}
+									material={groupQuestions.length === 1 ? material : undefined}
+									choice={choices[question.number]}
+									marked={marked.includes(question.number)}
+									submitted={submitted}
+									onSelect={(option) => saveDraft((saved) => ({ ...saved, choices: { ...saved.choices, [question.number]: option } }))}
+									onToggleMark={() => toggleMark(question.number)}
+								/>
+							))}
+						</div>
 					))}
 					<div className="flex items-center justify-between gap-3 lg:hidden">
 						<Button

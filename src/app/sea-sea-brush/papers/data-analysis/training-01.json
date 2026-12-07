@@ -1,0 +1,1036 @@
+{
+	"id": "sea-sea-brush-training-01",
+	"title": "海海刷 · 套题训练 1",
+	"groups": [
+		{
+			"sourcePages": [1],
+			"material": [
+				{
+					"type": "text",
+					"text": "2018 年 1～7 月份，社会消费品零售总额 210752 亿元，同比增长 9.3%。其中，限额以上单位消费品零售额 81125 亿元，同比增长 7.3%。\n\n按经营单位所在地分，7 月份，城镇消费品零售额 26388 亿元，同比增长 8.6%；乡村消费品零售额 4345亿元。1～7 月份，城镇消费品零售额 180480 亿元，同比增长 9.1%；乡村消费品零售额 30272 亿元，同比增长 10.4%。\n\n按消费类型分，7 月份，餐饮收入 3343 亿元，同比增长 9.4%；商品零售 27391 亿元，同比增长 8.7%。1～7 月份，餐饮收入 22800 亿元，同比增长 9.8%；商品零售 187951 亿元，同比增长 9.2%。\n\n2018 年 1～7 月份，全国网上零售额 47863 亿元，同比增长 29.3%。其中，实物商品网上零售额 36461亿元，同比增长 29.1%，占社会消费品零售总额的比重为 17.3%；在实物商品网上零售额中，吃、穿和用类商品分别同比增长 41.6%、29.9%和 29.7%。"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [1],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年 1～7 月，社会消费品零售总额约为多少亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "28200"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "193000"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "201000"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "243000"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q01-solution.webp",
+								"width": 1478,
+								"height": 582,
+								"alt": "第 1 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [1, 2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年 1～7 月，限额以上单位消费品零售额占社会消费品零售总额比重约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "33.4%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "37.6%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "38.5%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "39.2%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q02-solution-2.webp",
+								"width": 1479,
+								"height": 701,
+								"alt": "第 2 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年 1～6 月，商品零售同比增长约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "8.6%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "9.2%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "9.3%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "9.5%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q03-solution.webp",
+								"width": 1475,
+								"height": 653,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [2, 3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年 1～7 月份，实物商品网上零售额同比增长约多少亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "8128"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "7256"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "9133"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "8977"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q04-solution.webp",
+								"width": 991,
+								"height": 55,
+								"alt": "第 4 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q04-solution-2.webp",
+								"width": 1253,
+								"height": 595,
+								"alt": "第 4 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据上述材料下列说法正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2018 年 1～7 月份，在实物商品网上零售额中，吃、穿和用类商品的比重与上一年同期相比均有所上升"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2018 年 7 月份乡村消费品零售额增幅约为 7.9%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2018 年 1～7 月份城镇消费品零售额同比增长约 14292 亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2018 年 1～7 月份，吃、穿和用类商品销售额占社会消费品零售总额的比重同比没有变化"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】优先从前面没有的选项看起，本题前面都涉及，优先寻找定性的选项：\n\nA：比重趋势，实物商品网上零售额增速为 29.1%，观察最后一段可得，三类商品增速均大于 29.1%，即比重上升，答案为 A 选项。\n\nB：7 月份有两种分法，一种是按照城镇和乡村分，一种是按餐饮和零售分，此选项可以通过餐饮和零售计算混合增长率，即整体的增速，再通过城镇的数据，计算乡村增速，计算过于复杂，可先看其他选项。\n\nC：该项需细致计算，建议优先观察其他选项。\n\nD：只有增速相同，比重才不会发生变化，该选项排除。"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [3, 4],
+			"material": [
+				{
+					"type": "text",
+					"text": "2016 年，全国棉花产量 534.3 万吨，比 2015 年减产 26.0 万吨。\n\n播种面积减少是 2016 年我国棉花产量减少的主要原因。继 2014、2015 年后，2016 年棉花播种面积继续减少。2016 年全国棉花播种面积为 3376.1 千公顷，比 2015 年减少 420.5 千公顷。分地区看，新疆棉花播种面积比 2015 年减少 99.1 千公顷，下降约 5.2%；其他省棉花播种面积减少 321.3 千公顷，下降约 17%。\n\n从棉区看，黄河、长江流域棉区延续 2015 年减产较多的趋势。其中，黄河流域棉花播种面积减少 147.8千公顷，下降约 14.3%；单产每公顷增加 63.3 公斤，提高约 6.0%；产量减少 10.0 万吨，下降约 9.2%。长江流域棉花播种面积减少 160.7 千公顷，下降约 19.8%；单产每公顷减少 68.3 公斤，下降约 5.9%；产量减少 23.0 万吨，下降约 24.6%。\n\n尽管我国最大的产棉区新疆棉花播种面积减少，但由于每公顷单产增加 151.5 公斤，棉花产量仍达到359.4 万吨，比上年增加 9.1 万吨，增长约 2.6%。新疆棉花产量占全国的比重进一步扩大到约 67.3%，比上年提高约 4.8 个百分点。"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年，全国棉花单位面积产量比上年约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "下降 6.8%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "下降 3.9%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "上升 2.6%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "上升 7.2%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q06-solution.webp",
+								"width": 1347,
+								"height": 680,
+								"alt": "第 6 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2015 年，黄河流域的棉花单产为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1118 公斤/公顷"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1092 公斤/公顷"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1055 公斤/公顷"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1003 公斤/公顷"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q07-solution.webp",
+								"width": 1208,
+								"height": 319,
+								"alt": "第 7 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [4, 5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年，黄河流域、长江流域和新疆三地之外的产棉地区棉花产量比上年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "减少 6.8 万吨"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "减少 2.1 万吨"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "增加 2.1 万吨"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "增加 6.8 万吨"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q08-solution.webp",
+								"width": 1054,
+								"height": 497,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年，棉花播种面积同比降幅最大的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "全国棉花播种面积"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "黄河流域棉花播种面积"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "新疆棉花播种面积"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "长江流域棉花播种面积"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】直接找数，A 选项第一题已经求出，增速为-11%；B 增速为-14.3%；C 增速为-5.2%；D 增速为-19.8%，答案为 D 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "不能从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2014～2016 年，我国棉花播种面积逐年递减"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2015 年和 2016 年新疆棉花产量占全国的比重都大于 60%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2015 年和 2016 年新疆棉花播种面积占全国的比重都大于 50%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2016 年，黄河流域、长江流域棉区棉花播种面积和单产均减少"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】优先看 A 和 D 选项：\n\nA：材料直接找数，该项正确。\n\nB：定位材料最后一段，可知该项正确。\n\nC：2015 年新疆棉花播种面积可通过增量和增速计算：99.1/5.2%≈1905，全国播种面积为 3796.6，占比超过 50%；2016 年根据材料数据计算，占比也超过 50%。所以该选项正确。\n\nD：面积均减少，正确；观察单产，黄河流域单产是上升的，所以 D 选项错误，当选。逐年递减：呈现下降趋势即可。一年比一年减的多：还要看量，下降量要比前一年多。"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [6],
+			"material": [
+				{
+					"type": "text",
+					"text": "2018 年国家统计局组织开展了第二次全国时间利用的随机抽样调查，共调查 48580 人。结果显示，受访居民在一天的活动中，有酬劳动平均用时 4 小时 24 分钟。其中，男性 5 小时 15 分钟，女生 3 小时 35分钟；城镇居民 3 小时 59 分钟，农村居民 5 小时 1 分钟；工作日 4 小时 50 分钟，休息日 3 小时 19 分钟。受访居民有酬劳动的参与率为 59%，其中城镇居民 53.1%。受访居民无酬劳动平均用时 2 小时 42 分钟。其中，女性 3 小时 48 分钟；农村居民 2 小时 39 分钟；工作日 2 小时 34 分钟。受访居民无酬劳动的参与率为 70.2%，其中男性 55.3%。\n\n无酬劳动包括家务劳动、陪伴照料孩子生活、护送辅导孩子学习、陪伴照料成年家人、购买商品或服务、看病就医和公益活动。受访居民家务劳动平均用时 1 小时 26 分钟，参与率为 58.5%。其中，女性 2 小时 6 分钟，参与率 75.6%。受访居民陪伴照料孩子生活平均用时 36 分钟，参与率为 18.9%；护送辅导孩子学习平均用时 9 分钟，参与率为 10.2%；陪伴照料成年家人平均用时 8 分钟，参与率为 5.0%；看病就医平均用时 4 分钟，参与率为 2.2%；公益活动平均用时 3 分钟，参与率为 4.1%。"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "受访农村居民每日无酬劳动平均用时占其劳动平均用时的比重为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "29.8%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "34.6%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "40.2%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "51.5%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q11-solution.webp",
+								"width": 1477,
+								"height": 721,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [6, 7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列活动的排列中，受访居民每日平均用时依次减少的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "护送辅导孩子学习、购买商品或服务、看病就医"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "护送辅导孩子学习、看病就医、购买商品或服务"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "购买商品或服务、护送辅导孩子学习、看病就医"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "购买商品或服务、看病就医、护送辅导孩子学习"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q12-solution.webp",
+								"width": 1477,
+								"height": 249,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "参与有酬劳动的受访城镇居民，每日有酬劳动的平均用时为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "5 小时 50 分钟"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "6 小时 40 分钟"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "7 小时 30 分钟"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "8 小时 20 分钟"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q13-solution.webp",
+								"width": 1479,
+								"height": 1058,
+								"alt": "第 13 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [7, 8, 9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "受访的男性居民约有："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2.4 万人"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2.6 万人"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2.9 万人"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3.0 万人"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q14-solution.webp",
+								"width": 1518,
+								"height": 1736,
+								"alt": "第 14 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q14-solution-2.webp",
+								"width": 1476,
+								"height": 1212,
+								"alt": "第 14 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [9, 10],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "从上述材料中能够推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "受访居民休息日无酬劳动平均用时多于 3 小时"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "受访女性居民无酬劳动的参与率介于 55.3%和 70.2%之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "受访居民中，有酬劳动和无酬劳动都参与的占比至少为 59.0%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "受访居民不同类型无酬劳动的平均用时和参与率呈正相关"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q15-solution.webp",
+								"width": 1518,
+								"height": 413,
+								"alt": "第 15 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q15-solution-2.webp",
+								"width": 1518,
+								"height": 1624,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [10, 11],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-01/material-4.webp",
+					"width": 1321,
+					"height": 214,
+					"alt": "第 16～20 题共用材料：2021 年民航主要生产指标统计表"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-01/material-4-2.webp",
+					"width": 1321,
+					"height": 1772,
+					"alt": "第 16～20 题共用材料：2021 年民航主要生产指标统计表"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [11, 12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 12 月货邮运输量比前 11 个月平均数约高百分之几："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "4.5"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "5.5"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "6.5"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "7.5"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q16-solution.webp",
+								"width": 1519,
+								"height": 833,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下哪个项目 2020 年 12 月占全年比例最低："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "运输总周转量国际航线"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "旅客运输量国际航线"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "货邮运输量国内航线"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "旅客周转量港澳台航线"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q17-solution.webp",
+								"width": 1457,
+								"height": 474,
+								"alt": "第 17 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [12, 13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "旅客吞吐量、货邮吞吐量、起降架次分东部、中部、西部、东北地区共 12 项中，2021 年 12 月数据占全年累计的比例超过 1/12 的有多少个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "5"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "6"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "7"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】表格中直接找数计算，用当年累计量除 12，与 12 月的数据进行比较，答案为 A 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "起降架次当年累计数东部地区占比，2021 年比 2020 年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "低不到 3 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "低 3 个百分点以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "高不到 3 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "高 3 个百分点以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q19-solution.webp",
+								"width": 1478,
+								"height": 764,
+								"alt": "第 19 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [13, 14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "从上述材料中能够推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2021 年 12 月的货邮吞吐量低于 2021 年全年平均数"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "港澳台航线旅客运输量 2021 年每个月比上年同月均有正增长"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2021 年国际航线旅客周转量比上年降低了不超过 300 亿人公里"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2021 年 12 月，西部地区旅客吞吐量、货邮吞吐量在全国占比低于起降架次在全国占比"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q20-solution.webp",
+								"width": 1474,
+								"height": 185,
+								"alt": "第 20 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-01/q20-solution-2.webp",
+								"width": 1519,
+								"height": 907,
+								"alt": "第 20 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}

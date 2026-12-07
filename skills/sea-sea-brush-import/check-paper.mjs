@@ -11,36 +11,56 @@ assert.match(answerKey ?? "", /^[ABCD]+$/);
 
 const sharp = createRequire(resolve("package.json"))("sharp");
 const prefix = `/sea-sea-brush/${subject}/${slug}/`;
-const { questions } = JSON.parse(await readFile(`src/app/sea-sea-brush/papers/${subject}/${slug}.json`, "utf8"));
+const { groups } = JSON.parse(await readFile(`src/app/sea-sea-brush/papers/${subject}/${slug}.json`, "utf8"));
+assert.ok(Array.isArray(groups) && groups.length, "试卷必须按材料分组");
+const questions = groups.flatMap((group) => group.questions);
 assert.equal(questions.length, answerKey.length);
 const images = new Set();
 
-for (const [index, { number, sourcePages, material, prompt, options, answer }] of questions.entries()) {
-	const context = `${subject}/${slug} 第 ${index + 1} 题`;
-	assert.equal(number, index + 1, context);
-	assert.ok(sourcePages.length && sourcePages.every((page) => Number.isInteger(page) && page >= 1 && page <= Number(pageCount)), context);
+function checkPages(sourcePages, context) {
+	assert.ok(sourcePages?.length && sourcePages.every((page) => Number.isInteger(page) && page >= 1 && page <= Number(pageCount)), context);
 	assert.deepEqual(
 		sourcePages,
 		[...new Set(sourcePages)].sort((left, right) => left - right),
 		context
 	);
+}
+
+async function checkBlocks(blocks, context) {
+	assert.ok(Array.isArray(blocks) && blocks.length, context);
+	for (const block of blocks) {
+		if (block.type === "text") {
+			assert.ok(block.text.trim(), context);
+			continue;
+		}
+		assert.equal(block.type, "image", context);
+		assert.ok(block.alt.trim() && block.src.startsWith(prefix), context);
+		const filename = block.src.slice(prefix.length);
+		assert.match(filename, /^[a-z0-9-]+\.webp$/, context);
+		const { format, width, height } = await sharp(`public${block.src}`).metadata();
+		assert.deepEqual([format, width, height], ["webp", block.width, block.height], `${context}: ${filename}`);
+		images.add(filename);
+	}
+}
+
+for (const [index, group] of groups.entries()) {
+	const context = `${subject}/${slug} 第 ${index + 1} 组`;
+	assert.ok(Array.isArray(group.questions) && group.questions.length, context);
+	if (group.material) {
+		checkPages(group.sourcePages, context);
+		await checkBlocks(group.material, context);
+	}
+}
+
+for (const [index, { number, sourcePages, material, prompt, options, answer }] of questions.entries()) {
+	const context = `${subject}/${slug} 第 ${index + 1} 题`;
+	assert.equal(number, index + 1, context);
+	assert.equal(material, undefined, context);
+	checkPages(sourcePages, context);
 	assert.deepEqual(Object.keys(options).sort(), ["A", "B", "C", "D"], context);
 	assert.equal(answer.correctOption, answerKey[index], context);
-	for (const blocks of [...(material ? [material] : []), prompt, ...Object.values(options), answer.content]) {
-		assert.ok(Array.isArray(blocks) && blocks.length, context);
-		for (const block of blocks) {
-			if (block.type === "text") {
-				assert.ok(block.text.trim(), context);
-				continue;
-			}
-			assert.equal(block.type, "image", context);
-			assert.ok(block.alt.trim() && block.src.startsWith(prefix), context);
-			const filename = block.src.slice(prefix.length);
-			assert.match(filename, /^[a-z0-9-]+\.webp$/, context);
-			const { format, width, height } = await sharp(`public${block.src}`).metadata();
-			assert.deepEqual([format, width, height], ["webp", block.width, block.height], `${context}: ${filename}`);
-			images.add(filename);
-		}
+	for (const blocks of [prompt, ...Object.values(options), answer.content]) {
+		await checkBlocks(blocks, context);
 	}
 }
 

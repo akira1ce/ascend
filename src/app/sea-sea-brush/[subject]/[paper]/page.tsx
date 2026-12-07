@@ -20,6 +20,7 @@ export default async function SeaSeaBrushPaperPage({ params }: PageProps<"/sea-s
 	if (!match) notFound();
 	const { subject, entry } = match;
 	const paper = await loadPaper(entry);
+	const questionCount = paper.groups.reduce((count, group) => count + group.questions.length, 0);
 
 	return (
 		<main className="mx-auto min-h-screen w-full max-w-6xl px-5 pt-6 pb-20 sm:px-8 sm:pt-9">
@@ -38,10 +39,10 @@ export default async function SeaSeaBrushPaperPage({ params }: PageProps<"/sea-s
 			<header className="mt-4 mb-6 sm:mb-9">
 				<h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{paper.title}</h1>
 				<p className="text-muted-foreground mt-2 text-sm">
-					{paper.questions.length} 题 · 单选{paper.referenceMinutes ? ` · 参考 ${paper.referenceMinutes} 分钟` : ""}
+					{questionCount} 题 · 单选{paper.referenceMinutes ? ` · 参考 ${paper.referenceMinutes} 分钟` : ""}
 				</p>
 			</header>
-			<PracticeSession key={paper.id} paperId={paper.id} questions={paper.questions} />
+			<PracticeSession key={paper.id} paperId={paper.id} groups={paper.groups} />
 		</main>
 	);
 }
