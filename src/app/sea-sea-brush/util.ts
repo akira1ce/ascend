@@ -107,6 +107,22 @@ export const subjects: { slug: string; title: string; papers: PaperEntry[] }[] =
 				referenceMinutes: 30,
 				load: () => import("./papers/data-analysis/training-08.json"),
 			},
+			{
+				slug: "training-09",
+				id: "sea-sea-brush-training-09",
+				title: "海海刷 · 套题训练 9",
+				questionCount: 20,
+				referenceMinutes: 30,
+				load: () => import("./papers/data-analysis/training-09.json"),
+			},
+			{
+				slug: "training-10",
+				id: "sea-sea-brush-training-10",
+				title: "海海刷 · 套题训练 10",
+				questionCount: 20,
+				referenceMinutes: 30,
+				load: () => import("./papers/data-analysis/training-10.json"),
+			},
 		],
 	},
 ];

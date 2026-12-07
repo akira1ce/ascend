@@ -1,0 +1,1066 @@
+{
+	"id": "sea-sea-brush-training-10",
+	"title": "海海刷 · 套题训练 10",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [13],
+			"material": [
+				{
+					"type": "text",
+					"text": "根据国家统计局数据表示，2017 年，全国酿酒行业规模以上企业完成酿酒总产量 7077.41 万千升，同比增长 3.31%。全国规模以上按行业分：2017 年，全国规模以上白酒企业完成酿酒总产量 1198.06 万千升，同比增长 6.86%；全国规模以上啤酒企业完成酿酒总产量 4401.49 万千升，同比下降 0.66%；全国规模以上葡萄酒生产企业完成酿酒总产量 100.11 万千升，同比下降 5.25%；全国规模以上酒精生产企业完成总产量 1027.29 万千升，同比增长 19.63%。\n\n2017 年，主要经济效益汇总的全国酿酒行业规模以上企业总计 2781 家，酿酒行业规模以上企业累计完成产品销售收入 9239.57 亿元，与上年同期相比增长 10.45%；累计实现利润总额 1314.03 亿元，与上年同期相比增长 27.24%。按行业分，2017 年，纳入到国家统计局范畴的规模以上白酒企业 1593 家，累计完成销售收入 5654.42 亿元，与上年同期相比增长 14.42%；累计实现利润总额 1028.48 亿元，与上年同期相比增长 35.79%；纳入到国家统计局范畴的规模以上啤酒企业 447 家，累计完成销售收入 1766.45 亿元，与上年同期相比增长 2.30%；累计实现利润总额 129.15 亿元，与上年同期相比下降 9.83%。纳入到国家统计局范畴的规模以上葡萄酒企业 244 家，累计完成销售收入 421.37 亿元，与上年同期相比下降 9.00%；累计实现利润总额 42.28 亿元，与上年同期相比下降 11.55%；纳入到国家统计局范畴的规模以上酒精企业 131 家，累计完成销售收入 801.16 亿元，与上年同期增 14.98%；累计实现利润总额 46.94 亿元，与上年同期相比增长 83.30%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-10/material-1.webp",
+					"width": 1372,
+					"height": 357,
+					"alt": "2017 年全国酿酒行业规模以上各行业进出口情况表"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [13, 14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年，全国酿酒行业规模以上企业完成酿酒总产量同比增长了多少万千升："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "216.26"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "226.76"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "236.54"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "241.21"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q01-solution.webp",
+								"width": 1414,
+								"height": 55,
+								"alt": "第 1 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q01-solution-2.webp",
+								"width": 926,
+								"height": 465,
+								"alt": "第 1 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年纳入到国家统计局范畴的规模以上的白酒企业均收入占啤酒企业均收入的比例为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "38%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "21.61%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "33%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "89.82%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q02-solution.webp",
+								"width": 1478,
+								"height": 248,
+								"alt": "第 2 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列全国酿酒行业规模以上各行业中，2016 年进口单价最低的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "白酒"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "啤酒"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "葡萄酒"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "发酵酒精"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q03-solution.webp",
+								"width": 1480,
+								"height": 438,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [14, 15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年，全国规模以上葡萄酒生产企业完成酿酒总产量比白酒企业完成酿酒总产量："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "多了 90.58%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "少了 90.58%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "多了 88.68%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "少了 88.68%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q04-solution.webp",
+								"width": 1415,
+								"height": 55,
+								"alt": "第 4 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q04-solution-2.webp",
+								"width": 1480,
+								"height": 568,
+								"alt": "第 4 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据上述材料，下列说法正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2017 年出口单价最高的是白酒行业"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2017 年纳入到国家统计局范畴的规模以上葡萄酒企业的平均成本为 1.72 亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2016 年酿酒行业规模以上企业累计完成产品的总成本约为 7333 亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2016 年纳入到国家统计局范畴的规模以上酒精企业的收入为 710.68 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q05-solution.webp",
+								"width": 1480,
+								"height": 933,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [15, 16],
+			"material": [
+				{
+					"type": "text",
+					"text": "2022 年，全国居民人均可支配收入 36883 元，同比增长 5.0%。分城乡看，城镇居民人均可支配收入 49283 元，同比增长 3.9%；农村居民人均可支配收入 20133 元，同比增长 6.3%。\n\n按收入来源分，2022 年，全国居民人均工资性收入同比增长 4.9%，占可支配收入的比重为 55.8%；人均经营净收入同比增长 4.8%，占可支配收入的比重为 16.7%；人均财产净收入同比增长 4.9%，占可支配收入的比重为 8.8%；人均转移净收人同比增长 5.5%，占可支配收入的比重为 18.7%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-10/material-2.webp",
+					"width": 1269,
+					"height": 685,
+					"alt": "2022 年全国居民人均消费支出及同比增速表"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年，全国居民人均工资性收入同比增加了："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 800 元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "800～1200 元之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1200～1600 元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1600 元以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q06-solution.webp",
+								"width": 1480,
+								"height": 604,
+								"alt": "第 6 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年在全国①城镇居民收支差（收入-支出）和②农村居民收支差中，高于 2021 年水平的有哪些项："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "仅①高于 2021 年水平"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "仅②高于 2021 年水平"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "①和②均高于 2021 年水平"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "①和②均不高于 2021 年水平"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q07-solution.webp",
+								"width": 1480,
+								"height": 531,
+								"alt": "第 7 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年全国居民 8 类人均消费支出中，人均支出额超过人均总支出额 10%的有多少类："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "5"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q08-solution.webp",
+								"width": 1455,
+								"height": 638,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [17, 18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "假设城镇居民和农村居民各类人均消费支出占其总体人均消费支出的比重是相同的，则 2022 年全国农村居民人均衣着、食品烟酒和居住类支出之和约为多少万元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0.6"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "0.8"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1.0"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1.3"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q09-solution-2.webp",
+								"width": 1480,
+								"height": 316,
+								"alt": "第 9 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下饼图中，能够准确反映 2022 年全国居民人均消费支出总额中，人均食品烟酒支出（灰色）、人均居住支出（黑色）以及剩余各项人均支出之和（白色）占比关系的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q10-option-a.webp",
+								"width": 268,
+								"height": 267,
+								"alt": "选项 A：灰色约 20%，黑色约 28%，白色约 52%"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q10-option-b.webp",
+								"width": 267,
+								"height": 268,
+								"alt": "选项 B：灰色约 26%，黑色约 22%，白色约 52%"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q10-option-c.webp",
+								"width": 267,
+								"height": 268,
+								"alt": "选项 C：灰色约 23%，黑色约 32%，白色约 45%"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q10-option-d.webp",
+								"width": 267,
+								"height": 268,
+								"alt": "选项 D：灰色约 30%，黑色约 26%，白色约 44%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：人均食品烟酒支出（灰色）大于人均居住支出（黑色），排除 A、C 选项，人均食品烟酒支出 7481 与人均居住支出 5882 相加超过人均消费支出总额 24539 的一半，排除 B 选项，因此本题选 D。"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [18, 19],
+			"material": [
+				{
+					"type": "text",
+					"text": "2017 年，M 省固定资产投资（不含农户）31328.1 亿元，比上年增长 13.1%。其中，民间投资 18759.6 亿元，增长 14.5%，占固定资产投资的比重为 59.9%。分经济类型看，国有投资 10395.0 亿元，增长 12.3%；非国有投资 20933.0 亿元，增长 13.6%。分投资方向看，民生投资 3015.9 亿元，增长 12.8%；生态投资 1402.5 亿元，增长 12.5%；基础设施投资 8517.4 亿元，增长 15.9%；高新技术产业投资 2213.0 亿元，增长 24.7%；工业技改投资 6130.2 亿元，增长 3.9%；战略性新兴产业投资 7258.4 亿元，增长 13.5%。分区域看，A 地区投资 12395.3 亿元，增长 13.2%；B 地区投资 7110.4 亿元，增长 13.5%；C 地区投资 5232.7 亿元，增长 13.8%；D 地区投资 6429.4 亿元，增长 14.0%。施工项目共有 58178 个，比上年增长 16.4%。其中，新开工项目 43966 个，增长 7.5%。投产项目 42862 个，增长 28.4%。2017 年，M 省房地产开发投资 3426.1 亿元，比上年增长 15.9%，其中，住宅投资 2194.4 亿元，增长 17.3%。商品房销售面积 8532.3 万平方米，增长 5.5%，其中，住宅销售面积 7368.3 万平方米，增长 2.5%。商品房销售额 4460.7 亿元，增长 18.9%，其中，住宅销售额 3570.8 亿元，增长 14.7%。年末商品房待售面积 2015.5 万平方米，下降 30.5%，比上年末减少 886.0 万平方米。"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年 M 省固定资产投资（不含农户）约为多少亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "27699.5"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "31328.1"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "27712.2"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "28233.6"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q11-solution.webp",
+								"width": 1481,
+								"height": 597,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年 M 省固定资产投资（不含农户）中，民间投资占比约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "59.76%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "62.18%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "59.15%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "33.58%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q12-solution.webp",
+								"width": 1478,
+								"height": 214,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [19, 20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年 M 省固定资产投资（不含农户）中，基础设施投资同比增量约为多少亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1150"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1168"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1263"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1190"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q13-solution.webp",
+								"width": 1479,
+								"height": 119,
+								"alt": "第 13 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q13-solution-2.webp",
+								"width": 478,
+								"height": 365,
+								"alt": "第 13 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年 M 省固定资产投资（不含农户）中，从投资方向看，下列增幅最小的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "民生投资"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "生态投资"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "基础设施投资"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "工业技改投资"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：民生投资增长 12.8%；生态投资增长 12.5%；基础设施投资增长 15.9%；工业技改投资增长 3.9%，增幅最小的为工业技改投资，因此正确答案为 D。"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [20, 21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下描述中不正确的个数有多少：\n（1）2017 年 M 省房地产开发投资增量比住宅投资增量多 100 亿元以上\n（2）2016 年 M 省固定资产投资（不含农户）中，高新技术产业投资增速最大\n（3）2017 年 M 省固定资产投资（不含农户）中，分区域看，A 地区投资增长率最快\n（4）2017 年 M 省每平方米商品房销售均价低于 6000 元"
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1 个"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2 个"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3 个"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4 个"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q15-solution.webp",
+								"width": 1351,
+								"height": 686,
+								"alt": "第 15 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q15-solution-2.webp",
+								"width": 1310,
+								"height": 214,
+								"alt": "第 15 题原卷解析（续）"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [21],
+			"material": [
+				{
+					"type": "text",
+					"text": "2021 年 12 月，我国原煤产量 3.8 亿吨，同比增长 7.2%；原油产量 1647 万吨，同比增长 1.7%；天然气产量 192 亿立方米，同比增长 2.3%；发电量 7234 亿千瓦时，同比下降 2.1%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-10/material-4.webp",
+					"width": 1269,
+					"height": 911,
+					"alt": "2016～2021 年我国主要能源品种生产总量表及一次能源生产总量与生产结构表（含注释）"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 12 月，我国日均原煤产量是日均原油产量的多少倍："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "18"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "21"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "23"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "25"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q16-solution.webp",
+								"width": 1479,
+								"height": 173,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [21, 22],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年 12 月，我国原煤产量约占当年原煤总产量的："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "9%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "11%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "12%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "13%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q17-solution.webp",
+								"width": 1480,
+								"height": 828,
+								"alt": "第 17 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [22],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "将我国主要能源按 2021 年产量的同比增速从高到低排列，正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "电＞天然气＞原煤＞原油"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "天然气＞电＞原煤＞原油"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "电＞原油＞天然气＞原煤"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "天然气＞原油＞电＞原煤"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q18-solution.webp",
+								"width": 1478,
+								"height": 247,
+								"alt": "第 18 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [22],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016～2021 年，我国一次能源生产总量中，非化石能源产量年均增长约多少亿吨标准煤："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0.50"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "0.60"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "0.63"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "0.71"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q19-solution.webp",
+								"width": 1479,
+								"height": 174,
+								"alt": "第 19 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [22, 23],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据所给材料，下列说法错误的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2018～2021 年我国年均一次能源产量超 40 亿吨标准煤"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2021 年，我国发电量增速比上年提高约 3 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2021 年我国非化石能源产量约为原煤产量的三成"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2021 年 12 月，我国发电量低于当年月均发电量"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-10/q20-solution.webp",
+								"width": 1479,
+								"height": 563,
+								"alt": "第 20 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}
