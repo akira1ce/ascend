@@ -22,7 +22,7 @@ function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom?: bool
 				height={block.height}
 				loading="lazy"
 				decoding="async"
-				className="border-border h-auto max-w-full rounded border bg-white"
+				className="border-border h-auto max-w-full border border-dashed bg-white"
 			/>
 		);
 		return zoom ? (
@@ -31,7 +31,7 @@ function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom?: bool
 				href={block.src}
 				target="_blank"
 				rel="noreferrer"
-				className="group focus-visible:ring-ring block w-fit max-w-full rounded focus-visible:ring-2"
+				className="group focus-visible:ring-ring block w-fit max-w-full focus-visible:ring-2"
 			>
 				{image}
 				<span className="text-muted-foreground mt-1 block text-xs group-hover:underline">打开原图（新标签页）</span>
@@ -60,9 +60,14 @@ export function QuestionCard({
 	const id = `question-${question.number}`;
 	const answer = submitted ? question.answer : undefined;
 	return (
-		<section id={id} tabIndex={-1} aria-labelledby={`${id}-title`} className="border-border bg-card min-w-0 scroll-mt-24 rounded-lg border">
-			<header className="border-border/70 flex min-h-14 items-center justify-between gap-3 border-b px-4 py-1.5 sm:px-6">
-				<h2 id={`${id}-title`} className="bg-muted rounded-md px-2.5 py-1.5 text-sm font-medium">
+		<section
+			id={id}
+			tabIndex={-1}
+			aria-labelledby={`${id}-title`}
+			className="border-border bg-card min-w-0 scroll-mt-24 border border-dashed"
+		>
+			<header className="border-border/70 flex min-h-14 items-center justify-between gap-3 border-b border-dashed px-4 py-1.5 sm:px-6">
+				<h2 id={`${id}-title`} className="text-sm font-medium">
 					第 <span className="font-mono font-semibold tabular-nums">{question.number}</span> 题
 				</h2>
 				{(!submitted || marked) && (
@@ -74,7 +79,7 @@ export function QuestionCard({
 						aria-label={`第 ${question.number} 题，有疑问`}
 						onClick={onToggleMark}
 						className={cn(
-							"text-muted-foreground h-9 gap-1.5 px-2.5 text-xs disabled:opacity-100",
+							"text-muted-foreground h-9 gap-1.5 rounded-none px-2.5 text-xs disabled:opacity-100",
 							marked && "bg-amber-50 text-amber-800 hover:bg-amber-100 hover:text-amber-900 dark:bg-amber-950/50 dark:text-amber-300"
 						)}
 					>
@@ -84,7 +89,7 @@ export function QuestionCard({
 			</header>
 			<div className="space-y-6 px-4 py-5 sm:px-6 sm:py-7">
 				{question.material?.length ? (
-					<section aria-label="材料" className="bg-muted/45 space-y-3 rounded-md p-3 text-sm leading-7 sm:p-4 sm:text-base">
+					<section aria-label="材料" className="bg-muted/45 space-y-3 p-3 text-sm leading-7 sm:p-4 sm:text-base">
 						<Content blocks={question.material} zoom />
 					</section>
 				) : null}
@@ -97,7 +102,7 @@ export function QuestionCard({
 						<label
 							key={option}
 							className={cn(
-								"border-border flex min-h-12 items-start gap-3 rounded-md border px-3 py-3 text-sm leading-6 sm:text-base",
+								"border-border flex min-h-12 items-start gap-3 border border-dashed px-3 py-3 text-sm leading-6 sm:text-base",
 								!submitted && "hover:bg-muted/55 cursor-pointer",
 								choice === option && !answer && "border-amber-600 bg-amber-50 dark:bg-amber-950/35",
 								answer?.correctOption === option && "border-emerald-700/65 bg-emerald-50 dark:bg-emerald-950/35",
@@ -119,7 +124,7 @@ export function QuestionCard({
 					))}
 				</fieldset>
 				{answer && (
-					<section aria-label="答案解析" className="border-border space-y-3 border-t pt-4 text-sm leading-7 sm:text-base">
+					<section aria-label="答案解析" className="border-border space-y-3 border-t border-dashed pt-4 text-sm leading-7 sm:text-base">
 						<h3 className="font-semibold">
 							正确答案：{answer.correctOption}
 							<span className="text-muted-foreground ml-3 font-normal">你的答案：{choice ?? "未作答"}</span>

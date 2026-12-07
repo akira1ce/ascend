@@ -21,7 +21,7 @@ export function QuestionNavigation({
 	return (
 		<aside
 			id="question-map"
-			className="border-border bg-card scroll-mt-24 rounded-xl border p-4 lg:sticky lg:top-20 lg:order-last"
+			className="border-border bg-card scroll-mt-24 border border-dashed p-4 lg:sticky lg:top-20 lg:order-last"
 			aria-labelledby="question-map-title"
 		>
 			<div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
@@ -36,7 +36,7 @@ export function QuestionNavigation({
 				value={answered}
 				max={questions.length}
 				aria-label="作答进度"
-				className="bg-muted mt-3 block h-1 w-full appearance-none overflow-hidden rounded-full [&::-moz-progress-bar]:bg-sky-600 [&::-webkit-progress-bar]:bg-transparent [&::-webkit-progress-value]:bg-sky-600"
+				className="bg-muted mt-3 block h-1 w-full appearance-none overflow-hidden [&::-moz-progress-bar]:bg-sky-600 [&::-webkit-progress-bar]:bg-transparent [&::-webkit-progress-value]:bg-sky-600"
 			/>
 			<div className="mt-4 grid grid-cols-7 gap-1.5 lg:grid-cols-5">
 				{questions.map(({ number, answer }) => {
@@ -51,7 +51,7 @@ export function QuestionNavigation({
 							href={`#question-${number}`}
 							aria-label={`第 ${number} 题，${status}${isMarked ? "，有疑问" : ""}`}
 							className={cn(
-								"outline-ring relative grid min-h-9 place-items-center rounded-md font-mono text-xs tabular-nums hover:underline focus-visible:outline-2 focus-visible:outline-offset-2",
+								"outline-ring relative grid min-h-9 place-items-center font-mono text-xs tabular-nums hover:underline focus-visible:outline-2 focus-visible:outline-offset-2",
 								!selected && "bg-muted/60 text-muted-foreground hover:bg-muted",
 								selected && "font-semibold",
 								selected && !submitted && "bg-sky-100 text-sky-900 dark:bg-sky-950 dark:text-sky-200",
@@ -69,7 +69,7 @@ export function QuestionNavigation({
 				})}
 			</div>
 			{!submitted && (
-				<Button onClick={onSubmit} className="mt-4 w-full">
+				<Button onClick={onSubmit} className="mt-4 w-full rounded-none">
 					交卷
 				</Button>
 			)}

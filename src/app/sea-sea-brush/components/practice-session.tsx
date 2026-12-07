@@ -79,7 +79,7 @@ export function PracticeSession({ paperId, questions }: { paperId: string; quest
 				</p>
 			)}
 			{submitted && (
-				<section className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-md border border-amber-700/25 bg-amber-50 p-4 dark:bg-amber-950/35">
+				<section className="border-border bg-card mb-6 flex flex-wrap items-center justify-between gap-4 border border-dashed p-4">
 					<div>
 						<h2 ref={resultHeading} tabIndex={-1} className="scroll-mt-24 text-lg font-semibold">
 							答对 {score} / {questions.length} 题
@@ -90,6 +90,7 @@ export function PracticeSession({ paperId, questions }: { paperId: string; quest
 					</div>
 					<Button
 						variant="outline"
+						className="rounded-none border-dashed shadow-none"
 						onClick={() => {
 							saveDraft();
 							setSubmitted(false);
@@ -122,10 +123,14 @@ export function PracticeSession({ paperId, questions }: { paperId: string; quest
 						/>
 					))}
 					<div className="flex items-center justify-between gap-3 lg:hidden">
-						<Button variant="outline" asChild>
+						<Button variant="outline" asChild className="rounded-none border-dashed shadow-none">
 							<a href="#question-map">返回答题卡</a>
 						</Button>
-						{!submitted && <Button onClick={submit}>交卷</Button>}
+						{!submitted && (
+							<Button onClick={submit} className="rounded-none">
+								交卷
+							</Button>
+						)}
 					</div>
 				</div>
 			</div>

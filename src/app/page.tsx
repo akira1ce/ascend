@@ -27,6 +27,36 @@ const revealItem = {
 	},
 };
 
+const tools = [
+	{
+		href: "/peanut-vocab",
+		icon: BookOpen,
+		title: "花生词汇",
+		label: "首个内容",
+		description: "公考高频成语与词汇，按顺序积累，随时继续。",
+		stat: "807",
+		unit: "条词汇内容",
+	},
+	{
+		href: "/data-analysis",
+		icon: Calculator,
+		title: "资料分析",
+		label: "速查手册",
+		description: "资料分析考点、公式与速记，一页刷完。",
+		stat: "44",
+		unit: "个知识点",
+	},
+	{
+		href: "/sea-sea-brush",
+		icon: ClipboardList,
+		title: "海海刷",
+		label: "行测刷题",
+		description: "按科目选套卷，整卷作答，交卷后查看解析。",
+		stat: "套卷",
+		unit: "整卷练习",
+	},
+];
+
 export default function Home() {
 	return (
 		<MotionConfig reducedMotion="user">
@@ -112,90 +142,35 @@ export default function Home() {
 							从这里开始
 						</motion.h2>
 
-						<motion.article variants={revealItem} className="mt-10">
-							<Link
-								href="/peanut-vocab"
-								className="group border-border grid gap-8 rounded border border-y border-dashed p-2 py-6 transition-[background-color,transform] outline-none sm:py-7 md:grid-cols-[1fr_auto] md:items-center md:gap-12"
-								aria-label="打开花生 800 词汇"
-							>
-								<div className="flex items-start gap-4">
-									<span className="flex size-12 shrink-0 items-center justify-center">
-										<BookOpen className="size-5" aria-hidden="true" />
-									</span>
-									<div>
-										<div className="flex flex-wrap items-center gap-2.5">
-											<h3 className="text-xl font-semibold">花生词汇</h3>
-											<span className="text-muted-foreground text-xs">首个内容</span>
+						<div className="mt-8 space-y-3">
+							{tools.map(({ href, icon: Icon, title, label, description, stat, unit }) => (
+								<motion.article key={href} variants={revealItem}>
+									<Link
+										href={href}
+										className="border-border hover:bg-background/60 focus-visible:ring-ring grid gap-4 border border-dashed p-4 transition-colors outline-none focus-visible:ring-2 sm:p-5 md:grid-cols-[minmax(0,1fr)_11rem] md:items-center md:gap-8"
+									>
+										<div className="flex min-w-0 items-start gap-3 sm:gap-4">
+											<Icon className="text-muted-foreground mt-1 size-5 shrink-0" aria-hidden="true" />
+											<div>
+												<div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+													<h3 className="text-xl font-semibold">{title}</h3>
+													<span className="text-muted-foreground text-xs">{label}</span>
+												</div>
+												<p className="text-muted-foreground mt-1.5 text-sm leading-6">{description}</p>
+											</div>
 										</div>
-										<p className="text-muted-foreground mt-2 text-sm leading-6">公考高频成语与词汇，按顺序积累，随时继续。</p>
-									</div>
-								</div>
 
-								<div className="border-border flex items-center justify-between gap-6 border-t px-4 pt-5 md:min-w-44 md:border-t-0 md:border-l md:px-8 md:pt-0">
-									<div>
-										<p className="font-mono text-3xl font-semibold tabular-nums">807</p>
-										<p className="text-muted-foreground mt-1 text-xs">条词汇内容</p>
-									</div>
-									<ArrowRight
-										className="text-muted-foreground size-5 -rotate-45 transition-transform duration-200 group-hover:rotate-0"
-										aria-hidden="true"
-									/>
-								</div>
-							</Link>
-						</motion.article>
-
-						<motion.article variants={revealItem} className="mt-4">
-							<Link
-								href="/data-analysis"
-								className="group border-border grid gap-8 rounded border border-y border-dashed p-2 py-6 transition-[background-color,transform] outline-none hover:bg-background/40 sm:py-7 md:grid-cols-[1fr_auto] md:items-center md:gap-12"
-								aria-label="打开资料分析速查"
-							>
-								<div className="flex items-start gap-4">
-									<span className="flex size-12 shrink-0 items-center justify-center">
-										<Calculator className="size-5" aria-hidden="true" />
-									</span>
-									<div>
-										<div className="flex flex-wrap items-center gap-2.5">
-											<h3 className="text-xl font-semibold">资料分析</h3>
-											<span className="text-muted-foreground text-xs">速查手册</span>
+										<div className="border-border flex items-center justify-between gap-4 border-t border-dashed pt-3 md:border-t-0 md:border-l md:pt-0 md:pl-5">
+											<div className="flex flex-wrap items-baseline gap-x-2 md:block">
+												<p className="font-mono text-xl leading-tight font-semibold tabular-nums md:text-2xl">{stat}</p>
+												<p className="text-muted-foreground text-xs md:mt-1">{unit}</p>
+											</div>
+											<ArrowRight className="text-muted-foreground size-4 shrink-0" aria-hidden="true" />
 										</div>
-										<p className="text-muted-foreground mt-2 text-sm leading-6">资料分析考点、公式与速记，一页刷完。</p>
-									</div>
-								</div>
-
-								<div className="border-border flex items-center justify-between gap-6 border-t px-4 pt-5 md:min-w-44 md:border-t-0 md:border-l md:px-8 md:pt-0">
-									<div>
-										<p className="font-mono text-3xl font-semibold tabular-nums">44</p>
-										<p className="text-muted-foreground mt-1 text-xs">个知识点</p>
-									</div>
-									<ArrowRight
-										className="text-muted-foreground size-5 -rotate-45 transition-transform duration-200 group-hover:rotate-0"
-										aria-hidden="true"
-									/>
-								</div>
-							</Link>
-						</motion.article>
-
-						<motion.article variants={revealItem} className="mt-4">
-							<Link
-								href="/sea-sea-brush"
-								className="group border-border hover:bg-background/40 focus-visible:ring-ring flex items-center justify-between gap-4 rounded border border-dashed p-2 py-6 transition-colors outline-none focus-visible:ring-2 sm:py-7"
-							>
-								<div className="flex items-start gap-4">
-									<span className="flex size-12 shrink-0 items-center justify-center">
-										<ClipboardList className="size-5" aria-hidden="true" />
-									</span>
-									<div>
-										<h3 className="text-xl font-semibold">海海刷</h3>
-										<p className="text-muted-foreground mt-2 text-sm leading-6">按科目选套卷，逐题作答，交卷后看解析。</p>
-									</div>
-								</div>
-								<ArrowRight
-									className="text-muted-foreground mr-4 size-5 shrink-0 -rotate-45 transition-transform group-hover:rotate-0"
-									aria-hidden="true"
-								/>
-							</Link>
-						</motion.article>
+									</Link>
+								</motion.article>
+							))}
+						</div>
 
 						<motion.p variants={revealItem} className="text-muted-foreground mt-6 text-sm">
 							更多内容会直接出现在这里。
