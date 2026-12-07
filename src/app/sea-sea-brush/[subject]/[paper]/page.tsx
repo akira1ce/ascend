@@ -1,8 +1,8 @@
 import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PracticeSession } from "../../components/practice-session";
 import { getPaperBySlug, subjects } from "../../data";
-import { PracticeSession } from "../../practice-session";
 
 export function generateStaticParams() {
 	return subjects.flatMap((subject) => subject.papers.map(({ slug }) => ({ subject: subject.slug, paper: slug })));

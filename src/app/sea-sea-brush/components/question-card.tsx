@@ -1,0 +1,112 @@
+import { Fragment } from "react";
+import { cn } from "@/lib/utils";
+import { type ContentBlock, type OptionKey, optionKeys, type Paper } from "../types";
+
+function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom?: boolean }) {
+	return blocks.map((block, index) => {
+		if (block.type === "text") {
+			return (
+				<span key={index} className="block whitespace-pre-line">
+					{block.text}
+				</span>
+			);
+		}
+
+		const image = (
+			<img
+				src={block.src}
+				alt={block.alt}
+				width={block.width}
+				height={block.height}
+				loading="lazy"
+				decoding="async"
+				className="border-border h-auto max-w-full rounded border bg-white"
+			/>
+		);
+		return zoom ? (
+			<a
+				key={index}
+				href={block.src}
+				target="_blank"
+				rel="noreferrer"
+				className="group focus-visible:ring-ring block w-fit max-w-full rounded focus-visible:ring-2"
+			>
+				{image}
+				<span className="text-muted-foreground mt-1 block text-xs group-hover:underline">打开原图（新标签页）</span>
+			</a>
+		) : (
+			<Fragment key={index}>{image}</Fragment>
+		);
+	});
+}
+
+export function QuestionCard({
+	question,
+	choice,
+	submitted,
+	onSelect,
+}: {
+	question: Paper["questions"][number];
+	choice: OptionKey | undefined;
+	submitted: boolean;
+	onSelect: (option: OptionKey) => void;
+}) {
+	const id = `question-${question.number}`;
+	const answer = submitted ? question.answer : undefined;
+	return (
+		<section id={id} tabIndex={-1} aria-labelledby={`${id}-title`} className="border-border bg-card min-w-0 scroll-mt-24 rounded-lg border">
+			<h2
+				id={`${id}-title`}
+				className="border-border border-b px-4 py-3 font-mono text-sm font-semibold text-amber-800 tabular-nums sm:px-6 dark:text-amber-300"
+			>
+				第 {question.number} 题
+			</h2>
+			<div className="space-y-6 px-4 py-5 sm:px-6 sm:py-7">
+				{question.material?.length ? (
+					<section aria-label="材料" className="bg-muted/45 space-y-3 rounded-md p-3 text-sm leading-7 sm:p-4 sm:text-base">
+						<Content blocks={question.material} zoom />
+					</section>
+				) : null}
+				<div className="space-y-3 text-base leading-7 font-semibold sm:text-lg">
+					<Content blocks={question.prompt} zoom />
+				</div>
+				<fieldset disabled={submitted} className="grid gap-2.5">
+					<legend className="sr-only">第 {question.number} 题，选择一个答案</legend>
+					{optionKeys.map((option) => (
+						<label
+							key={option}
+							className={cn(
+								"border-border flex min-h-12 items-start gap-3 rounded-md border px-3 py-3 text-sm leading-6 sm:text-base",
+								!submitted && "hover:bg-muted/55 cursor-pointer",
+								choice === option && !answer && "border-amber-600 bg-amber-50 dark:bg-amber-950/35",
+								answer?.correctOption === option && "border-emerald-700/65 bg-emerald-50 dark:bg-emerald-950/35",
+								answer && choice === option && choice !== answer.correctOption && "border-red-700/65 bg-red-50 dark:bg-red-950/35"
+							)}
+						>
+							<input
+								type="radio"
+								name={id}
+								checked={choice === option}
+								onChange={() => onSelect(option)}
+								className="mt-1 size-4 shrink-0 accent-amber-700"
+							/>
+							<span className="font-mono font-semibold">{option}</span>
+							<span className="min-w-0 space-y-2">
+								<Content blocks={question.options[option]} />
+							</span>
+						</label>
+					))}
+				</fieldset>
+				{answer && (
+					<section aria-label="答案解析" className="border-border space-y-3 border-t pt-4 text-sm leading-7 sm:text-base">
+						<h3 className="font-semibold">
+							正确答案：{answer.correctOption}
+							<span className="text-muted-foreground ml-3 font-normal">你的答案：{choice ?? "未作答"}</span>
+						</h3>
+						<Content blocks={answer.content} zoom />
+					</section>
+				)}
+			</div>
+		</section>
+	);
+}
