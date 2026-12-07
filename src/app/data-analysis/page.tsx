@@ -1,3 +1,4 @@
+import "katex/dist/katex.min.css";
 import { ArrowLeft, ArrowUp, Calculator } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
 
 export default function DataAnalysisPage() {
 	return (
-		<main id="top" className="bg-background min-h-screen">
+		<main id="top" className="bg-background min-h-screen [--data-accent:oklch(0.45_0.13_245)] dark:[--data-accent:oklch(0.72_0.12_245)]">
 			<header>
 				<div className="mx-auto w-full max-w-6xl px-5 pt-8 pb-10 sm:px-8 sm:pt-10 sm:pb-12">
 					<Link

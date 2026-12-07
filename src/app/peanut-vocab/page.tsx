@@ -11,7 +11,10 @@ export const metadata: Metadata = {
 
 export default function PeanutVocabPage() {
 	return (
-		<main id="main-content" className="bg-background min-h-screen">
+		<main
+			id="main-content"
+			className="bg-background min-h-screen [--peanut-accent:oklch(0.48_0.17_28)] dark:[--peanut-accent:oklch(0.72_0.14_28)]"
+		>
 			<header>
 				<div className="mx-auto w-full max-w-6xl px-5 pt-8 pb-12 sm:px-8 sm:pt-10 sm:pb-16">
 					<Link
