@@ -1,0 +1,2062 @@
+{
+	"id": "sea-sea-brush-03",
+	"title": "海海刷 · 资料考点刷题 3",
+	"referenceMinutes": 50,
+	"questions": [
+		{
+			"number": 1,
+			"sourcePages": [1, 2],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q01-material.webp",
+					"width": 1274,
+					"height": 377,
+					"alt": "第 1 题材料：表 2023 年全年新能源汽车销售表"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2022 年我国新能源汽车国内销量是出口销量的约多少倍："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "7"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "8"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "9"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "10"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "C",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q01-solution.webp",
+						"width": 1277,
+						"height": 927,
+						"alt": "第 1 题原卷解析（1/2）"
+					},
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q01-solution-2.webp",
+						"width": 1274,
+						"height": 533,
+						"alt": "第 1 题原卷解析（2/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 2,
+			"sourcePages": [2],
+			"material": [
+				{
+					"type": "text",
+					"text": "2017 年，S 市服务业小微样本企业总体营业税金及附加为 1.09 亿元，同比下降 29.5%；缴纳增值税 2.30 亿元，同比增长 11.6%，户均缴纳增值税 11.16 万元。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2016 年，S 市服务业小微样本企业缴纳增值税是营业税金及附加的多少倍："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "不到 2 倍"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "2～3 倍"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "3～4 倍"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "4～5 倍"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "A",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q02-solution.webp",
+						"width": 1272,
+						"height": 561,
+						"alt": "第 2 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 3,
+			"sourcePages": [2, 3],
+			"material": [
+				{
+					"type": "text",
+					"text": "截至 2019 年 3 月 31 日，证券业协会对证券公司 2019 年第一季度经营数据进行了统计，131 家证券公司当期实现营业收入 1018.94 亿元，同比增长 54.47%。\n\n其中，各主营业务收入分别为代理买卖证券业务净收入（含席位租赁）221.49 亿元，同比增长 13.77%；证券承销与保荐业务净收入 66.73 亿元，同比增长 19.5%；财务顾问业务净收入 20.95 亿元，同比增长 15.17%；投资咨询业务净收入 7.15 亿元，同比增长 5.15%；资产管理业务净收入 57.33 亿元，同比下降 15.43%；证券投资收益（含公允价值变动）514.05亿元，同比增长 215.17%；利息净收入 69.04 亿元，同比增长 4.94%；当期实现净利润 440.16亿元，同比增长 86.83%；119 家公司实现盈利，同比增长 10.19%。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2018 年第一季度，131 家证券公司营业收入利润率（净利润/营业收入）约为："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "35.7%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "39.7%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "43.2%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "45.2%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "A",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q03-solution.webp",
+						"width": 1278,
+						"height": 794,
+						"alt": "第 3 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 4,
+			"sourcePages": [3, 4],
+			"material": [
+				{
+					"type": "text",
+					"text": "2017 年 1～12 月，全国内燃机累计销量 5645.38 万台，同比增长 4.11%，累计完成功率 266879.47 万千瓦，同比增长 9.15%，其中柴油内燃机功率同比增长 34%。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2016 年，我国销售的内燃机平均功率约为："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "35 千瓦"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "45 千瓦"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "55 千瓦"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "65 千瓦"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "B",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q04-solution.webp",
+						"width": 1277,
+						"height": 419,
+						"alt": "第 4 题原卷解析（1/2）"
+					},
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q04-solution-2.webp",
+						"width": 601,
+						"height": 293,
+						"alt": "第 4 题原卷解析（2/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 5,
+			"sourcePages": [4],
+			"material": [
+				{
+					"type": "text",
+					"text": "2015 年全年各类自然灾害造成直接经济损失 5340 亿元，比上年增加 1.1 倍，占国内生产总值的 1.31%。全年农作物受灾面积 3743 万公顷，减少 20.7%。其中，绝收 486 万公顷，减少 1.1%。全年因洪涝、滑坡和泥石流灾害造成直接经济损失 3505 亿元，增加 4.4 倍；死亡 3101 人。全年因旱灾造成直接经济损失 757 亿元，下降 31.2%。全年因低温冷冻和雪灾造成直接经济损失 318 亿元，死亡 51 人。全年因海洋灾害造成直接经济损失 149.4 亿元，增加 49.1%。全年累计发生赤潮面积 10892 平方公里，减少 22.8%。全年大陆地区共发生 5级以上地震 17 次，成灾 10 次，造成直接经济损失 235.7 亿元，死亡 2705 人。全年共发生森林火灾 7723 起，下降 12.8%。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2014 年全年因旱灾造成直接经济损失是该年度因海洋灾害造成直接经济损失的多少倍："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "0.8"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "5.0"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "7.3"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "11.0"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "D",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q05-solution.webp",
+						"width": 1280,
+						"height": 514,
+						"alt": "第 5 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 6,
+			"sourcePages": [4, 5],
+			"material": [
+				{
+					"type": "text",
+					"text": "2018 年安徽省蔬菜播种面积 122.0 万公顷，比上年增长 1.4%；总产量 7902.1 万吨，增长 2.7%。其中设施蔬菜播种面积 38.4 万公顷，增长 14.2%；产量 2584.6 万吨，增长 15.3%。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2017 年安徽省设施蔬菜单位面积产量为："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "66.7 吨/公顷"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "68.9 吨/公顷"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "73.4 吨/公顷"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "74.6 吨/公顷"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "A",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q06-solution.webp",
+						"width": 1277,
+						"height": 957,
+						"alt": "第 6 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 7,
+			"sourcePages": [5, 6],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q07-material.webp",
+					"width": 1270,
+					"height": 988,
+					"alt": "第 7 题材料：表 2020 年全国规模以上文化及相关产业企业营业收入情况（1/2）"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q07-material-2.webp",
+					"width": 1270,
+					"height": 628,
+					"alt": "第 7 题材料：表 2020 年全国规模以上文化及相关产业企业营业收入情况（2/2）"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2019 年全国规模以上文化及相关产业企业营业收入中，文化核心领域收入所占比重区间为："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "50%～59%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "60%～69%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "70%～79%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "80%～89%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "B",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q07-solution.webp",
+						"width": 1273,
+						"height": 892,
+						"alt": "第 7 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 8,
+			"sourcePages": [6, 7],
+			"material": [
+				{
+					"type": "text",
+					"text": "截至 2019 年 12 月 31 日，中国共产党党员总数为 9191.6 万名，同比增长 1.46%。在党员的性别、民族和学历上，女党员 2559.9 万名，少数民族党员 680.3 万名，大专及以上学历党员 4661.5 万名。2019 年共发展党员 234.4 万名，比上年增长 14.06%。其中，发展女党员 99.4 万名，占 42.4%。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2018 年，发展党员数占同期党员总数的比例约为："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "1.8%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "2.3%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "2.7%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "3.2%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "B",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q08-solution.webp",
+						"width": 1272,
+						"height": 761,
+						"alt": "第 8 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 9,
+			"sourcePages": [7, 8],
+			"material": [
+				{
+					"type": "text",
+					"text": "2021 年全年 W 市猪牛羊肉产量 47.7 万吨，比上年增长 23.0%；禽蛋产量 17.9 万吨，下降 5.9%；生猪存栏量 242.6 万头，增长 7.0%；牛存栏 26.0 万头，增长 11.5%；羊存栏 145.9万头，增长 2.8%；家禽存栏 2688.2 万只，下降 18.0%；水产品产量 109 万吨，增长 1.1%。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2020 年全年 W 市生猪存栏量约为牛存栏量的多少倍："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "8.01"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "8.67"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "9.16"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "9.72"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "D",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q09-solution.webp",
+						"width": 1215,
+						"height": 433,
+						"alt": "第 9 题原卷解析（1/2）"
+					},
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q09-solution-2.webp",
+						"width": 172,
+						"height": 53,
+						"alt": "第 9 题原卷解析（2/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 10,
+			"sourcePages": [8],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q10-material.webp",
+					"width": 1224,
+					"height": 301,
+					"alt": "第 10 题材料：表 2022 年主要工业产品产量及其增长速度"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2021 年，H 市手机产量约为电子计算机整机产量的多少倍："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "2.62"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "3.75"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "3.84"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "2.46"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "D",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q10-solution.webp",
+						"width": 1276,
+						"height": 703,
+						"alt": "第 10 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 11,
+			"sourcePages": [8, 9],
+			"material": [
+				{
+					"type": "text",
+					"text": "数据显示，2023 年 1～7 月，……。中国电池片出口保持增长。数据显示，1～7月，中国电池片出口额为 27.26 亿美元，同比增长 35.42%，出口量为 22.65GW，同比增长80.86%。目前，土耳其、印度和柬埔寨成为中国电池片的前三大出口市场。数据显示，1～7月，中国电池片对土耳其出口额为 9.04 亿美元，同比增长 107.74%；对印度出口额为 5.81亿美元，同比增长 40.13%；对柬埔寨出口额为 4.22 亿美元，同比增长 132.99%。\n\n中国光伏组件出口增速减缓。数据显示，1～7 月，中国光伏组件出口额为 261.2 亿美元，同比增长 2.1%；出口量为 123GW，同比增长 30.4%。荷兰、巴西、西班牙成为中国光伏组件的前三大出口市场。数据显示，1～7 月，中国光伏组件对荷兰出口额为 72.13 亿美元，同比上涨 5.08%；对巴西出口额为 22.80 亿美元，同比下降 22.15%；对西班牙出口额为 15.39亿美元，同比下降 18.18%。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2022 年 1～7 月，光伏组件出口量是光伏电池片的几倍："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "5.43"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "3.91"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "9.58"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "7.52"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "D",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q11-solution.webp",
+						"width": 1271,
+						"height": 610,
+						"alt": "第 11 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 12,
+			"sourcePages": [9, 10],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q12-material.webp",
+					"width": 1097,
+					"height": 686,
+					"alt": "第 12 题材料：表 2022 年交通固定资产投资额及同比增长率"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2021 年农村公路交通固定资产投资额占公路交通固定资产投资额的比重为："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "15.7%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "16.5%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "17.4%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "19.5%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "A",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q12-solution.webp",
+						"width": 545,
+						"height": 120,
+						"alt": "第 12 题原卷解析（1/2）"
+					},
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q12-solution-2.webp",
+						"width": 1272,
+						"height": 731,
+						"alt": "第 12 题原卷解析（2/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 13,
+			"sourcePages": [10, 11],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q13-material.webp",
+					"width": 1273,
+					"height": 620,
+					"alt": "第 13 题材料：表 2016 年“一带一路”沿线国家情况"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2016 年，蒙古 GDP 约占全球总体 GDP 的："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "0.61‰"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "1.56‰"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "0.06‰"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "0.16‰"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "D",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q13-solution.webp",
+						"width": 1213,
+						"height": 119,
+						"alt": "第 13 题原卷解析（1/2）"
+					},
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q13-solution-2.webp",
+						"width": 1277,
+						"height": 341,
+						"alt": "第 13 题原卷解析（2/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 14,
+			"sourcePages": [11, 12],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q14-material.webp",
+					"width": 1226,
+					"height": 915,
+					"alt": "第 14 题材料：表 我国数字经济占 GDP 的比重"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "数字产业化占 GDP 比重最大的年份是："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "2015 年"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "2017 年"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "2019 年"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "2020 年"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "B",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q14-solution.webp",
+						"width": 1214,
+						"height": 318,
+						"alt": "第 14 题原卷解析（1/2）"
+					},
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q14-solution-2.webp",
+						"width": 1278,
+						"height": 719,
+						"alt": "第 14 题原卷解析（2/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 15,
+			"sourcePages": [12, 13],
+			"material": [
+				{
+					"type": "text",
+					"text": "2020 年，信息技术服务实现收入 49868 亿元，同比增长 15.2%，增速高出全行业平均水平 1.9 个百分点，占全行业收入比重为 61.1%。其中，电子商务平台技术服务收入 9095亿元，同比增长 10.5%；云服务、大数据服务共实现收入 4116 亿元，同比增长 11.1%。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2020 年电子商务平台技术服务收入占全行业收入的比重约为："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "7.6%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "11.1%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "15.3%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "18.2%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "B",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q15-solution.webp",
+						"width": 1196,
+						"height": 842,
+						"alt": "第 15 题原卷解析（1/2）"
+					},
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q15-solution-2.webp",
+						"width": 1267,
+						"height": 55,
+						"alt": "第 15 题原卷解析（2/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 16,
+			"sourcePages": [13],
+			"material": [
+				{
+					"type": "text",
+					"text": "从数据看，十年来江苏产业转型成就呈现以下几个方面的特点。\n\n一是实体经济根基更加稳固，全省第一、二、三产业增加值依次占 GDP 比重由 2012 年的 6.0%、50.6%、43.4%调整至 2021 年的 4.1%、44.5%、51.4%。2021 年制造业增加值 4.17万亿元，占 GDP 比重达 35.8%，与 2012 年相比，第三产业增加值年均增长 8.1%，比 GDP 年均增速快 0.7 个百分点。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2021 年江苏省制造业增加值占第二产业增加值的比重是："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "72.4%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "78.7%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "80.4%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "83.3%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "C",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q16-solution.webp",
+						"width": 1261,
+						"height": 986,
+						"alt": "第 16 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 17,
+			"sourcePages": [13, 14],
+			"material": [
+				{
+					"type": "text",
+					"text": "2016 年，我国全年社会消费品零售总额 332316 亿元。按经营地统计，城镇消费品零售额 285814 亿元，增长 10.4%；乡村消费品零售额 46503 亿元，增长 10.9%。按消费类型统计，商品零售额 296518 亿元，增长 10.4%；餐饮收入额 35799 亿元，增长 10.8%。\n\n全年网上零售额同比增长 26.2%，占社会消费品零售总额的比重为 15.5%。其中，网上商品零售额增长 25.6%，占社会消费品零售总额的比重为 12.6%。在网上商品零售额中，吃类商品增长 28.5%，穿类商品增长 18.1%，用类商品增长 28.8%。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2016 年我国网上商品零售额占网上零售额的比重："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "78.7%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "81.3%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "83.4%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "84.1%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "B",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q17-solution.webp",
+						"width": 1278,
+						"height": 892,
+						"alt": "第 17 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 18,
+			"sourcePages": [14, 15],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q18-material.webp",
+					"width": 1258,
+					"height": 791,
+					"alt": "第 18 题材料：图 2012～2016 年全省医疗卫生机构卫生技术人员数（单位：万人）（1/2）"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q18-material-2.webp",
+					"width": 833,
+					"height": 50,
+					"alt": "第 18 题材料：图 2012～2016 年全省医疗卫生机构卫生技术人员数（单位：万人）（2/2）"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2013～2016 年，全省医疗卫生机构平均每年较上一年增加执业（助理）医师约多少万人："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "0.9"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "1.1"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "1.7"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "2.1"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "B",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q18-solution.webp",
+						"width": 1277,
+						"height": 183,
+						"alt": "第 18 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 19,
+			"sourcePages": [15],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q19-material.webp",
+					"width": 1270,
+					"height": 531,
+					"alt": "第 19 题材料：表 2015～2018 年 A 省新登记市场主体情况（单位：万户）"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2015～2018 年，A 省新登记市场主体数年均增长约多少万户："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "15.1"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "23.2"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "30.3"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "36.4"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "C",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q19-solution.webp",
+						"width": 908,
+						"height": 119,
+						"alt": "第 19 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 20,
+			"sourcePages": [15, 16],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q20-material.webp",
+					"width": 1270,
+					"height": 459,
+					"alt": "第 20 题材料：表 2015～2017 年我国旅游业相关指标及同比增速（1/2）"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q20-material-2.webp",
+					"width": 1270,
+					"height": 344,
+					"alt": "第 20 题材料：表 2015～2017 年我国旅游业相关指标及同比增速（2/2）"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2015、2016、2017 年，3 年旅游总收入同比增量均值："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "不到 4000 亿"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "4000～6000 亿"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "6000～8000 亿"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "超过 8000 亿"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "B",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q20-solution.webp",
+						"width": 1278,
+						"height": 249,
+						"alt": "第 20 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 21,
+			"sourcePages": [16, 17],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q21-material.webp",
+					"width": 1259,
+					"height": 715,
+					"alt": "第 21 题材料：图 上海 5G 室外基站布设情况"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2020 年 3～7 月，上海移动 5G 室外基站的月平均增长量约为多少个："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "699"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "1609"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "2212"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "2795"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "A",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q21-solution-2.webp",
+						"width": 1276,
+						"height": 519,
+						"alt": "第 21 题原卷解析（2/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 22,
+			"sourcePages": [17],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q22-material.webp",
+					"width": 1310,
+					"height": 495,
+					"alt": "第 22 题材料：表 2016～2021 年我国制作与播出影视剧类电视节目、综艺益智类广播节目时长"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2017～2021 年我国播出综艺益智类广播节目时长年平均减少："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "5.7 万小时"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "6.2 万小时"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "6.8 万小时"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "7.8 万小时"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "C",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q22-solution.webp",
+						"width": 1276,
+						"height": 452,
+						"alt": "第 22 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 23,
+			"sourcePages": [17, 18],
+			"material": [
+				{
+					"type": "text",
+					"text": "2017 年全年马拉松直接从业人口数 72 万，间接从业人口数 200 万。年度产业总规模达 700 亿元，比去年同期增长约 20%，中国田径协会设置的发展目标是到 2020 年，全国马拉松规模赛事超过 1900 场，其中中国田径协会认证赛事达到 350 场，各类赛事参赛人数超过 1000 万人次，马拉松运动产业规模达到 1200 亿元。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "在 2017 年马拉松运动年度产业总规模的基础上，从 2018 年开始，每年需要平均增长多少才能实现中国田径协会设置的 2020 年马拉松运动产业规模目标："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "30%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "25%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "20%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "15%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "C",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q23-solution.webp",
+						"width": 1278,
+						"height": 522,
+						"alt": "第 23 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 24,
+			"sourcePages": [18, 19],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q24-material.webp",
+					"width": 1168,
+					"height": 369,
+					"alt": "第 24 题材料：表 2012～2016 年我国单银幕产出情况"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2012～2016 年，我国单银幕总票房平均每年较上年增长约："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "13%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "28%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "54%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "67%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "B",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q24-solution.webp",
+						"width": 1187,
+						"height": 427,
+						"alt": "第 24 题原卷解析（1/2）"
+					},
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q24-solution-2.webp",
+						"width": 1277,
+						"height": 953,
+						"alt": "第 24 题原卷解析（2/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 25,
+			"sourcePages": [19, 20],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q25-material.webp",
+					"width": 1277,
+					"height": 875,
+					"alt": "第 25 题材料：图 2019～2021 年县域农业农村信息化建设县均社会资本投入（单位：万元）"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2019～2021 年，全国县域农业农村信息化建设县均社会资本投入的年均增率约为:"
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "10%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "21%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "32%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "43%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "C",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q25-solution.webp",
+						"width": 1278,
+						"height": 434,
+						"alt": "第 25 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 26,
+			"sourcePages": [20, 21],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q26-material.webp",
+					"width": 1259,
+					"height": 621,
+					"alt": "第 26 题材料：图 2013～2018 年 A 省农村居民人均可支配收入"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2013～2018 年，A 省农村居民人均可支配收入年均增长率约为："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "9.7%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "11.8%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "12.1%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "13.4%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "A",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q26-solution.webp",
+						"width": 1276,
+						"height": 493,
+						"alt": "第 26 题原卷解析（1/2）"
+					},
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q26-solution-2.webp",
+						"width": 1065,
+						"height": 53,
+						"alt": "第 26 题原卷解析（2/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 27,
+			"sourcePages": [21],
+			"material": [
+				{
+					"type": "text",
+					"text": "2014 年～2018 年我国创意企业数量有了大幅度增长，2014 年创意企业数量为 385915个，2018 年增长到 699608 个，而从社会全行业来看，2014 年～2018 年企业数量的年平均增长率为 11.15%。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2014～2018 年，我国创意企业数量年平均增长率约为："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "10%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "13%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "16%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "17%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "C",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q27-solution.webp",
+						"width": 1279,
+						"height": 1380,
+						"alt": "第 27 题原卷解析（1/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 28,
+			"sourcePages": [22],
+			"material": [
+				{
+					"type": "text",
+					"text": "截至 2015 年末，全国水果（含瓜果，下同）种植总面积 1536.71 万公顷，较“十二五”（即 2011～2015 年）期初增加 143.38 万公顷，增长了约 10%。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "“十二五”期间全国水果种植面积的年均增长率约为："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "2.0%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "1.9%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "1.8%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "1.7%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "A",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q28-solution.webp",
+						"width": 1268,
+						"height": 576,
+						"alt": "第 28 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 29,
+			"sourcePages": [22, 23],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q29-material.webp",
+					"width": 1236,
+					"height": 716,
+					"alt": "第 29 题材料：图 2016～2020 年我国国际重要湿地面积变化"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2016～2018 年，我国国际重要湿地面积的年均增长率约为："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "30%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "25%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "20%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "15%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "A",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q29-solution-2.webp",
+						"width": 1276,
+						"height": 881,
+						"alt": "第 29 题原卷解析（2/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 30,
+			"sourcePages": [23, 24],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q30-material.webp",
+					"width": 1270,
+					"height": 862,
+					"alt": "第 30 题材料：表 2011～2018 年我国部分财政指标情况"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2011～2016 年，中央税收收入年均增速约为多少："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "6.2%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "7.1%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "7.6%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "7.9%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "A",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q30-solution.webp",
+						"width": 1277,
+						"height": 1146,
+						"alt": "第 30 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 31,
+			"sourcePages": [24, 25],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q31-material.webp",
+					"width": 1261,
+					"height": 574,
+					"alt": "第 31 题材料：图 2016～2020 年粮食产量（万吨）（1/2）"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2016～2020 年，我国粮食产量年均增长："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "0.3%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "0.5%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "0.7%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "0.9%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "A",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q31-solution.webp",
+						"width": 1110,
+						"height": 888,
+						"alt": "第 31 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 32,
+			"sourcePages": [25, 26],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q32-material.webp",
+					"width": 1258,
+					"height": 621,
+					"alt": "第 32 题材料：图 2017～2021 年广东农林牧渔业总产值（亿元）"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2018～2021 年广东农林牧渔业总产值年均增长率约为："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "6.8%"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "7.1%"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "8.6%"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "9.7%"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "C",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q32-solution.webp",
+						"width": 1273,
+						"height": 1367,
+						"alt": "第 32 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 33,
+			"sourcePages": [26, 27],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q33-material.webp",
+					"width": 1270,
+					"height": 617,
+					"alt": "第 33 题材料：表 城镇居民和职工基本医疗保险参保人数（万人）（1/2）"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q33-material-2.webp",
+					"width": 1270,
+					"height": 132,
+					"alt": "第 33 题材料：表 城镇居民和职工基本医疗保险参保人数（万人）（2/2）"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "若从 2023 年起，每年均按 2018～2022 年的平均增速增长，则 2027 年城镇职工基本医疗保险参保人数将达到："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "43316 万人"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "41460 万人"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "37878 万人"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "34564 万人"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "A",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q33-solution.webp",
+						"width": 1277,
+						"height": 1108,
+						"alt": "第 33 题原卷解析"
+					}
+				]
+			}
+		},
+		{
+			"number": 34,
+			"sourcePages": [27, 28, 29],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/03/q34-material.webp",
+					"width": 1284,
+					"height": 929,
+					"alt": "第 34 题材料：图 2015 年 1～6 月我国火力、水力发电量及其增长情况"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "如果 2015 年 7～11 月我国水力发电量的月平均增速与 2015 年 2～6 月保持相同，则 2015 年 11 月我国水力发电量可达："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "1390 亿千瓦/小时"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "1870 亿千瓦/小时"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "2063 亿千瓦/小时"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "2239 亿千瓦/小时"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "B",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q34-solution.webp",
+						"width": 1278,
+						"height": 502,
+						"alt": "第 34 题原卷解析（1/2）"
+					},
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q34-solution-2.webp",
+						"width": 1214,
+						"height": 387,
+						"alt": "第 34 题原卷解析（2/2）"
+					}
+				]
+			}
+		},
+		{
+			"number": 35,
+			"sourcePages": [29, 30],
+			"material": [
+				{
+					"type": "text",
+					"text": "据对全国 6.4 万家规模以上文化及相关产业企业调查，2021 年前三季度，上述企业实现营业收入 84205 亿元，按可比口径计算，同比增长 21.8%；两年平均增长 10.0%。\n\n分业态营业收入情况：文化新业态特征较为明显的 16 个行业小类 28322 亿元，同比增长 26.1%；两年平均增长 24.0%，高于全部规模以上文化及相关产业企业 14.0 个百分点。"
+				}
+			],
+			"prompt": [
+				{
+					"type": "text",
+					"text": "2020 年前三季度，文化新业态特征较为明显的 16 个行业小类营业收入同比增速："
+				}
+			],
+			"options": {
+				"A": [
+					{
+						"type": "text",
+						"text": "高于 2021 年同期"
+					}
+				],
+				"B": [
+					{
+						"type": "text",
+						"text": "低于 2021 年同期"
+					}
+				],
+				"C": [
+					{
+						"type": "text",
+						"text": "与 2021 年同期相同"
+					}
+				],
+				"D": [
+					{
+						"type": "text",
+						"text": "无法判断"
+					}
+				]
+			},
+			"answer": {
+				"correctOption": "B",
+				"content": [
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q35-solution.webp",
+						"width": 1276,
+						"height": 633,
+						"alt": "第 35 题原卷解析（1/2）"
+					},
+					{
+						"type": "image",
+						"src": "/sea-sea-brush/data-analysis/03/q35-solution-2.webp",
+						"width": 1257,
+						"height": 627,
+						"alt": "第 35 题原卷解析（2/2）"
+					}
+				]
+			}
+		}
+	]
+}

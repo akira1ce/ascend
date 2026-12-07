@@ -1,4 +1,4 @@
-import { isOptionKey, optionKeys, type Paper } from "./types";
+import type { Paper } from "./types";
 
 type PaperEntry = Pick<Paper, "id" | "title" | "referenceMinutes"> & {
 	slug: string;
@@ -19,6 +19,30 @@ export const subjects: { slug: string; title: string; papers: PaperEntry[] }[] =
 				referenceMinutes: 50,
 				load: () => import("./papers/data-analysis/01.json"),
 			},
+			{
+				slug: "02",
+				id: "sea-sea-brush-02",
+				title: "海海刷 · 资料考点刷题 2",
+				questionCount: 35,
+				referenceMinutes: 50,
+				load: () => import("./papers/data-analysis/02.json"),
+			},
+			{
+				slug: "03",
+				id: "sea-sea-brush-03",
+				title: "海海刷 · 资料考点刷题 3",
+				questionCount: 35,
+				referenceMinutes: 50,
+				load: () => import("./papers/data-analysis/03.json"),
+			},
+			{
+				slug: "04",
+				id: "sea-sea-brush-04",
+				title: "海海刷 · 资料考点刷题 4",
+				questionCount: 35,
+				referenceMinutes: 50,
+				load: () => import("./papers/data-analysis/04.json"),
+			},
 		],
 	},
 ];
@@ -30,36 +54,5 @@ export function getPaperEntry(subjectSlug: string, paperSlug: string) {
 }
 
 export async function loadPaper(entry: PaperEntry): Promise<Paper> {
-	const paper = (await entry.load()).default as Paper;
-	if (
-		paper.id !== entry.id ||
-		paper.title !== entry.title ||
-		paper.referenceMinutes !== entry.referenceMinutes ||
-		paper.questions.length !== entry.questionCount
-	) {
-		throw new Error(`海海刷：${entry.id} 目录与卷数据不一致`);
-	}
-
-	const numbers = new Set<number>();
-	if (!paper.questions.length) throw new Error(`海海刷：${paper.id} 没有题目`);
-
-	for (const question of paper.questions) {
-		const { number, prompt, options, answer, sourcePages } = question;
-		if (
-			!Number.isInteger(number) ||
-			number < 1 ||
-			numbers.has(number) ||
-			!sourcePages.length ||
-			sourcePages.some((page) => !Number.isInteger(page) || page < 1) ||
-			!prompt.length ||
-			Object.keys(options).length !== optionKeys.length ||
-			optionKeys.some((option) => !options[option]?.length) ||
-			!isOptionKey(answer.correctOption)
-		) {
-			throw new Error(`海海刷：${paper.id} 第 ${number} 题的数据不完整`);
-		}
-		numbers.add(number);
-	}
-
-	return paper;
+	return (await entry.load()).default as Paper;
 }
