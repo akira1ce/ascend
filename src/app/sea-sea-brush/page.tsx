@@ -35,20 +35,20 @@ export default function SeaSeaBrushPage() {
 								<span className="text-muted-foreground shrink-0 font-mono text-xs tabular-nums">共 {subject.papers.length} 套</span>
 							</header>
 							<ul className="border-border divide-border divide-y divide-dashed border-y border-dashed">
-								{subject.papers.map(({ id, slug, title, questionCount, referenceMinutes }) => (
-									<li key={id}>
+								{subject.papers.map((item, index) => (
+										<li key={item.id}>
 										<Link
-											href={`/sea-sea-brush/${subject.slug}/${slug}`}
+											href={`/sea-sea-brush/${subject.slug}/${item.slug}`}
 											className="hover:bg-muted/50 focus-visible:ring-ring grid grid-cols-[2rem_minmax(0,1fr)_auto] items-center gap-3 px-2 py-4 transition-colors outline-none focus-visible:ring-2 sm:grid-cols-[3rem_minmax(0,1fr)_auto] sm:gap-5 sm:px-3"
 										>
 											<span className="text-muted-foreground font-mono text-sm tabular-nums">
 												<span className="sr-only">套卷 </span>
-												{slug}
+												{index + 1}
 											</span>
 											<div className="grid min-w-0 gap-1 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-center sm:gap-5">
-												<h3 className="text-base font-semibold">{title}</h3>
+												<h3 className="text-base font-semibold">{item.title}</h3>
 												<p className="text-muted-foreground text-xs tabular-nums">
-													{questionCount} 题{referenceMinutes ? ` · 参考 ${referenceMinutes} 分钟` : ""}
+													{item.questionCount} 题{item.referenceMinutes ? ` · 参考 ${item.referenceMinutes} 分钟` : ""}
 												</p>
 											</div>
 											<ArrowRight className="text-muted-foreground size-4" aria-hidden="true" />

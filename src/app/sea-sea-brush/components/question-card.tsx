@@ -1,5 +1,6 @@
+import * as DialogPrimitive from "@animate-ui/react/primitives/radix-ui/dialog";
 import { Button } from "@animate-ui/react/primitives/buttons/button";
-import { Bookmark } from "lucide-react";
+import { Bookmark, X } from "lucide-react";
 import { Fragment } from "react";
 import { cn } from "@/lib/utils";
 import { type ContentBlock, type OptionKey, optionKeys, type Question } from "../types";
@@ -26,16 +27,27 @@ export function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom
 			/>
 		);
 		return zoom ? (
-			<a
-				key={index}
-				href={block.src}
-				target="_blank"
-				rel="noreferrer"
-				className="group focus-visible:ring-ring block w-fit max-w-full focus-visible:ring-2"
-			>
-				{image}
-				<span className="text-muted-foreground mt-1 block text-xs group-hover:underline">打开原图（新标签页）</span>
-			</a>
+			<DialogPrimitive.Root key={index}>
+				<DialogPrimitive.Trigger
+					aria-label={`放大图片：${block.alt}`}
+					className="focus-visible:ring-ring block w-fit max-w-full cursor-zoom-in focus-visible:ring-2"
+				>
+					{image}
+				</DialogPrimitive.Trigger>
+				<DialogPrimitive.Portal>
+					<DialogPrimitive.Overlay className="fixed inset-0 z-60 bg-black/35" />
+					<DialogPrimitive.Content className="border-border bg-background fixed top-1/2 left-1/2 z-70 flex max-h-[calc(100dvh-2rem)] w-max max-w-[calc(100%-2rem)] -translate-x-1/2 -translate-y-1/2 flex-col gap-2 border border-dashed p-3">
+						<DialogPrimitive.Title className="sr-only">图片预览</DialogPrimitive.Title>
+						<DialogPrimitive.Close
+							aria-label="关闭图片预览"
+							className="text-muted-foreground hover:bg-muted focus-visible:ring-ring grid size-11 shrink-0 cursor-pointer place-items-center self-end outline-none focus-visible:ring-2"
+						>
+							<X className="size-4" aria-hidden="true" />
+						</DialogPrimitive.Close>
+						<div className="min-h-0 overflow-auto">{image}</div>
+					</DialogPrimitive.Content>
+				</DialogPrimitive.Portal>
+			</DialogPrimitive.Root>
 		) : (
 			<Fragment key={index}>{image}</Fragment>
 		);
