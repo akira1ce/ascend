@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowDown, ArrowRight, BookOpen, Calculator } from "lucide-react";
+import { ArrowDown, ArrowRight, BookOpen, Calculator, ClipboardList } from "lucide-react";
 import { motion, MotionConfig } from "motion/react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
@@ -173,6 +173,27 @@ export default function Home() {
 										aria-hidden="true"
 									/>
 								</div>
+							</Link>
+						</motion.article>
+
+						<motion.article variants={revealItem} className="mt-4">
+							<Link
+								href="/sea-sea-brush"
+								className="group border-border hover:bg-background/40 focus-visible:ring-ring flex items-center justify-between gap-4 rounded border border-dashed p-2 py-6 transition-colors outline-none focus-visible:ring-2 sm:py-7"
+							>
+								<div className="flex items-start gap-4">
+									<span className="flex size-12 shrink-0 items-center justify-center">
+										<ClipboardList className="size-5" aria-hidden="true" />
+									</span>
+									<div>
+										<h3 className="text-xl font-semibold">海海刷</h3>
+										<p className="text-muted-foreground mt-2 text-sm leading-6">按科目选套卷，逐题作答，交卷后看解析。</p>
+									</div>
+								</div>
+								<ArrowRight
+									className="text-muted-foreground mr-4 size-5 shrink-0 -rotate-45 transition-transform group-hover:rotate-0"
+									aria-hidden="true"
+								/>
 							</Link>
 						</motion.article>
 
