@@ -1,0 +1,1033 @@
+{
+	"id": "sea-sea-brush-training-08",
+	"title": "海海刷 · 套题训练 8",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [13],
+			"material": [
+				{
+					"type": "text",
+					"text": "2018 年我国全年规模以上港口完成货物吞吐量 133 亿吨，同比增长 2.7%，其中外贸货物吞吐量 42 亿吨，同比增长 2.0%。规模以上港口集装箱吞吐量 24955 万标准箱，同比增长 5.2%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-08/material-1.webp",
+					"width": 1270,
+					"height": 699,
+					"alt": "2018 年我国各种运输方式完成货物运输量及其增长速度表"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年我国公路货物运输周转量为铁路的："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 100%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "100%～200%之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "200%～300%之间"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "超过 300%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：根据问题寻找数据，发现公路与铁路货物运输周转量的增长率非常接近，一个为 6.6%，一个为 6.9%，此时只需看现期的量，比较公路（71202≈712）与铁路（28821≈288），得到公路为铁路的不到三倍，选择 C 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [13, 14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年我国各种运输方式货物运输总量同比增量从高到低排序正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "民航、公路、水运、铁路"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "公路、铁路、水运、民航"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "公路、水运、铁路、民航"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "民航、公路、铁路、水运"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：注意单位坑，民航的单位为万吨，所以民航应排最小，排除 AD 选项剩 BC。可以只看水运与铁路。水运的现期约是铁路的 1.75 倍，铁路的增长率约为水运的 2 倍，倍数大的增量更大，所以铁路增量大于水运，选择 B 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年我国全年规模以上港口完成非外贸货物吞吐量同比增速："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "低于 1.5%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "在 1.5%～2.5%之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "在 2.5%～3.5%之间"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "高于 3.5%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q03-solution.webp",
+								"width": 1276,
+								"height": 916,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "已知货物平均运输距离（公里）＝货物运输周转量÷货物运输总量。在①铁路、②公路、\n③水运和④民航四种运输方式中，2018 年我国货物平均运输距离高于 2017 年水平的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "仅①和②"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "仅③和④"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "仅①、②和③"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "仅④"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：根据题干中给出的公式可以得知，若要让 2018 年我国货物平均运输距离高于 2017 年水平，需要货物运输周转量的增长率（R1）＞货物运输总量的增长率（R2），回到表格中进行比较，得到只有民航符合条件，选择 D 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [14, 15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "能够从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2017 年我国全年货物运输总量大于 500 亿吨"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2017 年我国规模以上港口集装箱吞吐量超过 2.2 亿标准箱"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2018 年我国水运货物运输周转量同比增长超过 1000 亿吨公里"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2018 年我国公路货物运输量占货物运输总量的比重超过八成"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q05-solution.webp",
+								"width": 1276,
+								"height": 981,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [15, 16],
+			"material": [
+				{
+					"type": "text",
+					"text": "截至 2019 年底，全国共有执业律师 47.3 万人。其中专职律师占 84%，兼职律师占 2.66%，公职律师占 9.17%，公司律师占 2.31%，军队律师占 0.32%。2019 年，全国律师办理各类法律事务 1119 万件。其中，办理诉讼案件占比 54.6%，办理非诉讼法律事务占比 11.9%。刑事诉讼辩护及代理占诉讼案件的 17.91%；民事诉讼代理占诉讼案件的 78.45%；行政诉讼代理占诉讼案件的 3.1%；代理申诉占诉讼案件的 0.54%。\n\n截至 2020 年底，全国共有执业律师 52.2 万人。其中专职律师占 81.23%，兼职律师占 2.59%，公职律师占 11.32%，公司律师占 3.09%，军队律师占 0.29%。2020 年，全国律师办理各类法律事务 1114.5 万件。其中，办理诉讼案件占比 59.3%，办理非诉讼法律事务占比 36.0%。刑事诉讼辩护及代理占诉讼案件的 15.87%；民事诉讼代理占诉讼案件的 80.60%；行政诉讼代理占诉讼案件的 3.15%；代理申诉占诉讼案件的 0.38%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-08/material-2.webp",
+					"width": 880,
+					"height": 952,
+					"alt": "2019 年、2020 年全国律师教育程度占比图"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "截至 2020 年底，我国执业律师中数量最多的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "公职律师"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "公司律师"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "专职律师"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "兼职律师"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：根据题干回到文段中找数据，可直接得出答案，选择 C 选项"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [16, 17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "与 2019 年相比，2020 年人数增加最多的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "本科以下学历律师"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "本科学历律师"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "硕士研究生学历律师"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "博士研究生学历律师"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q07-solution.webp",
+								"width": 1279,
+								"height": 185,
+								"alt": "第 7 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q07-solution-2.webp",
+								"width": 1057,
+								"height": 603,
+								"alt": "第 7 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "截至 2020 年底，民事诉讼代理案件约有："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "426 万件"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "533 万件"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "657 万件"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "785 万件"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：所有法律事务（1114.45）×诉讼案件在法律事务中的占比（59.3%）×民事诉讼代理在诉讼案件中的占比（80.6%），将 59.3%可视作 60%，80.6%视作 80%，60%×80%=48%，可得出民事诉讼代理案件的数值小于 50%的所有法律事务，选择 B 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "与 2019 年相比，2020 年办理的诉讼案件中，数量均有所增加的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "行政诉讼代理和申诉代理"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "民事诉讼代理和行政诉讼代理"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "刑事诉讼辩护及代理和行政诉讼代理"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "刑事诉讼辩护及代理和民事诉讼代理"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q09-solution.webp",
+								"width": 1272,
+								"height": 721,
+								"alt": "第 9 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [17, 18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "与 2019 年相比，下列选项中正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2020 年增速最快的是本科学历律师"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2020 年公职律师人数下降了 2 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2020 年在企业从事法务工作的执业律师人数有所增加"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2020 年专职律师占全国执业律师的比重下降，表明专职律师人数有所减少"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：A 选项：本科的占比下降，R 本科＜R 总体，错误，排除\n\nB 选项：公职律师的占比是提高的，所以 R 公职＞R 总体＞0，一定上升，排除\n\nC 选项：公司律师的占比是提高的，所以人数是增加的，正确，当选\n\nD 选项：占比下降只能推出 R1＜R2，无法判断＜0，排除"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [18, 19],
+			"material": [
+				{
+					"type": "text",
+					"text": "据国际茶叶委员会最新统计数据显示，2017 年，全球茶叶产量 568.6 万吨，与 2016 年相比增幅为 2.2%。\n\n中国是全球第一大产茶国，茶叶产量 255 万吨，同比上升 6%，占全球茶叶总产量 44.8%。印度位居第二，茶叶产量 127.8 万吨，同比上升 0.9%；肯尼亚 44 万吨，同比下降 7%。产量位居前十的其他国家分别为：斯里兰卡 30.7 万吨、越南 17.2 万吨、印尼 12.5 万吨、土耳其 10.2 万吨、阿根廷 8.2 万吨、孟加拉国 7.9 万吨、日本 7.7 万吨。\n\n2017 年，全球茶叶出口总量 177.8 万吨，比 2016 年下降 1.1%。肯尼亚是世界最大茶叶出口国，2017 年出口量 41.6 万吨，同比下降 13.4%。中国出口 35.5 万吨，同比上升 8.1%，稳居世界第二大茶叶出口国。全球茶叶进口总量 169.3 万吨，同比下降 2.2%。其中巴基斯坦是最大茶叶进口国，2017 年进口 17.5 万吨，同比上升 0.7%；俄罗斯位居第二，进口 16.0 万吨，同比持平；美国位居第三，进口 12.6 万吨，同比下降 3.8%。\n\n2017 年我国茶出口量为 35.52 万吨，与去年同期相比，增长了 8.09%，去年全年茶出口金额为 16.14 亿美元，同比增长 8.72%，增长速度比出口量快。纵观 2013～2017 年我国茶出口量呈先降后增的态势运行，2014 年我国茶出口量为 30.15 万吨，为历年来最低值。\n\n从进口来看，2017 年全国茶进口量为 2.97 万吨，同比增长 30.8%；进口金额为 1.49 亿美元，同比增长 33.5%。纵观 2013～2017 年中国茶进口数据来看，2017 年是中国茶进口量最多的一年。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-08/material-3.webp",
+					"width": 1270,
+					"height": 212,
+					"alt": "2013～2017 年我国茶叶进出口情况表"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-08/material-3-2.webp",
+					"width": 1270,
+					"height": 173,
+					"alt": "2013～2017 年我国茶叶进出口情况续表"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年全球茶叶产量的增长量为多少万吨："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "12.2"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "13.1"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "11.4"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "10.9"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q11-solution.webp",
+								"width": 1076,
+								"height": 657,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年，位居全球茶叶出口量第二的国家占全球茶叶出口量的比重同比增加了约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0.5 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1.1 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1.7 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2.8 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q12-solution.webp",
+								"width": 1044,
+								"height": 656,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [19, 20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2013～2017 年我国出口单价最高的年份是哪一年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2014"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2015"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2016"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2017"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q13-solution.webp",
+								"width": 1274,
+								"height": 786,
+								"alt": "第 13 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [20, 21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年，肯尼亚月均出口量比月均产量："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "多 1.5%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "少 1.5%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "多 2.1%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "少 2.1%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q14-solution.webp",
+								"width": 1147,
+								"height": 716,
+								"alt": "第 14 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q14-solution-2.webp",
+								"width": 647,
+								"height": 528,
+								"alt": "第 14 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据上述材料，可以推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2016 年，我国茶叶进口单价同比增加了 7.1%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2017 年，美国茶叶进口量降低了 6000 吨"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2016 年，印度茶叶产量占全球茶叶产量的比重为 55%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2013～2017 年，我国出口额同比增长最高为 8.72%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q15-solution.webp",
+								"width": 1276,
+								"height": 1090,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [22],
+			"material": [
+				{
+					"type": "text",
+					"text": "2021 年全国共有 138 个国家级区域性良种繁育基地，其中山东、黑龙江分别有 16 和 12 个基地，云南、湖北均以 10 个居于其后，2021 年全国通过国审的水稻品种有 677 个，其中湖南有 169 个；玉米通过国审的 919 个品种中，134 个来自北京，其后是吉林 99 个、河南 95 个；与水稻、玉米相比，大豆种源高度依赖进口，2021 年仅有 86 个国审品种，其中黑龙江 18 个、山东 14 个；棉花 39 个国审品种中，最多的是新疆，有 12 个，其次为河南，有 6 个。\n\n2021 年，我国农作物自主选育品种面积占比超 95%，水稻、小麦两大口粮作物品种 100%自给。大豆种子对外依赖度高达 86%，胡萝卜、茄子、菠菜、洋葱、高端品种番茄及甜菜等种子的进口依赖度超过 90%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-08/material-4.webp",
+					"width": 1295,
+					"height": 738,
+					"alt": "2014～2021 年中国农作物种子进出口贸易数据图"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [22],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2014～2021 年间，我国农作物种子进出口贸易逆差超 2 亿美元的年份有多少个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "5"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "6"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：逆差超 2 亿元的意思是进口-出口＞2，根据图表中的数据进行计算，符合的有 2017、2018、2019、2020、2021，五个年份，选择 C 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [22, 23],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2014～2021 年间，我国农作物种子贸易进出口总量同比增长的年份有多少个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "5"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "6"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "7"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：进出口总量同比增长的意思是进口+出口＞上一年的进口+出口，未给 2013 的所以不往前推，计算可得上升的年份有 2015、2017、2018、2020，4 个年份，选择 A 选项"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [23],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "如按 2021 年我国农作物种子出口量同比增速推算，2022 年我国农作物种子出口量约为多少万吨："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2.58"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2.68"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2.78"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2.88"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q18-solution.webp",
+								"width": 1277,
+								"height": 184,
+								"alt": "第 18 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [23],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年，我国农作物种子出口额占进出口总额的比重较上年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "增加了 2 个百分点以上"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "减少了 2 个百分点以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "增加了不到 2 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "减少了不到 2 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-08/q19-solution.webp",
+								"width": 1071,
+								"height": 105,
+								"alt": "第 19 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [23],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "不能从上述材料推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2021 年我国大豆种子自给率不足 15%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2021 年棉花国审品种中新疆占比最大"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2021 年我国自主甜菜种子占国内市场份额低于 10%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2021 年玉米通过国审品种最多，国内玉米需求已能自给"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：A 选项：1-86%=14%＜15%，能从材料中推出\n\nB 选项：文段里直接给出\n\nC 选项：由题目数据可知进口的依赖度为 90%+，1-90%=10%，自主的必定＜10%，能从材料中推出\n\nD 选项：给出的数据只体现了玉米通过国审的品种最多，无法体现国内玉米需求已能自给，无法推出，当选"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}

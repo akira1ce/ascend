@@ -1,0 +1,1052 @@
+{
+	"id": "sea-sea-brush-training-07",
+	"title": "海海刷 · 套题训练 7",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [1],
+			"material": [
+				{
+					"type": "text",
+					"text": "2018 年第一季度，共有 9586 家星级饭店通过省级旅游主管部门审核，全国星级饭店第一季度的营业收入为 487.11 亿元，同比增长 2.43%。餐饮收入为 208.24 亿元，客房收入为 209.12 亿元。\n\n第一季度全国 50 个重点旅游城市共有 3636 家星级饭店通过省级旅游主管部门数据审核，第一季度全国 50 个重点旅游城市星级饭店营业收入为 320.19 亿元。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-07/material-1.webp",
+					"width": 1270,
+					"height": 436,
+					"alt": "2018 年第一季度全国星级饭店经营情况统计表"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [1],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年第一季度，全国哪类星级饭店的营业收入中，餐饮、客房收入占比最低："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "五星级"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "四星级"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "三星级"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "二星级"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：表格中已给各星级饭店餐饮收入、客房收入的比重数据，分别将各星级饭店的两个数据相加即可。（该题数据差距较大，也可仅看整数部分比较大小）\n\n二星级餐饮收入、客房收入占比：30.17%＋37.35%＝67.52%\n\n三星级餐饮收入、客房收入占比：45.93%＋41.58%＝87.51%\n\n四星级餐饮收入、客房收入占比：43.45%＋41.23%＝84.68%\n\n五星级餐饮收入、客房收入占比：41.73%＋45.71%＝87.44%\n\n综上，二星级餐饮收入、客房收入占比最低，因此 D 选项当选。"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [1, 2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年第一季度，平均每家四星级及以上饭店月均营业收入："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "低于 300 万元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "在 300～500 万元之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "在 500～1000 万元之间"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "超过 1000 万元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q02-solution.webp",
+								"width": 1274,
+								"height": 119,
+								"alt": "第 2 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q02-solution-2.webp",
+								"width": 1186,
+								"height": 565,
+								"alt": "第 2 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "已知 2018 年一季度全国三星级酒店平均客房收入为 260.26 元/间夜，问该季度平均每家三星级酒店订出客房："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 2000 间"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2000～5000 间之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "5000～10000 间之间"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "超过 10000 间"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q03-solution.webp",
+								"width": 1279,
+								"height": 1062,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [2, 3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年第一季度全国 50 个重点旅游城市星级饭店营业收入为其他城市星级饭店营业收入的："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不到 1.1 倍"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1.1～1.5 倍之间"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1.5～2 倍之间"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2 倍以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q04-solution.webp",
+								"width": 1279,
+								"height": 343,
+								"alt": "第 4 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列能够从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2017 年第一季度，全国星级饭店营业收入超过 480 亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2018 年第一季度，五星级饭店数量占全国星级饭店的一成以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2018 年第一季度，全国二星级饭店的客房收入比餐饮收入高 2 亿多元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2018 年第一季度，全国 50 个重点旅游城市平均每家星级饭店营业收入高于全国平均水平"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q05-solution.webp",
+								"width": 1276,
+								"height": 992,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [4],
+			"material": [
+				{
+					"type": "text",
+					"text": "2021 年 1～2 月，全国进口天然气 2080 万吨，同比增长 17.4%。中国天然气进口金额为 7312.1 百万美元，同比增长 3.8%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-07/material-2.webp",
+					"width": 1278,
+					"height": 595,
+					"alt": "2020 年 1 月～2021 年 2 月各月全国天然气日均产量及同比增速图"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 1～2 月，全国总共生产天然气约多少亿立方米："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "324"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "336"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "348"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "360"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q06-solution.webp",
+								"width": 1271,
+								"height": 496,
+								"alt": "第 6 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [4, 5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年 1～2 月，全国月均进口天然气约多少万吨："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "886"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1040"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1561"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1771"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q07-solution.webp",
+								"width": 1275,
+								"height": 183,
+								"alt": "第 7 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q07-solution-2.webp",
+								"width": 758,
+								"height": 604,
+								"alt": "第 7 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "将 2020 年二季度按天然气产量高低进行排列，以下正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "4 月＞5 月＝6 月"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "4 月＞5 月＞6 月"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "5 月＞4 月＞6 月"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "5 月＞4 月＝6 月"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q08-solution.webp",
+								"width": 1277,
+								"height": 1288,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年下半年，天然气产量同比增量超过 10 亿立方米的月份有多少个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q09-solution.webp",
+								"width": 1278,
+								"height": 940,
+								"alt": "第 9 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [6, 7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "不能从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2020 年四季度，全国天然气产量比三季度增长了 10%以上"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2019 年 1～2 月，全国天然气日均产量超过 5 亿立方米"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2021 年 1～2 月，全国天然气进口金额同比增长额超过 200 百万美元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2020 年二、三、四季度，全国天然气日均产量同比增速低于上月的月份超过一半"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q10-solution.webp",
+								"width": 1275,
+								"height": 343,
+								"alt": "第 10 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q10-solution-2.webp",
+								"width": 1271,
+								"height": 910,
+								"alt": "第 10 题原卷解析（续）"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [7, 8],
+			"material": [
+				{
+					"type": "text",
+					"text": "2019 年上半年，全国居民人均可支配收入 15294 元，比上年同期增长（以下如无特别说明，均为同比名义增长）8.8%，扣除价格因素，实际增长 6.5%。其中，城镇居民人均可支配收入 21342 元，增长 8.0%，扣除价格因素，实际增长 5.7%；农村居民人均可支配收入 7778 元，增长 8.9%，扣除价格因素，实际增长 6.6%。\n\n上半年，全国居民人均可支配收入中位数 13281 元，增长 9.0%，是平均数的 86.8%。其中，城镇居民人均可支配收入中位数 19536 元，增长 8.2%，是平均数的 91.5%；农村居民人均可支配收入中位数 6601 元，增长 9.2%，是平均数的 84.9%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-07/material-3.webp",
+					"width": 1286,
+					"height": 892,
+					"alt": "2019 年上半年居民人均可支配收入平均数和中位数图"
+				},
+				{
+					"type": "text",
+					"text": "按收入来源分，上半年，全国居民人均工资性收入 8793 元，增长 8.7%，占可支配收入的比重为 57.5%；人均经营净收入 2466 元，增长 8.9%，占可支配收入的比重为 16.1%；人均财产净收入 1320 元，增长 13.2%，占可支配收入的比重为 8.6%；人均转移净收入 2715 元，增长 6.8%，占可支配收入的比重为 17.8%。"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [8],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年上半年，全国居民人均可支配收入实际增加多少元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "933"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "994"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1237"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1346"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q11-solution.webp",
+								"width": 1277,
+								"height": 532,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [8, 9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "按居民人均可支配收入数据估算，2019 年上半年农村与城镇居民的人数比例约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1∶2"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2∶3"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3∶4"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4∶5"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q12-solution.webp",
+								"width": 1277,
+								"height": 671,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年上半年，全国居民人均可支配收入中位数为多少元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "9234"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "11242"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "12186"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "13281"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：对应柱状图数据，利用假设分配进行求解，解得基期值为 112，因此 B 选项当选。"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年上半年，全国居民人均财产净收入占可支配收入的比重为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "5.7%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "8.3%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "8.6%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "12.3%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q14-solution.webp",
+								"width": 1276,
+								"height": 213,
+								"alt": "第 14 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [9, 10],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据给定材料，不能推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2019 上半年，农村居民人均可支配收入实际增长比城镇居民快 0.9 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2019 年上半年，与农村居民人均可支配收入相比城镇居民人均可支配收入更稳定"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2019 年上半年，全国居民人均财产净收入与人均转移净收入之和占可支配收入的比重超过 1/3"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2019 年上半年，按收入来源分，全国居民人均工资性收入增加值占人均可支配收入增加值的比重最大"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q15-solution.webp",
+								"width": 1277,
+								"height": 797,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [10, 11],
+			"material": [
+				{
+					"type": "text",
+					"text": "2018 年共进口木材 11194.4 万立方米（原木锯材合计，原木材积）金额 210.9 亿美元，同比分别增长 3.2%和 5.6%。数量增幅比上年同期下降了 12.9 个百分点，金额增幅下降了 17.6 个百分点。\n\n2018 年进口木材及木制品总金额 245.89 亿美元（不含纸及纸制品），增长 6.3%。出口总金额 362.53 亿美元，增长 2%。2018 年进口原木 5974.9 万立方米，金额 101.08 亿美元，分别增长 7.9%和 10.7%；进口锯材 3674 万立方米，金额 101.08 亿美元，分别下降 1.7%和增长 0.4%。\n\n2018 年木家具进口金额 9.24 亿美元，增长 3.6%，木框架坐具进口金额 3.32 亿美元，增长 13.8%。刨花板 2016 年进口增幅 41%，2017 年增幅 21%，2018 年进口 69.2 万吨，为负增长（-2.7%）。2018 年木制品出口金额仅增长 2%。2018 年木家具出口数量增长 5.68%，金额负增长 1.6%，木地板出口 26.6 万吨，3.85 亿美元，分别下降 24.8%和下降 25.9%。胶合板出口 1137.8 万立方米，55.56 亿美元，数量增长 5%，金额增长 9%，纤维板出口 179 万吨，38.35 亿美元，数量下降 14.9%，金额增长 6.2%。木制品出口企业普遍效益下降。2018 年进口针叶原木 4159.7 万立方米，金额 57.86 亿美元，同比分别增长 8.8%和 12.6%。\n\n针叶原木从新西兰进口 1729.4 万立方米，增长 23.2%，俄罗斯 795.3 万立方米，下降 10.1%。美国 502.8 万立方米，增长 2.3%，澳大利亚 413.4 万立方米，下降 3.7%。乌拉圭 209 万立方米，同比增长 175.4%，从日本进口针叶原木 92.3 万立方米，同比增长 23%。2018 年进口针叶锯材 2488 万立方米，金额 49.91 亿美元，分别下降 0.7%和增长 2.3%。其中来自俄罗斯针叶锯材 1567.4 万立方米，增长 9.7%，占进口针叶锯材 63%，从加拿大进口 417.4 万立方米，大幅下降 18.2%，占进口针叶锯材的 17%。"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年，针叶原木进口量排第四的是哪个国家："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "俄罗斯"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "美国"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "澳大利亚"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "乌拉圭"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：题目问基期进口量排第四的国家，对应材料最后一段数据可求基期\n\n新西兰＝1729.4÷（1＋23.2%）＝1403.7（第一）\n\n俄罗斯＝795.3÷（1-10.1%）＝884.6（第二）\n\n美国＝502.8÷（1＋2.3%）＝491.5（第三）\n\n澳大利亚＝413.4÷（1-3.7%）＝429.3（第四）\n\n乌拉圭＝209÷（1＋175.4%）＝75.9（第五）\n\n日本＝92.3÷（1＋23%）＝75（第六）\n\n综上，针叶原木进口量排第四的是澳大利亚，因此 C 选项当选。"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年进口原木量约是进口锯材量的多少倍："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1.48"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1.63"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1.74"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1.85"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q17-solution.webp",
+								"width": 1279,
+								"height": 307,
+								"alt": "第 17 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [11, 12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年从加拿大进口的针叶锯材占总进口的比重约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "62.70%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "40.25%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "34.68%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "20.37%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q18-solution.webp",
+								"width": 1274,
+								"height": 213,
+								"alt": "第 18 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年，下列三种产品出口金额增长值从大到小的顺序排列正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "木地板、胶合板、纤维板"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "胶合板、纤维板、木地板"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "木地板、纤维板、胶合板"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "胶合板、木地板、纤维板"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析：对应材料倒数第二段，木地板出口 3.85 亿美元，下降 25.9%；胶合板出口 55.56 亿美元，金额增长 9%；纤维板出口 38.35 亿美元，金额增长 6.2%。只有木地板的增长率为负数，增长值也为负，故木地板增长值最小，因此 B 选项当选。"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [12, 13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "可以根据上述材料推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2018 年进口木材增长量小于 340 万立方米"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2018 年进口原木金额的增长值小于进口锯材金额的增长值"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2018 年木框架坐具进口金额占木家具进口金额的 35.93%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2018 年刨花板的进口数量比 2017 年多"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q20-solution.webp",
+								"width": 1277,
+								"height": 885,
+								"alt": "第 20 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-07/q20-solution-2.webp",
+								"width": 1255,
+								"height": 119,
+								"alt": "第 20 题原卷解析（续）"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}
