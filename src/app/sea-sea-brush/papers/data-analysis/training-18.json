@@ -1,0 +1,1070 @@
+{
+	"id": "sea-sea-brush-training-18",
+	"title": "海海刷 · 套题训练 18",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [15, 16],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-18/material-1.webp",
+					"width": 1269,
+					"height": 277,
+					"alt": "房地产开发投资情况（表 1）"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-18/material-1-2.webp",
+					"width": 1269,
+					"height": 185,
+					"alt": "房地产开发投资情况（表 1 续）"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-18/material-1-3.webp",
+					"width": 1269,
+					"height": 436,
+					"alt": "商品房销售情况（表 2）"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [16, 17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年 1～7 月，中、西部地区住宅开发投资总额约为多少亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "11584"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "11942"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "24109"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "24671"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q01-solution.webp",
+								"width": 1276,
+								"height": 692,
+								"alt": "第 1 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q01-solution-2.webp",
+								"width": 946,
+								"height": 633,
+								"alt": "第 1 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 1～7 月，住宅投资额较去年同时期增长量最大的地区是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "东部地区"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "中部地区"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "西部地区"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "东北地区"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】\n\n定位表 1，可知，东北地区最低，中部地区的现期、增率均大于西部地区，则中部地区增量一定也大（大大则大），仅比较东部、中部两部分的增量即可，33231/14330＞2、23.7/13.3 ＜2，则可判断东部地区增量＞中部地区，对应 A 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [17, 18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年 1～7 月，按照商品房销售面积从大到小的顺序排列，排第 1 的地区的商品房销售额比第 2 的约多："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "27982 亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "29255 亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "40521 亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "41787 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q03-solution.webp",
+								"width": 1277,
+								"height": 250,
+								"alt": "第 3 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q03-solution-2.webp",
+								"width": 1277,
+								"height": 1321,
+								"alt": "第 3 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 1～7 月，商品房平均销售单价同比变化幅度在 1%～3%区间的地区有多少个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q04-solution.webp",
+								"width": 1276,
+								"height": 325,
+								"alt": "第 4 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [18, 19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "能够从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2021 年，只有东北地区的房地产开发投资额同比增速大于住宅投资同比增速"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2020 年 1～7 月，2 个地区的住宅投资额占房地产开发投资额比重高于全国"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2021 年 1～7 月，西部地区商品房销售面积较去年同时期增长量是东北地区的 8 倍"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2021 年 1～7 月，全国商品房平均销售单价同比增长 11.9%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q05-solution.webp",
+								"width": 1277,
+								"height": 555,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [19],
+			"material": [
+				{
+					"type": "text",
+					"text": "2021 年 3～5 月某市共享单车使用情况如下：\n\n2021 年 3～5 月全市共投入 120 万辆共享单车，其维修率约为 10%。维修量同比减少 5%，其平均使用率为 92%，同比增长 2 个百分点。\n\n2021 年 3 月，甲公司共投入 12 万辆共享单车，其占全市当月投入共享单车总量的比率比乙公司的高 3 个百分点；甲公司当月投入共享单车的使用率为 90%，比乙公司的低 2 个百分点。\n\n2021 年 4 月，乙公司当月投入的共享单车维修了 0.9 万辆，其维修率为 9%，环比减少了 2 个百分点。甲公司当月投入的共享单车维修了 1.1 万辆，其维修率为 12%，环比增长了 4 个百分点。\n\n2021 年 5 月，乙公司当月投入共享单车 13.5 万辆，占全市当月投入共享单车总量的 30%，环比增长 1 个百分点，乙公司当月投入共享单车的使用率为 95%，环比增长 3 个百分点。"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年 3～5 月，该市投入的共享单车中维修了约多少万辆："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "11.4"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "12.0"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "12.6"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "13.0"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】根据材料可知：2021 年 3-5 月维修量为 120×10%=12，同比减少 5%，则 A，B 排除；C、D 可进行代入，C 选项 12.6 下降 5%，近似等于 12，因此，C 选项正确。"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [19, 20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 4～5 月，乙公司在该市共投入共享单车多少万辆："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "10.0"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "13.5"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "21.6"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "23.5"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q07-solution.webp",
+								"width": 1272,
+								"height": 158,
+								"alt": "第 7 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 4 月，该市当月投入共享单车约为多少万辆："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "30.0"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "34.5"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "40.5"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "45.0"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q08-solution.webp",
+								"width": 1277,
+								"height": 213,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "乙公司 3 月、4 月、5 月在该市投入共享单车占全市投入共享单车的比重由高到低排序，正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "5 月，4 月，3 月"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "5 月，3 月，4 月"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3 月，5 月，4 月"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3 月，4 月，5 月"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q09-solution.webp",
+								"width": 1059,
+								"height": 200,
+								"alt": "第 9 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [20, 21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "能够从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2021 年 3～5 月，甲公司在该市投入的共享单车的数量比乙公司的多"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2020 年 3～5 月，该市约有 108 万辆共享单车被使用"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2021 年 3～5 月，乙公司投入共享单车的使用率超过全市投入共享单车的平均使用率"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2021 年 3 月，甲公司当月投入共享单车的维修率高于乙公司的"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q10-solution.webp",
+								"width": 1277,
+								"height": 248,
+								"alt": "第 10 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q10-solution-2.webp",
+								"width": 1277,
+								"height": 185,
+								"alt": "第 10 题原卷解析（续）"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [21, 22],
+			"material": [
+				{
+					"type": "text",
+					"text": "2019 年农民工总量达到 29077 万人，比上年增加 241 万人，增长 0.8%。其中，本地农民工 11652 万人，比上年增加 82 万人，增长 0.7%：外出农民工 17425 万人，比上年增加 159 万人，增长 0.9%。在外出农民工中，年末在城镇居住的进城农民工 13500 万人，与上年基本持平。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-18/material-3.webp",
+					"width": 1218,
+					"height": 689,
+					"alt": "2015～2019 年我国农民工规模及增速图"
+				},
+				{
+					"type": "text",
+					"text": "在外出农民工中，在省内流动的农民工 9917 万人，比上年增加 245 万人，增长 2.5%；跨省流动农民工 7508 万人，比上年减少 86 万人，下降 1.1%。省内流动农民工占外出农民的 56.9%，所占比重比上年提高 0.9 个百分点。分地区看，除东北地区省内流动农民工占外出农民工的比重比上年下降 3.4 个百分点以外，东部、中部和西部地区省内流动农民工占比分别比上年提高 0.1、1.4 和 1.2 个百分点。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-18/material-3-2.webp",
+					"width": 1269,
+					"height": 329,
+					"alt": "2019 年外出农民工地区分布及构成表"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-18/material-3-3.webp",
+					"width": 1269,
+					"height": 238,
+					"alt": "2019 年外出农民工地区分布及构成表（续）"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [22],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年外出农民工中，在省内流动农民工大约是跨省流动农民工的多少倍："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1.34"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1.30"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1.27"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1.37"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q11-solution.webp",
+								"width": 1278,
+								"height": 154,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [22],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2015～2019 年期间，共出现几次农民工规模年增长人数高于 400 万人的情况："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】\n\n观察图表可知，2016、2017 年农民工规模增长人数均大于 400,2018、2019 数据均不符合，2015 年可根据表中数据：若以增速 1.3%计算，27747×1.3%≈360，此时值比实际值偏大，则 15 年也不符合，共 2 个，对应 C 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [22],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年，中部地区外出农民工中，省内流动农民工约占："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "40.7%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "39.4%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "39.6%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "37.4%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】本题考察简单计算，定位文字材料跟图表材料，2019 年中部地区外出农民工省内流动农民工占比上年提高 1.4 个百分点，2019 年当年数据为 40.8%，则 2018 年为 39.4%，对应 B 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [22, 23],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年，中部地区跨省流动外出农民工数量占跨省流动外出农民工总量的比重比西部地区高多少："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "14.80%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "15.80%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "14.59%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "15.10%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q14-solution.webp",
+								"width": 1200,
+								"height": 75,
+								"alt": "第 14 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q14-solution-2.webp",
+								"width": 165,
+								"height": 53,
+								"alt": "第 14 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [23],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列选项不能够从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2018 年，东北地区省内流动农民工数量约占外出农民工总量的 73.6%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2019 年，本地农民工比外出农民工少 5773 万人"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2019 年，西部地区外出农民工工人数量比东部地区少 763 万人"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2018 年，跨省流动农民工数量约占外出农民工总量的 44%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q15-solution.webp",
+								"width": 1277,
+								"height": 489,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [23],
+			"material": [
+				{
+					"type": "text",
+					"text": "2017 年，在校研究生 263.9 万人，毕业生 57.8 万人，普通本专科在校生 2753.6 万人，毕业生 735.8 万人，中等职业教育在校生 1592.5 万人，毕业生 496.9 万人，普通高中在校生 2374.5 万人，毕业生 775.7 万人，初中在校生 4442.1 万人，毕业生 1397.5 万人，普通小学在校生 10093.7 万人，毕业生 1565.9 万人，特殊教育在校生 57.9 万人，毕业生 6.9 万人，学前教育在园幼儿 4600.1 万人，同比增长 4.2%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-18/material-4.webp",
+					"width": 1366,
+					"height": 384,
+					"alt": "2013～2017 年全国除学前教育外各类教育招生人数表（单位：万人）"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [23, 24],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年全国学前教育在园幼儿人数同比增加多少万人："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "138"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "185"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "193"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "230"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q16-solution.webp",
+								"width": 962,
+								"height": 668,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [24],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年，全国各类教育在学人数超过多少亿人："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "5"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】\n\n本题数据过多，建议采用估算的方法。普通专科在校生、普通高中在校生、普通小学在校生、学前教育在园幼儿 4 类人数必定小于 20000（万）,在校研究生、中等职业教育在校生、初中在校生、特殊教育在校生 3 类总和小于 10000（万），则总数不可能大于 3 亿人。"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [24],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2014～2017 年，普通本专科招生人数的同比增长率按从大到小排列依次是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2014 年，2015 年，2016 年，2017 年"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2014 年，2016 年，2015 年，2017 年"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2014 年，2015 年，2017 年，2016 年"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2014 年，2016 年，2017 年，2015 年"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q18-solution.webp",
+								"width": 1276,
+								"height": 214,
+								"alt": "第 18 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [24, 25],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "与 2013 年相比，2017 年下列各类教育招生人数的增速最慢的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "研究生"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "特殊教育"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "普通小学"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "初中"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-18/q19-solution.webp",
+								"width": 1260,
+								"height": 201,
+								"alt": "第 19 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [25],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据所提供的材料，下列选项不能推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2013～2017 年，全国中等职业教育招生人数逐年递减"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2013～2017 年，全国普通小学入学率基本上保持不变"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2017 年，全国高等教育毕业生人数不超过 800 万人"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2013～2017 年研究生与普通本专科招生人数逐年递增"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】 A 选项：定位图表材料，可发现全国中等职业教育招生人数确实逐年递减；B 选项：入学率具体公式题干未给，推测应为小学招生比应入学儿童（适龄儿童），题干缺少相关数据。C 选项：全国教育毕业生应包含（本专＋研）列式可为：，57.8+735.8＜800 D 选项：定位图表可发现，2013～2017 年研究生与普通本专科招生人数均逐年递增。"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}

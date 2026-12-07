@@ -1,0 +1,1103 @@
+{
+	"id": "sea-sea-brush-training-17",
+	"title": "海海刷 · 套题训练 17",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [1],
+			"material": [
+				{
+					"type": "text",
+					"text": "2024 年，全国农民工 29973 万人，比上年增长 0.7%。其中，本地农民工 12102 万人，增长 0.2%；外出农民工 17871 万人，增长 1.2%。\n\n在外出农民工中，跨省流动 6840 万人，占比为 38.3%；省内流动 10317 万人，占比为 61.7%。东部地区跨省活动的占本地区外出农民工的 13.4%，中部地区占 51.8%，西部地区 44.6%，东北地区占 33.6%。\n\n从输出地看，东部地区农民工 10529 万人，比上年增长 0.4%；中部地区 10012 万人，增长 1.1%；西部地区 8414 万人，增长 0.6%；东北地区 1018 万人，增长 2.0%。从输入地看，在东部地区就业的农民工 15423 万人，比上年增长 0.6%；在中部地区就业 7058 万人，增长 0.8%；在西部地区就业 6603 万人，增长 0.8%；在东北地区就业 889 万人，增长 0.9%。在全部农民工中，女性占 37.6%。其中，本地农民工中女性占 44.2%，外出农民工中女性占 31.7%。全部农民工中女性占比较上年提高 0.3 个百分点。本地农民工有配偶的占 90.3%，外出农民工有配偶占 68.8%。本地农民工平均年龄 46.8 岁，外出农民工平均年纪 39.0 岁。"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [1, 2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2024 年在我国西部地区就业的农民工比上年增加："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "50.95 万人"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "52.40 万人"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "52.8 万人"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "53.25 万人"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q01-solution.webp",
+								"width": 1182,
+								"height": 766,
+								"alt": "第 1 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q01-solution-2.webp",
+								"width": 1210,
+								"height": 498,
+								"alt": "第 1 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2024 年我国本地农民工男性人数比女性多："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "23.5%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "24.8%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "26.2%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "28.7%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q02-solution.webp",
+								"width": 1275,
+								"height": 1255,
+								"alt": "第 2 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2024 年我国农民工平均年纪是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "40.8 岁"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "42.1 岁"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "42.9 岁"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "43.7 岁"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q03-solution.webp",
+								"width": 1325,
+								"height": 1702,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [3, 4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下图中能准确展示 2024 我国东，中，西和东北地区输出农民工人数分别占全部农民工人数的比重大小关系的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q04-option-a.webp",
+								"width": 278,
+								"height": 279,
+								"alt": "选项 A：东、中、西、东北地区输出农民工人数比重图"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q04-option-b.webp",
+								"width": 291,
+								"height": 290,
+								"alt": "选项 B：东、中、西、东北地区输出农民工人数比重图"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q04-option-c.webp",
+								"width": 284,
+								"height": 283,
+								"alt": "选项 C：东、中、西、东北地区输出农民工人数比重图"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q04-option-d.webp",
+								"width": 277,
+								"height": 275,
+								"alt": "选项 D：东、中、西、东北地区输出农民工人数比重图"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q04-solution.webp",
+								"width": 1278,
+								"height": 732,
+								"alt": "第 4 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [4, 5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "能从所给材料推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2024 年我国女性农民工人数的年增速快于男性农民工人数"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2024 年我国中部地区跨省流动农民工人数多于西部地区"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2024 年我国中西部输出农民工人数之和比去年增长 0.85%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2024 年在我国东北地区就业的农民工人数占全部农民工的比重较上年有所下降"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q05-solution.webp",
+								"width": 1324,
+								"height": 455,
+								"alt": "第 5 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q05-solution-2.webp",
+								"width": 1278,
+								"height": 641,
+								"alt": "第 5 题原卷解析（续）"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [5],
+			"material": [
+				{
+					"type": "text",
+					"text": "2018 年，广东实现地区生产总值 97277.77 亿元，按可比价格计算，同比增长 6.8%，人均生产总值为 86412 元，比全国平均水平多 21891 元，按年平均汇率折算，达到 13058.30 美元。全省经济运行保持在合理区间。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-17/material-2.webp",
+					"width": 1275,
+					"height": 455,
+					"alt": "2018 年全国与广东主要经济指标情况表"
+				},
+				{
+					"type": "text",
+					"text": "分产业看，广东省第一产业实现生产值 3831.44 亿元，同比增长 4.2%，增幅同比提高 0.7 个百分点；第二产业实现生产值 40695.15 亿元，同比增长 5.9%，增幅同比回落 0.8 个百分点；第三产业实现生产值 52751.18 亿元，同比增长 7.8%，增幅同比回落 0.8 个百分点。三大产业结构约为 4.0∶41.8∶54.2。"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [5, 6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年广东规模以上工业增加值约占全国的："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "6.6%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "8.6%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "10.6%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "12.6%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q06-solution.webp",
+								"width": 759,
+								"height": 55,
+								"alt": "第 6 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q06-solution-2.webp",
+								"width": 1265,
+								"height": 510,
+								"alt": "第 6 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年，广东社会消费品零售总额同比增幅较全国平均水平约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "高 0.1 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "低 0.2 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "低 4.6 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "高 4.8 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析:根据表格中数据直接做差=9%-8.8%=0.2%，所以 B 项为正确选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年全国进出口总额较 2017 年增加约多少万亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1.2"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2.7"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "4.2"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "5.7"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q08-solution.webp",
+								"width": 1214,
+								"height": 638,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [6, 7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年广东省三大产业结构约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "4.2∶42.6∶53.2"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "4.1∶41.6∶54.3"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3.9∶42.2∶53.9"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "无法推测"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q09-solution.webp",
+								"width": 96,
+								"height": 53,
+								"alt": "第 9 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q09-solution-2.webp",
+								"width": 1308,
+								"height": 1782,
+								"alt": "第 9 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [7, 8],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "①②③④描述的均为客观事实，其中能够从材料中得出的有：\n①2018 年广东省 GDP 占全国比重较 2017 年有所增加\n②2018 年全年人民币兑美元平均汇率约为 6.6\n③2018 年中国总人口约为 13.95 亿\n④以可比价格计算，2017 年广东省 GDP 同比增长率达 7.5%"
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "①"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "①③"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "①②③"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "①②③④"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q10-solution.webp",
+								"width": 1276,
+								"height": 445,
+								"alt": "第 10 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [8, 9],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-17/material-3.webp",
+					"width": 1269,
+					"height": 845,
+					"alt": "2021 年全国邮政行业发展情况表"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-17/material-3-2.webp",
+					"width": 1081,
+					"height": 595,
+					"alt": "图 1 快递业务量结构与图 2 快递业务收入结构"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 1～12 月邮政行业累计业务收入同比增加约多少亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1601.0"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1833.1"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2134.2"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2603.5"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析:根据材料数据可直接适用 415，把 14.5%看成 7：1：8，则可求得 2021 年 1～12 月邮政行业累计业务收入同比增加约等于 126/8=16 开头，直接定位 A 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 12 月，邮政寄递服务中业务量高于当年月平均服务值的业务有："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1 个"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2 个"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3 个"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4 个"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q12-solution.webp",
+								"width": 1264,
+								"height": 573,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [9, 10],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "与去年同期相比，2021 年同城快递业务量占快递业务的比重："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "下降 1.6 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "上升 1.6 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "下降 2.6 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "上升 2.6 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q13-solution.webp",
+								"width": 1049,
+								"height": 1004,
+								"alt": "第 13 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [10],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年，下列邮政行业业务中整体单价（元/件）最小的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "异地快递业务"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "同城快递业务"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "邮政快递业务"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "国际/港澳台快递业务"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析:比大小一定要优先去比较而不是计算，比不了之后再进行计算。\n\n由于本题属于只需要比较出分数之间的大小而不是需要精算出具体数值，而且本题各个选项之间对应的主体是相同的，所以本题可直接用占比的比较代替各自占比乘上主体在进行比较。根据两个饼图中的数据，各个选项的分数可简写为：\n\nA.51/85=0.6 B.8/13>0.6 C.暂不确定 D.11/2（可直接排除）\n\n再看 C 选项，邮政的快递业务就是整体，因此整体要在中间，她一定不会是最大的或者最小的，所以可直接排除。因此选择 A 项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [10, 11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据上述材料，下列该法错误的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "从业务收入看，2021 年邮政寄递服务同比下降，占行业整体的比重不到 1/30"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "从业务收入看，2021 年 12 月邮政快递业务同比略微下降，但仍高于当年月平均水平"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "从业务量看，2021 年邮政快递业务同比增长较快，成为拉动行业整体增长的主动力"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "从业务量看，2021 年有三项邮政寄递服务同比存在不同程度下降，拉动其整体低于去年同期"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q15-solution.webp",
+								"width": 1213,
+								"height": 509,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [11, 12],
+			"material": [
+				{
+					"type": "text",
+					"text": "近年来，我国海洋经济呈现总体平稳的发展态势，总量再上新台阶，产业结构不断优化，新兴产业和新业态快速成长。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-17/material-4.webp",
+					"width": 1237,
+					"height": 555,
+					"alt": "2014～2018 年全国海洋生产总值情况图"
+				},
+				{
+					"type": "text",
+					"text": "2018 年，我国主要海洋产业保持稳步增长，全年实现产值 33609 亿元，比上年增长 4.0%。滨海旅游业、海洋交通运输业和海洋渔业作为海洋经济发展的支柱产业，其产值占主要海洋产业产值的比重分别为 47.8%、19.4%和 14.3%。海洋生物医药业、海洋电力业这两个新兴产业产值增速领先，分别达 9.6%、12.8%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-17/material-4-2.webp",
+					"width": 975,
+					"height": 261,
+					"alt": "2018 年全国海洋产业产值情况表"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-17/material-4-3.webp",
+					"width": 975,
+					"height": 756,
+					"alt": "2018 年全国海洋产业产值情况表（续，含注释）"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年我国海洋生产总值较 2015 年增加了约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "8.7%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "19.7%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "27.3%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "37.4%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析:简单增速\n\n截取三位，直接用（834-655）/655=20%+，直接定位 C.\n\n注意！！较 2015 年，2015 年就是基期，不用再往前推一年，注意与年均区分。"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2018 年，我国海洋经济发展支柱产业产值约为多少万亿元："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1.61"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2.36"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2.74"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3.32"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "解析:直接定位表格数据加和即可，对应 C 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [12, 13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2017 年，我国海洋船舶工业产值约比海洋化工业产值："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "少 50 亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "少 20 亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "多 50 亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "多 20 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q18-solution.webp",
+								"width": 1180,
+								"height": 119,
+								"alt": "第 18 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q18-solution-2.webp",
+								"width": 1265,
+								"height": 927,
+								"alt": "第 18 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [13, 14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "如果 2019 年我国海洋新兴产业保持 2018 年的增速，则 2019 年我国海洋新兴产业产值将比 2017 年多约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "22%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "27%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "32%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "37%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q19-solution.webp",
+								"width": 1064,
+								"height": 608,
+								"alt": "第 19 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q19-solution-2.webp",
+								"width": 1328,
+								"height": 1496,
+								"alt": "第 19 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [14, 15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下说法正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2017 年，我国主要海洋产业中产值最小的是海洋盐业"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2015～2018 年，我国海洋生产总值增量最少的是 2016 年"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2014～2018 年，我国海洋经济在国民经济中的比重越来越大"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2018 年，我国海洋科研教育管理服务业产值比上年增长超过 0.2 万亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q20-solution.webp",
+								"width": 742,
+								"height": 183,
+								"alt": "第 20 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-17/q20-solution-2.webp",
+								"width": 1327,
+								"height": 1478,
+								"alt": "第 20 题原卷解析（续）"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}

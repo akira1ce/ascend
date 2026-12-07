@@ -1,0 +1,1003 @@
+{
+	"id": "sea-sea-brush-training-14",
+	"title": "海海刷 · 套题训练 14",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [10],
+			"material": [
+				{
+					"type": "text",
+					"text": "2020 年全年，汽车产销降幅收窄至 2%以内。汽车产量为 2522.5 万辆，销量为 2531.1 万辆，同比分别下降 2.0%和 1.9%，降幅分别比 2020 年上半年收窄 14.8 和 15.0 个百分点。2020 年全年，新能源汽车销量为 136.7 万辆，同比增长 10.9%。\n\n2020 年全年，汽车进口 93.0 万辆，同比下降 11.4%，降幅较 2020 年上半年收窄 21.1 个百分点；进口金额 467.0 亿美元，同比下降 4.2%，降幅较 2020 年上半年收窄 25.8 个百分点。全年汽车出口 108 万辆，同比下降 13.2%，降幅较 2020 年上半年收窄 10.4 个百分点；出口金额 157.4 亿美元，同比下降 3.6%，降幅较 2020 年上半年收窄 8.3 个百分点。"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [10],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年上半年汽车销量降幅估计在："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "10 个百分点以内"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "10～12 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "12～14 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "15 个百分点以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】2020 年全年销量降幅是 1.9%，比上半年收窄 15%，加在一起大于 15%，故答案选 D。"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [10],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年汽车产量约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2548 万辆"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2354 万辆"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2563 万辆"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2574 万辆"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q02-solution.webp",
+								"width": 1277,
+								"height": 182,
+								"alt": "第 2 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [10],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年新能源汽车销量占汽车总销量的比重为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "不超过 3%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "4%左右"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "5%左右"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "大于 6%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q03-solution.webp",
+								"width": 1262,
+								"height": 153,
+								"alt": "第 3 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [10, 11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据上述材料可推出："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2019 年上半年出口汽车 70.9 万辆"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2020 年生产的汽车在当年内全部售完"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2020 年上半年汽车产销降幅大致相同"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2020 年汽车进口量与进口金额的变化幅度基本一致"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】\n\nA 选项：题目中只有上半年的降幅，但没有上半年的出口量，无法算出前期值，排除。\n\nB 选项：题目中只有今年的销量和产量，但今年的销量可能卖的是去年的库存，所以无法判断今年生产的汽车是否全部售完，排除。\n\nC 选项：简单计算可得出产量降幅和销量降幅分别是 16.8%和 16.9%，大致相同，当选。\n\nD 选项：2020 年进口量的 R 是-11.4%,进口金额是-4.2%，相差较大，排除。"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列选项说法错误的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2020 年全年汽车产销降幅要小于 2019 年的降幅"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2020 年全年汽车的产量减少量要小于销量的减少量"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "从增长率上看，2020 年全年新能源汽车的销售要好于其它类型汽车的销售"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "总体而言，2020 年进口汽车平均价格要高于出口汽车平均价格"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q05-solution.webp",
+								"width": 1293,
+								"height": 658,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [11, 12],
+			"material": [
+				{
+					"type": "text",
+					"text": "2020 年全年广西全区粮食种植面积 2806 千公顷，比上年增加 59 千公顷，甘蔗种植面积 874.83 千公顷，减少 15.4 千公顷，油料种植面积 262.2 千公顷，增加 8.56 千公顷。蔬菜种植面积 1535.92 千公顷，增加 50.76 千公顷。木薯种植面积 173.77 千公顷，减少 4.28 千公顷。果园面积 1352.57 千公顷，增加 20.76 千公顷，桑园面积 198.81 千公顷，增加了 1.92 千公顷。\n\n2020 年全年全区粮食总产量 1370 万吨，比上年增加 38 万吨，增长 2.9%。其中，春收粮食产量 26.0 万吨，增长 30.0%；早稻产量 476.8 万吨，增长 5.3%；秋粮产量 867.3 万吨，增长 0.9%。全年谷物产量 1290.9 万吨，增长 2.5%，其中，稻谷产量 1013.8 万吨，增长 2.2%；玉米产量 273.3 万吨，增长 4.6%。\n\n2020 年全年全区油料产量 73.88 万吨，比上年增长 3.2%。甘蔗产量 7412.47 万吨，下降 1.0%，蔬菜产量（含食用菌）3830.77 万吨，增长 5.4%，园林水果产量 2461.11 万吨，增长 15.0%。\n\n2020 年全年全区猪牛羊禽肉产量 371.3 万吨，与上年基本持平，其中，猪肉产量 174.1 万吨，下降 9.4%；牛肉产量 13.6 万吨，增长 9.7%；羊肉产量 3.6 万吨，增长 5.3%；禽肉产量 179.9 万吨，增长 10.5%；禽蛋产量 26.7 万吨，增长 6.4%；牛奶产量 11.2 万吨，增长 28.4%。全年生猪出栏 2281.2 万头，比上年下降 9.0%，年末生猪存栏 1828.3 万头，比上年末增长 14.3%。全年蚕茧产量 37.4 万吨，比上年下降 0.6%。\n\n2020 年全年全区水产品产量 343.96 万吨，比上年增长 1.1%。其中，海水产品产量 199.07 万吨，增长 0.7%。\n\n2020 年全年全区木材产量 3600 万立方米，比上年增长 2.9%，天然松脂 72.41 万吨，增长 0.4%，油茶籽 29.94 万吨，增长 14.5%。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-14/material-2.webp",
+					"width": 1251,
+					"height": 554,
+					"alt": "2016～2020 年广西粮食产量、粮食作物播种面积图"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [12, 13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年，我区稻谷产量约为多少万吨："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "989.1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "992.0"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "995.1"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1259.4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q06-solution-2.webp",
+								"width": 1371,
+								"height": 82,
+								"alt": "第 6 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年，我区平均每公顷油料的产量与上年相比："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "减少 1.2%左右"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "减少 2%以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "增长 1.5%以上"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "基本一致"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q07-solution.webp",
+								"width": 1277,
+								"height": 250,
+								"alt": "第 7 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "从 2017 年到 2020 年，我区粮食作物播种面积同比变化超过 2%的年份有多少个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】2016 年是 2897，2017 年是 2853，减少了 44，2897 的 2%是 56，2017 年下降不到 2%，排除。2018 年是 2802，下降了 51，2853 的 2%是 56+，2018 下降不到 2%。2019 年是 2747，下降了 55，依然不到 58，下降不到 2%。2020 年增加了 59，2747 的 2%是 54+，故只有 2020 年变化幅度超过 2%。"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年，我区猪肉产量约比禽肉产量："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "多 29.4 万吨"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "多 25.8 万吨"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "多 13.3 万吨"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "少 5.8 万吨"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q09-solution.webp",
+								"width": 1273,
+								"height": 369,
+								"alt": "第 9 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [13, 14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "根据以上材料，下列说法正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "“十三五”期间，我区粮食产量逐年减少的趋势直至 2020 年才得到遏制"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2020 年全年，我区海水产品产量占全区水产品产量六成以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2017 年，我区单位面积粮食产量约为 4.8 吨/公顷"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "按照 2020 年的增速，2021 年我区油茶籽的产量将超过 35 万吨"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q10-solution.webp",
+								"width": 1277,
+								"height": 561,
+								"alt": "第 10 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [14],
+			"material": [
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-14/material-3.webp",
+					"width": 1245,
+					"height": 683,
+					"alt": "2020 年 1～12 月全国公路货物运输量和周转量图（含注释）"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年下半年，全国公路货运量高于上月水平的月份有多少个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "4"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "5"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】本题考察查找比较，需要注意 6 月份不算下半年。观察可得高于上月水平的分别是：8、9、11 三个月。"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [14, 15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年第二季度，全国货物周转量约比第一季度增长了："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "40%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "51%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "62%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "73%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q12-solution.webp",
+								"width": 1276,
+								"height": 214,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年，我国公路货物周转量累计达 1 万亿吨公里、2 万亿吨公里、3 万亿吨公里分别在："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "3 月、5 月、7 月"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "4 月、6 月、8 月"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "4 月、6 月、7 月"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3 月、5 月、8 月"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】\n\n1-3 月之和大约是 9200，故到 4 月份超过 1 亿，排除 AD 选项。4-6 月之和大约是 16000，与 1-3 月之和是 25200，7 月份超过 5 千，所以 6 月份会超过 3 亿，答案选 C。"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年各季度公路货物平均运输距离最高的季度是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "第一季度"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "第二季度"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "第三季度"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "第四季度"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q14-solution.webp",
+								"width": 1280,
+								"height": 483,
+								"alt": "第 14 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [15, 16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "关于 2020 年全国公路货物运输情况的描述，可以推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2 月份货运平均运输距离在 170～175 公里"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "全年日均货运量多于 1 亿吨的月份有 6 个"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3 月份货物周转量比 2 月份多 200%以上"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "全年月均货运量超过 30 亿吨"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q15-solution-2.webp",
+								"width": 1371,
+								"height": 462,
+								"alt": "第 15 题原卷解析（续）"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [16, 17],
+			"material": [
+				{
+					"type": "text",
+					"text": "2016 年全国粮食情况如下：\n\n全国粮食总产量 61623.9 万吨（12324.8 亿斤），比 2015 年减少 520.1 万吨（104.0 亿斤），减少 0.8%。其中谷物产量 56516.5 万吨（11303.3 亿斤），比 2015 年减少 711.5 万吨（142.3 亿斤），减少 1.2%。\n\n全国粮食播种面积 113028.2 千公顷（169542.3 万亩），比 2015 年减少 314.7 千公顷 （472.1 万亩），减少 0.3%。其中谷物播种面积 94370.8 千公顷（141556.2 万亩），比 2015 年减少 1265.1 千公顷（1897.7 万亩），减少 1.3%。\n\n对此，国家统计局解读称，2016 年粮食产量下降同时受到播种面积减少和单产下降的影响。2016 年，全国粮食播种面积比上年减少了 472 万亩，因播种面积减少而减产 34 亿斤，占粮食减产总量的 33.2%；全国粮食产量因单产下降而减产 70 亿斤，占粮食减产总量的 66.8%。\n\n粮食单产下降的主要原因：\n\n一是高产作物面积减少。按可食用的籽粒玉米统计，玉米播种面积 5.51 亿亩，比上年减少 2039 万亩，减少 3.6%。低产作物大豆播种面积 1.08 亿亩，比上年增加 1046 万亩，增长 10.7%。2016 年，玉米平均亩产 398.2 公斤，是大豆的 3.3 倍，仅玉米改种大豆就可拉低粮食亩产约 1.7 公斤。\n\n二是全国农业气象灾害较上年偏重，部分地区受灾较重。夏粮、早稻因灾减产。秋粮生长前期，南方多地遭受强降水，湖北、安徽等地受灾较重，部分农田反复受淹，作物倒伏严重。7 月下旬至 8 月中下旬，南方一些地区又遭受持续高温天气，导致水稻空壳率增加；东北、西北部分地区出现不同程度旱情，对玉米后期生产和灌浆不利。据民政部统计，今年 1～ 10 月份，全国农作物受灾面积 3.97 亿亩，比上年同期增加 5410 万亩；绝收面积 6218 万亩，增加 1719 万亩。"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2015 年我国粮食非谷物播种面积占全国的比重约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "8%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "16%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "84%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "92%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q16-solution.webp",
+								"width": 1277,
+								"height": 152,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2015 年我国玉米播种面积约是大豆的多少倍："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "5.1"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "5.9"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "7"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4.3"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q17-solution.webp",
+								"width": 1098,
+								"height": 76,
+								"alt": "第 17 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年，我国谷物产量占粮食总产量的比重比上年约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "提高 0.37 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "提高 2.08 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "降低 0.37 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "降低 2.08 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【解析】本期考察比重差。R1=-1.2%，R2=-0.8%。由于本期比重需要×（R1-R2），所以比重整体必然下降，排除 AB 两个选项。并且 R1-R2=-2%，根据比重差秒杀方法，比重差不可能小于-2%，排除 D，答案选 C。"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016 年我国粮食单位面积产量约同比："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "增长 0.56%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "增长 1.12%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "减少 0.56%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "减少 1.12%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q19-solution.webp",
+								"width": 1271,
+								"height": 156,
+								"alt": "第 19 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [17, 18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下说法正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2016 年，除谷物外我国其他粮食播种面积之和有所增加"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "假设粮食总产量以每年 10%的速度增长，2019 年将首次突破 7 万万吨"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2016 年粮食产量下降主要是播种面积减少造成的"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2016 年全国农作物受灾面积同比增长约为 16%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-14/q20-solution.webp",
+								"width": 1277,
+								"height": 499,
+								"alt": "第 20 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,1071 @@
+{
+	"id": "sea-sea-brush-training-15",
+	"title": "海海刷 · 套题训练 15",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [1],
+			"material": [
+				{
+					"type": "text",
+					"text": "【25 年江苏事业单位】"
+				},
+				{
+					"type": "text",
+					"text": "2024 年江苏省外贸规模再创新高，进出口总额 5.62 万亿元，比上年增长 7.0%。从贸易方式看，加工贸易进出口总额 1.81 万亿元，占全省进出口总额比重 32.2%。从经营主体看，民营企业进出口总额 2.55 万亿元，比上年增长 7.3%。从主要市场看，对东盟、韩国、非洲的进口额、出口额均实现增长，进出口总额增长率均达 10%以上。2020～2024 年江苏省对东盟、韩国、非洲进出口情况见下表。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-15/material-1.webp",
+					"width": 1269,
+					"height": 488,
+					"alt": "2020～2024 年江苏省对东盟、韩国、非洲进出口情况表（单位：亿元）"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [1],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2024 年江苏省对东盟、韩国、非洲的净出口总额是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2771.6 亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2817.9 亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "15687.5 亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "16706.6 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q01-solution.webp",
+								"width": 1262,
+								"height": 185,
+								"alt": "第 1 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [1],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "与上年相比，在 2024 年江苏省对东盟、韩国、非洲的进口额、出口额中，增长率最高的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "东盟出口额"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "韩国进口额"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "非洲进口额"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "非洲出口额"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q02-solution.webp",
+								"width": 1272,
+								"height": 120,
+								"alt": "第 2 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [1, 2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2024 年江苏省对非洲的进出口总额增长率是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "11.2%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "14.9%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "18.8%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "22.3%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "【实战解析】去掉一位后进行计算。2024 年江苏省对非洲的进出口总额=146+45=191，2023 年江苏省对非洲的进出口总额=121+36=157。R=34/157，此数值超过 20%，定位 D 选项。"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [2],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2024 年江苏省对韩国的出口额占进出口总额的比重比 2020 年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "下降了 2.2 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "下降了 0.5 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "上升了 2.1 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "上升了 4.5 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q04-solution.webp",
+								"width": 1278,
+								"height": 467,
+								"alt": "第 4 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [2, 3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "关于江苏省对外贸易，下列选项中能由所给材料推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2024 年进出口总额比上年增加 3900 多亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2024 年民营企业进出口总额占全省比重达 45.4%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2024 年加工贸易进出口总额占全省比重进一步增加"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2021～2024 年对东盟、韩国、非洲的出口总额逐年增加"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q05-solution.webp",
+								"width": 1273,
+								"height": 638,
+								"alt": "第 5 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q05-solution-2.webp",
+								"width": 1099,
+								"height": 221,
+								"alt": "第 5 题原卷解析（续）"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [3],
+			"material": [
+				{
+					"type": "text",
+					"text": "【21 年浙江事业单位】"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-15/material-2.webp",
+					"width": 1269,
+					"height": 1059,
+					"alt": "2018、2019 年全国体育产业状况表（含注释）"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [3],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年体育产业总产出增速比增加值增速："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "低 7 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "低 0.7 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "高 0.7 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "高 7 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【实战解析】截位进行计算。2019 年体育产业总产出增速=29/265≈11%，2019 年体育产业增加值增速=117/1007≈11.7%，刚好低 0.7 个百分点。"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [3, 4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "在 2019 年体育服务业上，总产出增速低于 10%的有："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1 个"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2 个"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3 个"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4 个"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q07-solution-2.webp",
+								"width": 684,
+								"height": 441,
+								"alt": "第 7 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [4],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列饼图中，可表现 2019 年体育服务业、体育用品及相关产品制造、体育场地设施建设在全国体育产业增加值中所占比重情况的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q08-option-a.webp",
+								"width": 373,
+								"height": 249,
+								"alt": "选项 A：体育服务业、体育用品及相关产品制造、体育场地设施建设占比饼图"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q08-option-b.webp",
+								"width": 374,
+								"height": 249,
+								"alt": "选项 B：体育服务业、体育用品及相关产品制造、体育场地设施建设占比饼图"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q08-option-c.webp",
+								"width": 374,
+								"height": 249,
+								"alt": "选项 C：体育服务业、体育用品及相关产品制造、体育场地设施建设占比饼图"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q08-option-d.webp",
+								"width": 374,
+								"height": 249,
+								"alt": "选项 D：体育服务业、体育用品及相关产品制造、体育场地设施建设占比饼图"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q08-solution.webp",
+								"width": 1277,
+								"height": 502,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [4, 5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年，在体育服务业中，对体育产业增加值增长贡献最大的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "体育教育与培训"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "体育健身休闲活动"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "体育场地和设施管理"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "体育用品及相关产品销售、出租与贸易代理"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q09-solution.webp",
+								"width": 1181,
+								"height": 55,
+								"alt": "第 9 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q09-solution-2.webp",
+								"width": 470,
+								"height": 196,
+								"alt": "第 9 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [5],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "能够从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2019 年，体育的三大产业中总产出金额最大的同比增速最快"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2019 年，体育服务业的总产出与增加值在体育产业中的比重均超过 50%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "与 2018 年相比，2019 年体育服务业中各类业务在体育产业增加值中比重均有提升"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "若 2019 年后体育产业增加值同比增速保持不变，到 2024 年体育产业增加值将突破 2 万亿"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【实战解析】A 选项：截位计算。体育服务业总产出金额同比增速=22/127，体育场地设施建设总产出金额同比增速=29/64，后者明显大于前者，错误。\n\nB 选项：2019 年体育服务业的总产出在体育产业中的比重=149/294＞50%，上一题中，已知 2019 年体育服务业的增加值在体育产业中的比重超过 2/3，正确，当选。\n\nC 选项：考场上建议直接跳过。\n\nD 选项：第六题计算已得 2019 年体育产业增加值增速为 11.7%，多次利用间隔增长率计算出 R=74%。2024 年体育产业增加值=1124×（1+74%）=1124+832，此数值不到 2 万亿。错误。\n\n考场上建议直接跳过。"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [5],
+			"material": [
+				{
+					"type": "text",
+					"text": "【24 年吉林省考】"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-15/material-3.webp",
+					"width": 1252,
+					"height": 659,
+					"alt": "2023 年 1～12 月全国铁矿石产量及增长率图"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2023 年，平均每个月铁矿石产量约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "7600 万吨以下"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "7600 万吨～8000 万吨"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "8000 万吨～8400 万吨"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "8400 万吨以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "text",
+								"text": "【实战解析】高位叠加进行计算。铁矿石总产量为 98900，平均每个月铁矿石产量 =98900/12=8200+。"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年 4 月，全国铁矿石产量比上月减少："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "500 万吨以下"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "500 万吨～1000 万吨"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1000 万吨～1500 万吨"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1500 万吨以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "text",
+								"text": "【实战解析】2023 年 4 月全国铁矿石产量为 7510，增长率为 0.7%，故 2022 年 4 月全国铁矿石产量约为 746（保留三位有效数字）。2022 年 3 月全国铁矿石产量约为 9090。9090-7460=1600+。"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [6],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "以下折线图中，能准确反映 2022 年第四季度各月全国铁矿石的环比增长率变化趋势的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q13-option-a.webp",
+								"width": 308,
+								"height": 191,
+								"alt": "选项 A：2022 年第四季度铁矿石产量环比增速折线图"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q13-option-b.webp",
+								"width": 308,
+								"height": 169,
+								"alt": "选项 B：2022 年第四季度铁矿石产量环比增速折线图"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q13-option-c.webp",
+								"width": 312,
+								"height": 189,
+								"alt": "选项 C：2022 年第四季度铁矿石产量环比增速折线图"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q13-option-d.webp",
+								"width": 312,
+								"height": 192,
+								"alt": "选项 D：2022 年第四季度铁矿石产量环比增速折线图"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q13-solution.webp",
+								"width": 1278,
+								"height": 249,
+								"alt": "第 13 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [6, 7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年下半年，全国铁矿石产量超过 8000 万吨的月份有："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "3 个"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "4 个"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "5 个"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "6 个"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q14-solution.webp",
+								"width": 1200,
+								"height": 55,
+								"alt": "第 14 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q14-solution-2.webp",
+								"width": 1278,
+								"height": 185,
+								"alt": "第 14 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [7],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "从上述材料不能推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2022 年第二季度，全国铁矿石月产量呈上升趋势"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2023 年至少有 8 个月的铁矿石数量较上一年呈正增长"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2023 年 7 月，全国铁矿石产量环比增长率较上年同期有所下降"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2023 年四个季度中，第一季度全国铁矿石产量最低，第四季度最高"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q15-solution.webp",
+								"width": 1279,
+								"height": 597,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [7, 8],
+			"material": [
+				{
+					"type": "text",
+					"text": "【21 年甘肃省考】"
+				},
+				{
+					"type": "text",
+					"text": "2020 年，我国规模以上互联网和相关服务企业（以下简称互联网企业）业务收入 12838 亿元，同比增长 12.5%，增速低于上年同期 8.9 个百分点。\n\n2020 年，互联网企业实现营业利润 1187 亿元，同比增长 13.2%，增速低于上年同期 3.7 个百分点；得益于成本控制较好，营业成本仅增长 2.4%，行业营业利润高出同期收入增速 0.7 个百分点。\n\n2020 年，互联网企业信息服务收入共 7068 亿元，同比增长 11.5%，增速低于上年同期 11.2 个百分点。互联网接入及相关服务收入 447.5 亿元，同比增长 11.5%，增速低于上年同期 20.8 个百分点；互联网数据服务（包括云服务、大数据服务等）收入 199.8 亿元，同比增长 29.5%，增速较上年同期提高 3.9 个百分点。\n\n2020 年，东部地区互联网业务收入 11227 亿元，同比增长 14.8%，增速较上年同期回落 9 个百分点，中部地区互联网业务收入 448.1 亿元，同比增长 3.4%，增速较上年同期回落 53.1 个百分点。西部地区互联网业务收入 497.2 亿元，同比增长 6.9%，增速较上年同期回落 15.2 个百分点。东北地区互联网业务收入 47.1 亿元，同比增长 9.1%。\n\n2020 年，互联网业务累计收入居前 5 名的广东（增长 5.2%）、北京（增长 21.5%）、上海（增长 20.9%）、浙江（增长 24.4%）和江苏（增长 8.0%）共完成互联网业务收入 10706 亿元，同比增长 15.1%，增速超过全国平均水平 2.6 个百分点，占全国（扣除跨地区企业） 比重达 87.6%，占比较上年同期提高 0.8 个百分点。"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [8],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年，互联网企业收入同比约增长了："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1187 亿元"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1309 亿元"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1426 亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "1605 亿元"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q16-solution.webp",
+								"width": 1043,
+								"height": 55,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [8],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2019 年，互联网企业互联网接入及相关服务收入同比增速比同年信息服务收入同比增速："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "高不到 10 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "高 10 个百分点以上"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "低不到 10 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "低 10 个百分点以上"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "text",
+								"text": "【实战解析】（11.5%+20.8%）-（11.5%+11.2%）=32.3%-22.7%=9.6%,高不到 10 个百分点。"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [8],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "在东部、中部、西部和东北四个地区中，2019 年和 2020 年互联网业务收入占全国比重均高于上年水平的地区有几个："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "text",
+								"text": "【实战解析】考察比重趋势，找 2019 年和 2020 年部分增速均大于整体增速的。\n\n2020 年，整体增速为 12.5%，仅东部增速 14.8%大于 12.5%。\n\n2019 年，整体增速为 12.5%+8.9%=21.4%，东部增速为 14.8%+9%=23.8%。仅一个。"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [8, 9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2020 年，东部地区除广东、北京、上海、浙江和江苏之外的省市互联网业务收入约比 2019 年："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "增长 9%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "增长 19%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "减少 9%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "减少 19%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q19-solution.webp",
+								"width": 1213,
+								"height": 120,
+								"alt": "第 19 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q19-solution-2.webp",
+								"width": 1277,
+								"height": 398,
+								"alt": "第 19 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [9],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "关于我国互联网企业业务状况，能够从上述资料中推出的有几条：\n①2019 年实现利润超过 1000 亿元\n②2020 年，互联网数据服务收入比 2018 年增长了不到 70%\n③2018 年及 2019 年，中部地区互联网业务收入均低于西部地区"
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "1"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "3"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-15/q20-solution.webp",
+								"width": 1276,
+								"height": 573,
+								"alt": "第 20 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}

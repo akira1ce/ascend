@@ -1,0 +1,1106 @@
+{
+	"id": "sea-sea-brush-training-16",
+	"title": "海海刷 · 套题训练 16",
+	"referenceMinutes": 30,
+	"groups": [
+		{
+			"sourcePages": [10],
+			"material": [
+				{
+					"type": "text",
+					"text": "【23 年联考】"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-16/material-1.webp",
+					"width": 1320,
+					"height": 695,
+					"alt": "2012～2021 年全国羊肉产量年度变化情况图（万吨）"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-16/material-1-2.webp",
+					"width": 1313,
+					"height": 744,
+					"alt": "2012～2021 年全国主要畜禽产品批发与零售价格年度变化情况表（元/公斤）"
+				}
+			],
+			"questions": [
+				{
+					"number": 1,
+					"sourcePages": [10, 11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2013～2020 年，全国羊肉产量同比增长率超过 3%的年份有："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "1 个"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2 个"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "3 个"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "4 个"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q01-solution.webp",
+								"width": 1197,
+								"height": 55,
+								"alt": "第 1 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q01-solution-2.webp",
+								"width": 1276,
+								"height": 846,
+								"alt": "第 1 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 2,
+					"sourcePages": [11],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2012～2021 年，最接近全国羊肉年平均产量的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2015 年"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2016 年"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2017 年"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2018 年"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q02-solution.webp",
+								"width": 1277,
+								"height": 503,
+								"alt": "第 2 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 3,
+					"sourcePages": [11, 12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "表所列的主要畜禽产品中，相较于 2012 年，2021 年零售价格增长幅度超过 50%的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "猪肉、牛肉、羊肉"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "猪肉、羊肉、鸡肉"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "牛肉、羊肉、鸡肉"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "羊肉、鸡肉、鸡蛋"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q03-solution.webp",
+								"width": 497,
+								"height": 54,
+								"alt": "第 3 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q03-solution-2.webp",
+								"width": 1276,
+								"height": 1344,
+								"alt": "第 3 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 4,
+					"sourcePages": [12],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "假设羊肉每年以零售价格全部售罄，那么，2021 年羊肉销售收入同比增长约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "5.2%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "10.4%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "17.6%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "22.7%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q04-solution.webp",
+								"width": 1277,
+								"height": 496,
+								"alt": "第 4 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 5,
+					"sourcePages": [13],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "不能从上述材料推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2012～2021 年，全国羊肉产量逐年增长"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2020 年，牛肉批发价格不足零售价格的 90%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2020 年，鸡肉零售价格与批发价格之比大于牛肉"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2012～2021 年，鸡蛋批发价格同比增速最快的年份是 2018 年"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q05-solution.webp",
+								"width": 1277,
+								"height": 891,
+								"alt": "第 5 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [14],
+			"material": [
+				{
+					"type": "text",
+					"text": "【2023 年江苏省考】"
+				},
+				{
+					"type": "text",
+					"text": "2021 年我国机器人销售额 839.0 亿元，比上年增长 18.0%。其中，工业机器人销售额 445.7 亿元、增长 5.5%，产量 36.6 万套、增长 67.9%；服务机器人销售额 302.6 亿元、增长 36.2%，产量 921.4 万套、增长 48.9%；特种机器人销售额 90.7 亿元、增长 36.4%，产量 2.5 万套、增长 22.4%。\n\n2021 年三季度我国工业机器人、服务机器人产量分别为 9.3 万套、197.8 万套，四季度分别为 9.6 万套、251.5 万套。2022 年一季度我国工业机器人、服务机器人产量分别为 12.1 万套、177.4 万套，二季度分别为 11.5 万套、148.9 万套，三季度分别为 12.3 万套、157.4 万套。"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-16/material-2.webp",
+					"width": 1269,
+					"height": 407,
+					"alt": "2015～2020 年我国机器人销售额表（单位：亿元）"
+				}
+			],
+			"questions": [
+				{
+					"number": 6,
+					"sourcePages": [14],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年三季度，我国工业机器人产量同比增加了："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "3.0 万套"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2.3 万套"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1.8 万套"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "0.8 万套"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q06-solution.webp",
+								"width": 1276,
+								"height": 184,
+								"alt": "第 6 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 7,
+					"sourcePages": [14, 15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "“十三五”时期，我国服务机器人与工业机器人销售额相差最大的年份是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2017 年"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2018 年"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2019 年"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2020 年"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q07-solution.webp",
+								"width": 1262,
+								"height": 307,
+								"alt": "第 7 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q07-solution-2.webp",
+								"width": 289,
+								"height": 54,
+								"alt": "第 7 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 8,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年我国特种机器人销售额占机器人销售额的比重比上年提高："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "0.4 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "0.8 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "1.5 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2.6 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q08-solution.webp",
+								"width": 1277,
+								"height": 419,
+								"alt": "第 8 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 9,
+					"sourcePages": [15],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "关于 2021 年我国机器人产量的增长率，下列算式正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q09-option-a.webp",
+								"width": 340,
+								"height": 75,
+								"alt": "选项 A：(0.679+0.489+0.224)÷3×100%"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q09-option-b.webp",
+								"width": 549,
+								"height": 64,
+								"alt": "选项 B：(∛(1.679×1.489×1.224)−1)×100%"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q09-option-c.webp",
+								"width": 516,
+								"height": 75,
+								"alt": "选项 C：(36.6×0.679+921.4×0.489+2.5×0.224)÷(36.6+921.4+2.5)×100%"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q09-option-d.webp",
+								"width": 395,
+								"height": 106,
+								"alt": "选项 D：[(36.6+921.4+2.5)÷(36.6÷1.679+921.4÷1.489+2.5÷1.224)−1]×100%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q09-solution.webp",
+								"width": 1282,
+								"height": 401,
+								"alt": "第 9 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 10,
+					"sourcePages": [15, 16],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "能够从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2020 年我国服务机器人销售额占机器人销售额的比重超过 30.0%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2022 年三季度，我国工业机器人产量环比增速慢于服务机器人"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "“十三五”时期，我国服务机器人销售额年平均增加 31.5 亿元"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2015～2021 年，我国机器人销售额每年都在增加"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q10-solution.webp",
+								"width": 1278,
+								"height": 1417,
+								"alt": "第 10 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [17],
+			"material": [
+				{
+					"type": "text",
+					"text": "【2022 年江苏省考】"
+				},
+				{
+					"type": "image",
+					"src": "/sea-sea-brush/data-analysis/training-16/material-3.webp",
+					"width": 1371,
+					"height": 480,
+					"alt": "2016～2020 年全球及主要国家或地区航天发射次数和航天器发射数量情况表"
+				}
+			],
+			"questions": [
+				{
+					"number": 11,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "“十三五”时期，我国航天发射次数占全球的比重为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "15%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "20%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "25%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "30%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q11-solution.webp",
+								"width": 1265,
+								"height": 261,
+								"alt": "第 11 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 12,
+					"sourcePages": [17],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列国家或地区中，2017～2020 年发射数量年均增速为负的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "中国"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "美国"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "俄罗斯"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "欧洲"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q12-solution.webp",
+								"width": 1277,
+								"height": 342,
+								"alt": "第 12 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 13,
+					"sourcePages": [17, 18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2016～2020 年全球主要国家或地区单次发射航天器的最大数量："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "大于 24 枚"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "大于 16 枚且不大于 24 枚"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "小于 11 枚"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "不小于 11 枚且不大于 16 枚"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q13-solution.webp",
+								"width": 1199,
+								"height": 54,
+								"alt": "第 13 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q13-solution-2.webp",
+								"width": 1259,
+								"height": 432,
+								"alt": "第 13 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 14,
+					"sourcePages": [18],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列饼图中，能正确反映对应年份中国、美国、俄罗斯及其他国家和地区航天器发射数量占比关系的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q14-option-a.webp",
+								"width": 394,
+								"height": 285,
+								"alt": "选项 A：中国、美国、俄罗斯及其他国家和地区航天器发射数量占比饼图"
+							}
+						],
+						"B": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q14-option-b.webp",
+								"width": 401,
+								"height": 290,
+								"alt": "选项 B：中国、美国、俄罗斯及其他国家和地区航天器发射数量占比饼图"
+							}
+						],
+						"C": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q14-option-c.webp",
+								"width": 415,
+								"height": 274,
+								"alt": "选项 C：中国、美国、俄罗斯及其他国家和地区航天器发射数量占比饼图"
+							}
+						],
+						"D": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q14-option-d.webp",
+								"width": 435,
+								"height": 283,
+								"alt": "选项 D：中国、美国、俄罗斯及其他国家和地区航天器发射数量占比饼图"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q14-solution.webp",
+								"width": 1277,
+								"height": 765,
+								"alt": "第 14 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 15,
+					"sourcePages": [18, 19],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "不能从上述材料中推出的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2017～2020 年全球航天器发射数量增速最慢的年份是 2018 年"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2017～2020 年俄罗斯与美国发射航天器的数量差距逐年增大"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2016～2020 年中国单次发射航天器的平均数量大于 2 枚"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2019 年全球主要国家或地区中发射航天器数量增速最快的是俄罗斯"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "B",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q15-solution.webp",
+								"width": 1278,
+								"height": 1133,
+								"alt": "第 15 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		},
+		{
+			"sourcePages": [20],
+			"material": [
+				{
+					"type": "text",
+					"text": "【23 年天津事业单位】"
+				},
+				{
+					"type": "text",
+					"text": "2022 年 1～4 月，珠江水系四省累计完成水路客运量 499 万人次、旅客周转量 12785 万人公里，同比分别下降 47.6%、53.9%；水路货运量 4.25 亿吨、货物周转量 8045 亿吨公里，同比分别增长-2.5%、0.4%，其中，珠江水系内河货运量 2.39 亿吨、货物周转量 613 亿吨公里，同比分别增长 1.9%、5.8%。4 月，珠江水系四省完成水路客运量 197 万人次、旅客周转量 5142 万人公里，同比分别下降 41.2%、49.7%；水路货运量 1.22 亿吨、货物周转量 1989 亿吨公里，同比分别增长 0.9%、1.1%，其中，珠江水系内河货运量 7149 万吨、货物周转量 178 亿吨公里，同比分别增长 3.3%、5.2%。\n\n2022 年 1～4 月，珠江水系港口全港累计完成货物吞吐量 5.55 亿吨，同比下降 5.1%；外贸货物吞吐量 1.54 亿吨，同比下降 9.4%；集装箱吞吐量 2074 万吨，同比下降 5.6%。其中，珠江水系内河港口完成货物吞吐量 2.12 亿吨、外贸货物吞吐量 2386 万吨、集装箱吞吐量 392 万吨，同比分别下降 3.3%、8.4%、4.7%。4 月，珠江水系港口全港完成货物吞吐量 1.61 亿吨，同比下降 2.4%；外贸货物吞吐量 4081 万吨，同比下降 8.8%；集装箱吞吐量 581 万吨，同比下降 3.5%。其中，珠江水系内河港口完成货物吞吐量 6635 万吨、外贸货物吞吐量 718 万吨、集装箱吞吐量 120 万吨，同比分别增长 0.7%、-2.8%、-2.3%。"
+				}
+			],
+			"questions": [
+				{
+					"number": 16,
+					"sourcePages": [20],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年 1～4 月，珠江水系四省累计完成水路客运量与去年相比减少约多少万人次："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "395"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "436"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "453"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "514"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q16-solution.webp",
+								"width": 1271,
+								"height": 401,
+								"alt": "第 16 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 17,
+					"sourcePages": [20, 21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 1～4 月，珠江水系内河货物周转量占珠江水系四省货物周转量的比重约为："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "7.2%"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "7.4%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "7.6%"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "7.8%"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q17-solution.webp",
+								"width": 1131,
+								"height": 58,
+								"alt": "第 17 题原卷解析"
+							},
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q17-solution-2.webp",
+								"width": 1276,
+								"height": 581,
+								"alt": "第 17 题原卷解析（续）"
+							}
+						]
+					}
+				},
+				{
+					"number": 18,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2021 年 1～4 月，珠江水系港口全港完成外贸货物吞吐量比集装箱吞吐量约多多少倍："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "5.4"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "6.4"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "6.7"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "7.4"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "C",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q18-solution.webp",
+								"width": 1268,
+								"height": 779,
+								"alt": "第 18 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 19,
+					"sourcePages": [21],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "2022 年 4 月，珠江水系港口全港完成货物吞吐量占同年 1～4 月份的比重比去年约："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "多 1 个百分点"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "少 1 个百分点"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "多 3 个百分点"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "少 3 个百分点"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "A",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q19-solution.webp",
+								"width": 1276,
+								"height": 185,
+								"alt": "第 19 题原卷解析"
+							}
+						]
+					}
+				},
+				{
+					"number": 20,
+					"sourcePages": [22],
+					"prompt": [
+						{
+							"type": "text",
+							"text": "下列说法正确的是："
+						}
+					],
+					"options": {
+						"A": [
+							{
+								"type": "text",
+								"text": "2022 年 1～4 月，珠江水系四省累计完成旅客周转量与去年相比增加约 14928 万人公里"
+							}
+						],
+						"B": [
+							{
+								"type": "text",
+								"text": "2021 年 4 月，珠江水系内河货运量占水路货运量的比重约为 49.6%"
+							}
+						],
+						"C": [
+							{
+								"type": "text",
+								"text": "2022 年 4 月，珠江水系外贸货物吞吐减少量比集装箱吞吐减少量多 264 万吨"
+							}
+						],
+						"D": [
+							{
+								"type": "text",
+								"text": "2021 年 4 月，珠江水系四省货物周转量约是珠江水系内河货物周转量的 12 倍"
+							}
+						]
+					},
+					"answer": {
+						"correctOption": "D",
+						"content": [
+							{
+								"type": "image",
+								"src": "/sea-sea-brush/data-analysis/training-16/q20-solution.webp",
+								"width": 1278,
+								"height": 1217,
+								"alt": "第 20 题原卷解析"
+							}
+						]
+					}
+				}
+			]
+		}
+	]
+}
