@@ -17,8 +17,11 @@ export async function generateMetadata({ params }: PageProps<"/sea-sea-brush/[su
 
 export default async function SeaSeaBrushPaperPage({ params }: PageProps<"/sea-sea-brush/[subject]/[paper]">) {
 	const { subject: subjectSlug, paper: paperSlug } = await params;
+
 	const match = getPaperEntry(subjectSlug, paperSlug);
+
 	if (!match) notFound();
+
 	const { subject, entry } = match;
 	const paper = await loadPaper(entry);
 	const questionCount = paper.groups.reduce((count, group) => count + group.questions.length, 0);
@@ -35,7 +38,7 @@ export default async function SeaSeaBrushPaperPage({ params }: PageProps<"/sea-s
 					{subject.title}
 				</Link>
 				<span aria-hidden="true">/</span>
-				<span aria-current="page">套卷 {Number(paperSlug)}</span>
+				<span aria-current="page">{paper.title}</span>
 			</nav>
 			<header className="mt-4 mb-6 sm:mb-9">
 				<h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{paper.title}</h1>
