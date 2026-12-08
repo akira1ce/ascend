@@ -60,7 +60,7 @@ export function AnswerSheet({
 			id="question-map"
 			className={cn(
 				"border-border bg-card scroll-mt-24 border border-dashed p-4 lg:absolute lg:top-full lg:right-0 lg:mt-2 lg:max-h-[calc(100dvh-9rem)] lg:w-60 lg:overflow-y-auto",
-				!open && "lg:hidden"
+				open ? "lg:motion-safe:animate-in lg:motion-safe:fade-in-0 lg:motion-safe:slide-in-from-top-1" : "lg:hidden"
 			)}
 			aria-labelledby="question-map-title"
 		>
@@ -155,7 +155,7 @@ export function AnswerSheet({
 				className="border-border text-muted-foreground hover:bg-accent hover:text-accent-foreground focus-visible:ring-ring/50 aria-expanded:bg-muted aria-expanded:text-foreground hidden h-9 cursor-pointer items-center gap-2 border border-dashed px-3 font-mono text-sm font-medium tabular-nums outline-none focus-visible:ring-[3px] lg:inline-flex"
 			>
 				<Grid2X2 aria-hidden="true" className="size-4" />
-				{answered}/{items.length}
+				{elapsed}
 			</Button>
 			{panel}
 		</div>

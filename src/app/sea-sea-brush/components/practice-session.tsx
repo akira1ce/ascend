@@ -94,24 +94,19 @@ export function PracticeSession({ paperId, groups }: { paperId: string; groups: 
 							{material?.length ? (
 								<section
 									className={cn(
-										"border-border bg-card sticky top-16 z-10 flex max-h-(--material-max-height) min-w-0 flex-col gap-2 border border-dashed p-3 text-sm leading-7 sm:p-4 sm:text-base lg:top-30",
-										twoColumns && "lg:max-h-none"
+										"border-border bg-card sticky top-16 z-10 flex max-h-(--material-max-height) min-w-0 flex-col gap-2 border border-dashed p-3 text-sm leading-7 sm:p-4 sm:text-base lg:top-28",
+										twoColumns && "lg:max-h-[calc(100dvh-8rem)]"
 									)}
 								>
 									<h2 className="font-semibold">材料</h2>
-									<div
-										className={cn("min-h-0 space-y-3 overflow-y-auto", twoColumns && "lg:overflow-visible")}
-										role="region"
-										aria-label="材料正文"
-										tabIndex={0}
-									>
+									<div className="min-h-0 space-y-3 overflow-y-auto" role="region" aria-label="材料正文" tabIndex={0}>
 										<Content blocks={material} zoom />
 									</div>
 								</section>
 							) : null}
 							<div
 								className={cn(
-									"min-w-0 space-y-6 lg:only:col-span-full lg:[&>section]:scroll-mt-32",
+									"min-w-0 space-y-6 lg:only:col-span-full lg:[&>section]:scroll-mt-30",
 									material?.length && "[&>section]:scroll-mt-[calc(5rem+var(--material-max-height))]",
 									material?.length && !twoColumns && "lg:[&>section]:scroll-mt-[calc(8rem+var(--material-max-height))]"
 								)}

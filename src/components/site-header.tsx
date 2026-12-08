@@ -4,7 +4,7 @@ import { ThemeToggle } from "@/components/theme-toggle";
 
 export function SiteHeader() {
 	return (
-		<header className="bg-background/25 backdrop-blur sticky top-0 z-50">
+		<header className="bg-background sticky top-0 z-50">
 			<div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-5 sm:px-8">
 				<Link className="flex min-h-10 items-center gap-3 rounded-full pr-2" href="/" aria-label="ASCEND 首页">
 					<span className="flex size-9 shrink-0 items-center justify-center">
