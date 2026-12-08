@@ -57,12 +57,10 @@ export function Content({ blocks, zoom = false }: { blocks: ContentBlock[]; zoom
 
 export function QuestionCard({
 	question,
-	material,
 	attempt,
 	onChange,
 }: {
 	question: Question;
-	material?: ContentBlock[];
 	attempt: PaperAttempt;
 	onChange: (number: number, patch: Partial<AttemptItem>) => void;
 }) {
@@ -100,11 +98,6 @@ export function QuestionCard({
 				)}
 			</header>
 			<div className="space-y-6 px-4 py-5 sm:px-6 sm:py-7">
-				{material?.length ? (
-					<section aria-label="材料" className="bg-muted/45 space-y-3 p-3 text-sm leading-7 sm:p-4 sm:text-base">
-						<Content blocks={material} zoom />
-					</section>
-				) : null}
 				<div className="space-y-3 text-base leading-7 font-semibold sm:text-lg">
 					<Content blocks={question.prompt} zoom />
 				</div>

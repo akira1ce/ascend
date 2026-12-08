@@ -3,8 +3,9 @@
 import { Button } from "@animate-ui/react/primitives/buttons/button";
 import { useLocalStorageState } from "ahooks";
 import { useMemo } from "react";
+import { cn } from "@/lib/utils";
 import { emptyAttempt } from "../constant";
-import type { AttemptItem, ContentBlock, PaperAttempt, QuestionGroup } from "../types";
+import type { AttemptItem, PaperAttempt, QuestionGroup } from "../types";
 import { deserializeAttempt } from "../util";
 import { AnswerSheet } from "./answer-sheet";
 import { Content, QuestionCard } from "./question-card";
@@ -61,27 +62,36 @@ export function PracticeSession({ paperId, groups }: { paperId: string; groups: 
 		<div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_15rem]">
 			<AnswerSheet items={progress} submitted={submitted} onSubmit={submit} onRetry={retry} timerKey={timerKey} />
 			<div className="min-w-0 space-y-6">
-				{groups.map(({ material, questions: groupQuestions }) => (
-					<div key={groupQuestions[0].number} className="space-y-6">
+				{groups.map(({ material, questions: groupQuestions }) => {
+					const firstNumber = groupQuestions[0].number;
+					const lastNumber = groupQuestions[groupQuestions.length - 1].number;
+					return (
 						<section
-							className="border-border bg-card space-y-3 border border-dashed p-4 text-sm leading-7 sm:p-6 sm:text-base"
+							key={firstNumber}
+							aria-label={`第 ${firstNumber}${firstNumber === lastNumber ? "" : `–${lastNumber}`} 题`}
+							className="space-y-4 [--material-max-height:30dvh] lg:grid lg:grid-cols-2 lg:items-start lg:gap-4 lg:space-y-0"
 						>
-							<h2 className="font-semibold">
-								材料
-							</h2>
-							<Content blocks={material || []} zoom />
+							{material?.length ? (
+								<section className="border-border bg-card sticky top-16 z-10 flex min-w-0 flex-col gap-2 border border-dashed p-3 text-sm leading-7 max-lg:max-h-(--material-max-height) sm:p-4 sm:text-base lg:top-20">
+									<h2 className="font-semibold">材料</h2>
+									<div className="min-h-0 space-y-3 max-lg:overflow-y-auto" role="region" aria-label="材料正文" tabIndex={0}>
+										<Content blocks={material} zoom />
+									</div>
+								</section>
+							) : null}
+							<div
+								className={cn(
+									"min-w-0 space-y-6 lg:only:col-span-full",
+									material?.length && "max-lg:[&>section]:scroll-mt-[calc(5rem+var(--material-max-height))]"
+								)}
+							>
+								{groupQuestions.map((question) => (
+									<QuestionCard key={question.number} question={question} attempt={attempt} onChange={updateResponse} />
+								))}
+							</div>
 						</section>
-						{groupQuestions.map((question) => (
-							<QuestionCard
-								key={question.number}
-								question={question}
-								material={groupQuestions.length === 1 ? material : undefined}
-								attempt={attempt}
-								onChange={updateResponse}
-							/>
-						))}
-					</div>
-				))}
+					);
+				})}
 				<Button
 					asChild
 					className="bg-background hover:bg-accent hover:text-accent-foreground focus-visible:ring-ring/50 dark:border-input dark:bg-input/30 dark:hover:bg-input/50 inline-flex h-9 shrink-0 items-center border border-dashed px-4 text-sm font-medium whitespace-nowrap transition-colors outline-none focus-visible:ring-[3px] lg:hidden"
@@ -92,9 +102,3 @@ export function PracticeSession({ paperId, groups }: { paperId: string; groups: 
 		</div>
 	);
 }
-
-export interface SharedMaterialProps {
-	material: ContentBlock[]
-}
-
-
