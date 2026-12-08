@@ -61,10 +61,9 @@ export function PracticeSession({ paperId, groups }: { paperId: string; groups: 
 	}
 
 	return (
-		<div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_15rem]">
-			<AnswerSheet items={progress} submitted={submitted} onSubmit={submit} onRetry={retry} timerKey={timerKey} />
-			<div className="min-w-0 space-y-6">
-				<div role="group" aria-label="答题布局" className="hidden justify-end gap-2 lg:flex">
+		<div className="min-w-0 space-y-6">
+			<div className="lg:bg-background lg:sticky lg:top-16 lg:z-30 lg:flex lg:h-12 lg:items-center lg:justify-end lg:gap-2">
+				<div role="group" aria-label="答题布局" className="hidden gap-2 lg:flex">
 					{(["single", "double"] as const).map((mode) => (
 						<Button
 							key={mode}
@@ -77,6 +76,9 @@ export function PracticeSession({ paperId, groups }: { paperId: string; groups: 
 						</Button>
 					))}
 				</div>
+				<AnswerSheet items={progress} submitted={submitted} onSubmit={submit} onRetry={retry} timerKey={timerKey} />
+			</div>
+			<div className="min-w-0 space-y-6">
 				{groups.map(({ material, questions: groupQuestions }) => {
 					const firstNumber = groupQuestions[0].number;
 					const lastNumber = groupQuestions[groupQuestions.length - 1].number;
@@ -92,8 +94,8 @@ export function PracticeSession({ paperId, groups }: { paperId: string; groups: 
 							{material?.length ? (
 								<section
 									className={cn(
-										"border-border bg-card sticky top-16 z-10 flex max-h-(--material-max-height) min-w-0 flex-col gap-2 border border-dashed p-3 text-sm leading-7 sm:p-4 sm:text-base",
-										twoColumns && "lg:top-20 lg:max-h-none"
+										"border-border bg-card sticky top-16 z-10 flex max-h-(--material-max-height) min-w-0 flex-col gap-2 border border-dashed p-3 text-sm leading-7 sm:p-4 sm:text-base lg:top-30",
+										twoColumns && "lg:max-h-none"
 									)}
 								>
 									<h2 className="font-semibold">材料</h2>
@@ -109,9 +111,9 @@ export function PracticeSession({ paperId, groups }: { paperId: string; groups: 
 							) : null}
 							<div
 								className={cn(
-									"min-w-0 space-y-6 lg:only:col-span-full",
+									"min-w-0 space-y-6 lg:only:col-span-full lg:[&>section]:scroll-mt-32",
 									material?.length && "[&>section]:scroll-mt-[calc(5rem+var(--material-max-height))]",
-									twoColumns && "lg:[&>section]:scroll-mt-24"
+									material?.length && !twoColumns && "lg:[&>section]:scroll-mt-[calc(8rem+var(--material-max-height))]"
 								)}
 							>
 								{groupQuestions.map((question) => (

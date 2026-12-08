@@ -1,6 +1,6 @@
 import { Button } from "@animate-ui/react/primitives/buttons/button";
-import { useLocalStorageState, useUpdateEffect } from "ahooks";
-import { Bookmark, Check, X } from "lucide-react";
+import { useClickAway, useLocalStorageState, useUpdateEffect } from "ahooks";
+import { Bookmark, Check, Grid2X2, X } from "lucide-react";
 import { useEffect, useEffectEvent, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import type { AttemptItem } from "../types";
@@ -25,11 +25,16 @@ export function AnswerSheet({
 		deserializer: deserializeElapsedSeconds,
 	});
 	const [running, setRunning] = useState(false);
+	const [open, setOpen] = useState(false);
+	const containerRef = useRef<HTMLDivElement>(null);
+	const triggerRef = useRef<HTMLButtonElement>(null);
 	const resultHeading = useRef<HTMLHeadingElement>(null);
 	const answered = items.filter((item) => item.choice !== undefined).length;
 	const score = submitted ? items.filter((item) => item.isCorrect === true).length : 0;
 	const accuracy = items.length ? Math.round((score * 100) / items.length) : 0;
 	const elapsed = `用时 ${String(Math.floor(seconds / 60)).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}`;
+
+	useClickAway(() => setOpen(false), containerRef);
 
 	useEffect(() => {
 		if (submitted) resultHeading.current?.focus({ preventScroll: true });
@@ -50,10 +55,13 @@ export function AnswerSheet({
 		return () => window.clearInterval(interval);
 	}, [submitted, running]);
 
-	return (
+	const panel = (
 		<aside
 			id="question-map"
-			className="border-border bg-card scroll-mt-24 border border-dashed p-4 lg:sticky lg:top-20 lg:order-last"
+			className={cn(
+				"border-border bg-card scroll-mt-24 border border-dashed p-4 lg:absolute lg:top-full lg:right-0 lg:mt-2 lg:max-h-[calc(100dvh-9rem)] lg:w-60 lg:overflow-y-auto",
+				!open && "lg:hidden"
+			)}
 			aria-labelledby="question-map-title"
 		>
 			<div className="flex min-h-9 flex-wrap items-center justify-between gap-x-3 gap-y-1">
@@ -96,6 +104,7 @@ export function AnswerSheet({
 						<a
 							key={item.number}
 							href={`#question-${item.number}`}
+							onClick={() => setOpen(false)}
 							aria-label={`第 ${item.number} 题，${status}${item.marked ? "，有疑问" : ""}`}
 							className={cn(
 								"outline-ring relative grid min-h-9 place-items-center font-mono text-xs tabular-nums hover:underline focus-visible:outline-2 focus-visible:outline-offset-2",
@@ -123,5 +132,32 @@ export function AnswerSheet({
 				{submitted ? "重做本卷" : "交卷"}
 			</Button>
 		</aside>
+	);
+
+	return (
+		<div
+			ref={containerRef}
+			onKeyDown={(event) => {
+				if (event.key === "Escape" && open) {
+					setOpen(false);
+					triggerRef.current?.focus();
+				}
+			}}
+		>
+			<Button
+				ref={triggerRef}
+				type="button"
+				aria-controls="question-map"
+				aria-expanded={open}
+				aria-label={`答题卡，已答 ${answered}/${items.length} 题`}
+				title="答题卡"
+				onClick={() => setOpen((open) => !open)}
+				className="border-border text-muted-foreground hover:bg-accent hover:text-accent-foreground focus-visible:ring-ring/50 aria-expanded:bg-muted aria-expanded:text-foreground hidden h-9 cursor-pointer items-center gap-2 border border-dashed px-3 font-mono text-sm font-medium tabular-nums outline-none focus-visible:ring-[3px] lg:inline-flex"
+			>
+				<Grid2X2 aria-hidden="true" className="size-4" />
+				{answered}/{items.length}
+			</Button>
+			{panel}
+		</div>
 	);
 }
